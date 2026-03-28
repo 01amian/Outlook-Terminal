@@ -1,0 +1,63 @@
+Fetching stock lists...
+Downloading data for 100 stocks...
+Loaded 100 stocks
+Pre-computing bar features...
+  20/100 stocks, 299 bars
+  40/100 stocks, 632 bars
+  60/100 stocks, 920 bars
+  80/100 stocks, 1193 bars
+  100/100 stocks, 1408 bars
+
+Total bars collected: 1408
+
+BAR FEATURE DISTRIBUTION:
+  green candle: 585
+  RSI < 50: 1043
+  RSI < 40: 358
+  vol >= 0.8: 999
+  vol >= 1.0: 635
+  strong close >= 0.5: 604
+  strong close >= 0.4: 717
+  fib: 647
+  OB: 1320
+  FVG: 843
+  hist: 859
+  EP <= 0.10: 418
+  EP <= 0.15: 564
+  EP <= 0.20: 678
+  EP <= 0.25: 839
+  score >= 2: 1380
+  score >= 3: 1232
+  score >= 4: 973
+
+======================================================================
+OPTIMIZATION
+======================================================================
+  EZ=0.10 done. 3072 combos, 0 viable
+  EZ=0.15 done. 6144 combos, 0 viable
+  EZ=0.20 done. 9216 combos, 0 viable
+  EZ=0.25 done. 12288 combos, 0 viable
+  EZ=0.30 done. 15360 combos, 0 viable
+
+Total combos: 15360
+Viable (>=5 trades): 0
+
+==============================================================================================================
+TOP 40 BY PROFIT FACTOR (min 10 trades, PF>1.0):
+   EZ  Stop   Tgt    RR   MH  G  RSI   Vol  Scr   SC  Trades     WR%      PF   AvgPnL   TotalPnL
+
+==============================================================================================================
+TOP 40 BY WIN RATE (min 15 trades, PF>1.0):
+   EZ  Stop   Tgt    RR   MH  G  RSI   Vol  Scr   SC  Trades     WR%      PF   AvgPnL   TotalPnL
+
+==============================================================================================================
+TOP 40 BY PARETO (PF * sqrt(trades)):
+   EZ  Stop   Tgt    RR   MH  G  RSI   Vol  Scr   SC  Trades     WR%      PF   AvgPnL   TotalPnL
+
+==============================================================================================================
+TOP 40 BY TOTAL RETURN (min 15 trades):
+   EZ  Stop   Tgt    RR   MH  G  RSI   Vol  Scr   SC  Trades     WR%      PF   AvgPnL   TotalPnL
+
+==============================================================================================================
+GOLDEN ZONE (PF>1.5, WR>40%, N>=10): 0 combos
+   EZ  Stop   Tgt    RR   MH  G  RSI   Vol  Scr   SC  Trades     WR%      PF   AvgPnL   TotalPnL

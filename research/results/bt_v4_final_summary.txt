@@ -1,0 +1,24 @@
+=== BACKTEST RESULTS (IntraDay V4) — 100 stocks, 5yr ===
+Total trades: 2026
+Win rate: 49.3%
+Profit factor: 1.49
+Total return: 8235.0%
+Max DD: 37.6%
+Avg win: +8.28%
+Avg loss: -5.42%
+Avg hold: 8.5 days
+Expectancy: 1.34%
+Target exits: 650
+Stop exits: 895
+Expiry exits: 481
+Best trade: +119.12%
+Worst trade: -41.40%
+Win streak: 13
+Loss streak: 11
+
+IntraDay signal breakdown:
+  Trades: 2026
+  WR: 49.3%
+  Avg PnL: 1.34%
+  Total PnL: 2706.2%
+  Avg RR: 1.11

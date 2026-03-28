@@ -1,0 +1,14 @@
+=== BACKTEST RESULTS (IntraDay V4) ===
+Total trades: 2024
+Win rate: 49.4%
+Profit factor: 1.48
+Total return: 0.0%
+Max DD: 0.0%
+Avg win: 0.00%
+Avg loss: 0.00%
+
+IntraDay signal breakdown:
+  Trades: 2024
+  WR: 49.4%
+  PF: 0.00
+  Return: 0.0%

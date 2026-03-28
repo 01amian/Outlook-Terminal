@@ -1,0 +1,16 @@
+/Users/ahmedmian/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+=== BACKTEST RESULTS (IntraDay V4) ===
+Total trades: 2026
+Win rate: 49.4%
+Profit factor: 1.48
+Total return: 0.0%
+Max DD: 0.0%
+Avg win: 0.00%
+Avg loss: 0.00%
+
+IntraDay signal breakdown:
+  Trades: 2026
+  WR: 49.4%
+  PF: 0.00
+  Return: 0.0%

@@ -1,0 +1,42 @@
+Running IntraDay backtest...
+Total: 164 trades
+WR: 26.8%  PF: 0.88
+Avg win: +6.52%  Avg loss: -2.71%
+Return: -9.75%  DD: 19.7%
+
+BY SCORE:
+  Score 82:  54 trades, WR= 24.1%, AvgPnL=-0.95%, PF=0.61
+  Score 86:  46 trades, WR= 28.3%, AvgPnL=+0.31%, PF=1.17
+  Score 90:  40 trades, WR= 30.0%, AvgPnL=+0.28%, PF=1.18
+  Score 94:  18 trades, WR= 22.2%, AvgPnL=-0.42%, PF=0.77
+  Score 98:   4 trades, WR= 50.0%, AvgPnL=+0.61%, PF=1.69
+  Score 99:   2 trades, WR=  0.0%, AvgPnL=-3.96%, PF=0.00
+
+Avg risk (stop dist): 3.10%
+Avg reward (target dist): 9.74%
+Avg planned RR: 3.91
+Median risk: 2.57%
+
+EXIT REASONS:
+  stop           : 118 ( 72.0%)  avg PnL=-2.75%
+  target         :  29 ( 17.7%)  avg PnL=+6.31%
+  expiry         :  17 ( 10.4%)  avg PnL=+6.10%
+
+WINNERS (44):
+  Avg PnL: +6.52%
+  Avg hold: 8.2 days
+  Avg score: 87
+LOSERS (120):
+  Avg PnL: -2.71%
+  Avg hold: 3.9 days
+  Avg score: 87
+
+SCORE THRESHOLD SWEEP:
+  Score >= 70: 164 trades, WR= 26.8%, PF=0.88, AvgPnL=-0.23%
+  Score >= 74: 164 trades, WR= 26.8%, PF=0.88, AvgPnL=-0.23%
+  Score >= 78: 164 trades, WR= 26.8%, PF=0.88, AvgPnL=-0.23%
+  Score >= 82: 164 trades, WR= 26.8%, PF=0.88, AvgPnL=-0.23%
+  Score >= 86: 110 trades, WR= 28.2%, PF=1.07, AvgPnL=+0.12%
+  Score >= 90:  64 trades, WR= 28.1%, PF=0.98, AvgPnL=-0.03%
+  Score >= 94:  24 trades, WR= 25.0%, PF=0.70, AvgPnL=-0.54%
+  Score >= 98:   6 trades, WR= 33.3%, PF=0.52, AvgPnL=-0.91%

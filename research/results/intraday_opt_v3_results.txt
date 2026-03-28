@@ -1,0 +1,50 @@
+Fetching stocks...
+Downloading 100 stocks...
+Loaded 99 stocks
+Collecting candidates...
+  20/99: 465 candidates
+  40/99: 976 candidates
+  60/99: 1414 candidates
+  80/99: 1853 candidates
+
+Total candidates: 2199
+  green: 840
+  RSI<50: 1692
+  fib: 811
+  ob: 1949
+  EP<=0.20: 1231
+  EP<=0.30: 1502
+  EP<=0.50: 2199
+  score>=2: 2069
+  score>=3: 1753
+
+======================================================================
+OPTIMIZATION
+======================================================================
+  EZ=0.15 done. 10368 combos, 0 viable
+  EZ=0.25 done. 20736 combos, 0 viable
+  EZ=0.35 done. 31104 combos, 0 viable
+  EZ=0.50 done. 41472 combos, 0 viable
+
+Total combos: 41472
+Viable: 0
+
+====================================================================================================
+TOP 40 BY PROFIT FACTOR (min 10 trades):
+   EZ   StpTyp   SM   TgtTyp   TM   RR  MH  Vol Scr   SC     N    WR%     PF  AvgPnL     Total
+
+====================================================================================================
+TOP 40 BY WIN RATE (min 15 trades, PF>1):
+   EZ   StpTyp   SM   TgtTyp   TM   RR  MH  Vol Scr   SC     N    WR%     PF  AvgPnL     Total
+
+====================================================================================================
+TOP 40 BY TOTAL RETURN (min 10 trades):
+   EZ   StpTyp   SM   TgtTyp   TM   RR  MH  Vol Scr   SC     N    WR%     PF  AvgPnL     Total
+
+====================================================================================================
+TOP 40 BY PARETO (min 10 trades):
+   EZ   StpTyp   SM   TgtTyp   TM   RR  MH  Vol Scr   SC     N    WR%     PF  AvgPnL     Total
+
+====================================================================================================
+GOLDEN ZONE (PF>1.5, WR>40%, N>=10): 0
+   EZ   StpTyp   SM   TgtTyp   TM   RR  MH  Vol Scr   SC     N    WR%     PF  AvgPnL     Total

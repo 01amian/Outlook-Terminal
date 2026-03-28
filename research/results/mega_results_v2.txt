@@ -1,0 +1,646 @@
+Found 517 symbols
+Downloading 3y data for 517 stocks...
+Got data for 515 stocks
+Pre-computing indicators...
+Pre-computed 515 stocks in 1.6s
+
+==================================================================================================================================
+A. MEAN REVERSION STRATEGIES
+==================================================================================================================================
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:True H:10                        80 trd  WR: 36.2%  Avg: -0.11%  Tot:    -8.9%  $    97,688  DD:  6.2%  PF: 0.9  Tgt:5% Stp:72% Exp:22%
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:True H:15                        80 trd  WR: 36.2%  Avg: +0.12%  Tot:    +9.7%  $   102,265  DD:  6.8%  PF: 1.1  Tgt:11% Stp:75% Exp:14%
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:True H:20                        80 trd  WR: 36.2%  Avg: +0.10%  Tot:    +7.6%  $   101,735  DD:  6.8%  PF: 1.1  Tgt:11% Stp:80% Exp:9%
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:False H:10                       80 trd  WR: 31.2%  Avg: +0.07%  Tot:    +5.4%  $   101,215  DD:  6.0%  PF: 1.1  Tgt:9% Stp:66% Exp:25%
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:False H:15                       80 trd  WR: 28.7%  Avg: +0.20%  Tot:   +15.7%  $   103,757  DD:  5.8%  PF: 1.1  Tgt:15% Stp:70% Exp:15%
+  A1 RSI-BB  RSI<30 Stp:1.0 Tr:False H:20                       80 trd  WR: 26.2%  Avg: +0.17%  Tot:   +13.7%  $   103,231  DD:  7.2%  PF: 1.1  Tgt:15% Stp:71% Exp:14%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:True H:10                        96 trd  WR: 40.6%  Avg: -0.40%  Tot:   -38.1%  $    91,589  DD:  9.6%  PF: 0.8  Tgt:7% Stp:68% Exp:25%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:True H:15                        96 trd  WR: 39.6%  Avg: -0.20%  Tot:   -19.2%  $    95,954  DD: 10.0%  PF: 0.9  Tgt:14% Stp:72% Exp:15%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:True H:20                        96 trd  WR: 39.6%  Avg: -0.21%  Tot:   -20.2%  $    95,664  DD: 10.3%  PF: 0.9  Tgt:15% Stp:77% Exp:8%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:False H:10                       96 trd  WR: 34.4%  Avg: -0.27%  Tot:   -25.5%  $    94,474  DD:  9.6%  PF: 0.8  Tgt:10% Stp:60% Exp:29%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:False H:15                       96 trd  WR: 31.2%  Avg: -0.15%  Tot:   -14.1%  $    97,109  DD:  9.9%  PF: 0.9  Tgt:17% Stp:65% Exp:19%
+  A1 RSI-BB  RSI<30 Stp:1.5 Tr:False H:20                       96 trd  WR: 29.2%  Avg: -0.10%  Tot:    -9.3%  $    98,214  DD: 10.9%  PF: 0.9  Tgt:18% Stp:68% Exp:15%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:True H:10                       102 trd  WR: 45.1%  Avg: -0.51%  Tot:   -51.6%  $    89,489  DD: 14.1%  PF: 0.7  Tgt:7% Stp:57% Exp:36%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:True H:15                       102 trd  WR: 45.1%  Avg: -0.37%  Tot:   -37.4%  $    92,633  DD: 11.0%  PF: 0.8  Tgt:14% Stp:66% Exp:21%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:True H:20                       102 trd  WR: 45.1%  Avg: -0.34%  Tot:   -35.1%  $    93,087  DD: 11.1%  PF: 0.8  Tgt:16% Stp:72% Exp:13%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:False H:10                      102 trd  WR: 39.2%  Avg: -0.35%  Tot:   -35.4%  $    93,103  DD: 12.0%  PF: 0.8  Tgt:11% Stp:47% Exp:42%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:False H:15                      102 trd  WR: 37.3%  Avg: -0.22%  Tot:   -22.6%  $    96,003  DD: 11.0%  PF: 0.9  Tgt:18% Stp:55% Exp:28%
+  A1 RSI-BB  RSI<30 Stp:2.0 Tr:False H:20                      102 trd  WR: 34.3%  Avg: -0.24%  Tot:   -24.0%  $    95,520  DD: 10.0%  PF: 0.9  Tgt:20% Stp:59% Exp:22%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:True H:10                       102 trd  WR: 52.9%  Avg: -0.57%  Tot:   -58.3%  $    89,574  DD: 15.1%  PF: 0.7  Tgt:7% Stp:49% Exp:44%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:True H:15                       102 trd  WR: 52.9%  Avg: -0.44%  Tot:   -45.0%  $    92,724  DD: 11.7%  PF: 0.8  Tgt:14% Stp:56% Exp:30%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:True H:20                       102 trd  WR: 53.9%  Avg: -0.36%  Tot:   -36.7%  $    94,513  DD:  9.8%  PF: 0.8  Tgt:16% Stp:65% Exp:20%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:False H:10                      102 trd  WR: 47.1%  Avg: -0.39%  Tot:   -40.1%  $    93,966  DD: 12.9%  PF: 0.8  Tgt:11% Stp:37% Exp:52%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:False H:15                      102 trd  WR: 45.1%  Avg: -0.23%  Tot:   -23.3%  $    97,761  DD: 12.3%  PF: 0.9  Tgt:19% Stp:40% Exp:41%
+  A1 RSI-BB  RSI<30 Stp:2.5 Tr:False H:20                      102 trd  WR: 42.2%  Avg: -0.32%  Tot:   -32.8%  $    95,161  DD: 11.4%  PF: 0.9  Tgt:21% Stp:49% Exp:30%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:True H:10                       440 trd  WR: 40.7%  Avg: +0.17%  Tot:   +74.2%  $   118,053  DD: 20.0%  PF: 1.2  Tgt:14% Stp:74% Exp:12%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:True H:15                       440 trd  WR: 41.8%  Avg: +0.29%  Tot:  +129.4%  $   135,280  DD: 17.8%  PF: 1.3  Tgt:17% Stp:76% Exp:7%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:True H:20                       440 trd  WR: 41.4%  Avg: +0.26%  Tot:  +114.7%  $   130,484  DD: 17.3%  PF: 1.2  Tgt:18% Stp:78% Exp:4%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:False H:10                      440 trd  WR: 30.7%  Avg: +0.23%  Tot:  +102.0%  $   126,296  DD: 18.9%  PF: 1.2  Tgt:18% Stp:66% Exp:17%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:False H:15                      440 trd  WR: 30.9%  Avg: +0.39%  Tot:  +169.8%  $   149,285  DD: 14.3%  PF: 1.3  Tgt:22% Stp:68% Exp:10%
+  A1 RSI-BB  RSI<35 Stp:1.0 Tr:False H:20                      440 trd  WR: 28.9%  Avg: +0.38%  Tot:  +166.1%  $   147,885  DD: 14.1%  PF: 1.3  Tgt:24% Stp:69% Exp:7%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:True H:10                       478 trd  WR: 48.7%  Avg: +0.12%  Tot:   +59.2%  $   113,588  DD: 22.0%  PF: 1.1  Tgt:16% Stp:63% Exp:22%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:True H:15                       478 trd  WR: 49.4%  Avg: +0.19%  Tot:   +90.1%  $   122,517  DD: 22.4%  PF: 1.1  Tgt:20% Stp:69% Exp:11%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:True H:20                       478 trd  WR: 49.4%  Avg: +0.14%  Tot:   +69.0%  $   116,756  DD: 20.4%  PF: 1.1  Tgt:22% Stp:72% Exp:7%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:False H:10                      478 trd  WR: 39.3%  Avg: +0.25%  Tot:  +121.7%  $   132,359  DD: 19.9%  PF: 1.2  Tgt:20% Stp:50% Exp:30%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:False H:15                      478 trd  WR: 38.5%  Avg: +0.33%  Tot:  +158.6%  $   144,676  DD: 20.5%  PF: 1.2  Tgt:25% Stp:56% Exp:19%
+  A1 RSI-BB  RSI<35 Stp:1.5 Tr:False H:20                      478 trd  WR: 36.6%  Avg: +0.34%  Tot:  +161.4%  $   146,128  DD: 17.0%  PF: 1.2  Tgt:29% Stp:59% Exp:12%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:True H:10                       488 trd  WR: 54.1%  Avg: +0.08%  Tot:   +36.9%  $   109,553  DD: 24.1%  PF: 1.1  Tgt:16% Stp:54% Exp:30%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:True H:15                       488 trd  WR: 56.4%  Avg: +0.19%  Tot:   +92.2%  $   126,197  DD: 24.3%  PF: 1.1  Tgt:22% Stp:60% Exp:18%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:True H:20                       488 trd  WR: 57.4%  Avg: +0.20%  Tot:   +99.9%  $   130,039  DD: 22.1%  PF: 1.1  Tgt:24% Stp:64% Exp:12%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:False H:10                      488 trd  WR: 45.3%  Avg: +0.29%  Tot:  +140.8%  $   141,490  DD: 24.4%  PF: 1.2  Tgt:21% Stp:38% Exp:41%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:False H:15                      488 trd  WR: 45.1%  Avg: +0.42%  Tot:  +204.0%  $   165,237  DD: 23.0%  PF: 1.2  Tgt:28% Stp:43% Exp:30%
+  A1 RSI-BB  RSI<35 Stp:2.0 Tr:False H:20                      488 trd  WR: 43.9%  Avg: +0.50%  Tot:  +243.3%  $   183,469  DD: 21.3%  PF: 1.2  Tgt:33% Stp:47% Exp:20%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:True H:10                       489 trd  WR: 59.5%  Avg: +0.11%  Tot:   +55.1%  $   117,747  DD: 21.9%  PF: 1.1  Tgt:16% Stp:45% Exp:38%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:True H:15                       489 trd  WR: 63.0%  Avg: +0.21%  Tot:  +103.9%  $   134,394  DD: 22.5%  PF: 1.1  Tgt:22% Stp:53% Exp:25%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:True H:20                       489 trd  WR: 63.8%  Avg: +0.21%  Tot:  +102.5%  $   136,153  DD: 21.1%  PF: 1.1  Tgt:25% Stp:59% Exp:16%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:False H:10                      489 trd  WR: 51.7%  Avg: +0.45%  Tot:  +220.4%  $   170,912  DD: 14.8%  PF: 1.2  Tgt:23% Stp:26% Exp:52%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:False H:15                      489 trd  WR: 51.9%  Avg: +0.58%  Tot:  +283.4%  $   201,671  DD: 14.2%  PF: 1.3  Tgt:30% Stp:30% Exp:40%
+  A1 RSI-BB  RSI<35 Stp:2.5 Tr:False H:20                      489 trd  WR: 49.7%  Avg: +0.58%  Tot:  +285.6%  $   201,508  DD: 13.8%  PF: 1.2  Tgt:36% Stp:36% Exp:28%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:True H:10                      1167 trd  WR: 47.5%  Avg: +0.17%  Tot:  +201.1%  $   157,310  DD: 19.0%  PF: 1.2  Tgt:18% Stp:75% Exp:8%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:True H:15                      1167 trd  WR: 48.2%  Avg: +0.23%  Tot:  +272.8%  $   188,894  DD: 14.6%  PF: 1.2  Tgt:20% Stp:76% Exp:4%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:True H:20                      1167 trd  WR: 48.0%  Avg: +0.22%  Tot:  +254.1%  $   181,336  DD: 14.4%  PF: 1.2  Tgt:21% Stp:78% Exp:2%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:False H:10                     1167 trd  WR: 34.9%  Avg: +0.25%  Tot:  +293.7%  $   197,090  DD: 16.6%  PF: 1.2  Tgt:25% Stp:62% Exp:13%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:False H:15                     1167 trd  WR: 34.9%  Avg: +0.33%  Tot:  +387.4%  $   249,726  DD: 15.5%  PF: 1.3  Tgt:29% Stp:64% Exp:7%
+  A1 RSI-BB  RSI<40 Stp:1.0 Tr:False H:20                     1167 trd  WR: 33.8%  Avg: +0.33%  Tot:  +384.8%  $   250,125  DD: 14.1%  PF: 1.2  Tgt:31% Stp:65% Exp:4%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:True H:10                      1209 trd  WR: 56.7%  Avg: +0.14%  Tot:  +174.3%  $   143,927  DD: 25.2%  PF: 1.1  Tgt:19% Stp:66% Exp:14%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:True H:15                      1209 trd  WR: 57.7%  Avg: +0.19%  Tot:  +234.4%  $   168,351  DD: 23.1%  PF: 1.1  Tgt:23% Stp:71% Exp:6%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:True H:20                      1209 trd  WR: 57.7%  Avg: +0.18%  Tot:  +222.3%  $   165,229  DD: 22.1%  PF: 1.1  Tgt:24% Stp:72% Exp:3%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:False H:10                     1209 trd  WR: 43.7%  Avg: +0.29%  Tot:  +347.8%  $   217,783  DD: 18.0%  PF: 1.2  Tgt:28% Stp:47% Exp:25%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:False H:15                     1209 trd  WR: 44.0%  Avg: +0.38%  Tot:  +458.0%  $   287,562  DD: 15.1%  PF: 1.2  Tgt:34% Stp:51% Exp:14%
+  A1 RSI-BB  RSI<40 Stp:1.5 Tr:False H:20                     1209 trd  WR: 42.7%  Avg: +0.39%  Tot:  +473.7%  $   303,048  DD: 13.1%  PF: 1.2  Tgt:38% Stp:54% Exp:9%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:True H:10                      1219 trd  WR: 61.7%  Avg: +0.06%  Tot:   +74.9%  $   114,977  DD: 22.8%  PF: 1.0  Tgt:20% Stp:59% Exp:21%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:True H:15                      1219 trd  WR: 64.1%  Avg: +0.15%  Tot:  +185.8%  $   153,865  DD: 17.4%  PF: 1.1  Tgt:24% Stp:64% Exp:11%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:True H:20                      1219 trd  WR: 64.8%  Avg: +0.17%  Tot:  +208.9%  $   166,348  DD: 14.9%  PF: 1.1  Tgt:26% Stp:67% Exp:6%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:False H:10                     1219 trd  WR: 48.8%  Avg: +0.22%  Tot:  +271.1%  $   182,185  DD: 22.2%  PF: 1.1  Tgt:30% Stp:36% Exp:34%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:False H:15                     1219 trd  WR: 50.0%  Avg: +0.36%  Tot:  +444.2%  $   281,078  DD: 15.8%  PF: 1.2  Tgt:37% Stp:40% Exp:23%
+  A1 RSI-BB  RSI<40 Stp:2.0 Tr:False H:20                     1219 trd  WR: 49.6%  Avg: +0.43%  Tot:  +529.8%  $   353,217  DD: 15.8%  PF: 1.2  Tgt:42% Stp:43% Exp:15%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:True H:10                      1219 trd  WR: 66.0%  Avg: +0.08%  Tot:   +94.1%  $   125,101  DD: 24.9%  PF: 1.1  Tgt:20% Stp:52% Exp:28%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:True H:15                      1219 trd  WR: 69.2%  Avg: +0.18%  Tot:  +214.5%  $   173,889  DD: 22.5%  PF: 1.1  Tgt:25% Stp:58% Exp:16%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:True H:20                      1219 trd  WR: 70.4%  Avg: +0.17%  Tot:  +209.2%  $   177,411  DD: 18.2%  PF: 1.1  Tgt:27% Stp:63% Exp:10%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:False H:10                     1219 trd  WR: 53.7%  Avg: +0.36%  Tot:  +433.1%  $   269,267  DD: 19.7%  PF: 1.2  Tgt:32% Stp:24% Exp:44%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:False H:15                     1219 trd  WR: 56.1%  Avg: +0.54%  Tot:  +657.1%  $   475,936  DD: 14.0%  PF: 1.3  Tgt:40% Stp:28% Exp:31%
+  A1 RSI-BB  RSI<40 Stp:2.5 Tr:False H:20                     1219 trd  WR: 55.9%  Avg: +0.58%  Tot:  +705.9%  $   553,453  DD: 14.1%  PF: 1.3  Tgt:47% Stp:33% Exp:21%
+
+  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:True                          33 trd  WR: 27.3%  Avg: +0.74%  Tot:   +24.6%  $   106,226  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:False                         33 trd  WR: 24.2%  Avg: +0.74%  Tot:   +24.4%  $   106,188  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:True                          90 trd  WR: 20.0%  Avg: +0.74%  Tot:   +66.8%  $   117,776  DD:  1.9%  PF: 3.0  Tgt:9% Stp:87% Exp:4%
+  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:False                         90 trd  WR: 15.6%  Avg: +0.77%  Tot:   +69.7%  $   118,616  DD:  2.1%  PF: 2.9  Tgt:9% Stp:84% Exp:7%
+  A2 RSI@50EMA  RSI<40 Stp:1.0 Tr:True                         304 trd  WR: 21.4%  Avg: +0.52%  Tot:  +157.9%  $   146,854  DD:  4.1%  PF: 1.8  Tgt:9% Stp:84% Exp:7%
+  A2 RSI@50EMA  RSI<40 Stp:1.0 Tr:False                        304 trd  WR: 17.1%  Avg: +0.54%  Tot:  +165.2%  $   149,497  DD:  4.0%  PF: 1.8  Tgt:10% Stp:83% Exp:8%
+  A2 RSI@50EMA  RSI<40 Stp:1.5 Tr:True                         464 trd  WR: 26.9%  Avg: +0.37%  Tot:  +170.1%  $   150,043  DD:  7.4%  PF: 1.4  Tgt:10% Stp:79% Exp:11%
+  A2 RSI@50EMA  RSI<40 Stp:1.5 Tr:False                        464 trd  WR: 22.0%  Avg: +0.37%  Tot:  +173.9%  $   151,380  DD:  7.5%  PF: 1.4  Tgt:11% Stp:77% Exp:13%
+  A2 RSI@50EMA  RSI<45 Stp:0.5 Tr:True                        1109 trd  WR: 24.0%  Avg: +0.50%  Tot:  +559.4%  $   386,313  DD:  7.9%  PF: 1.7  Tgt:10% Stp:84% Exp:6%
+  A2 RSI@50EMA  RSI<45 Stp:0.5 Tr:False                       1109 trd  WR: 17.3%  Avg: +0.51%  Tot:  +563.2%  $   389,230  DD:  8.4%  PF: 1.7  Tgt:10% Stp:82% Exp:8%
+  A2 RSI@50EMA  RSI<45 Stp:1.0 Tr:True                        1933 trd  WR: 29.4%  Avg: +0.42%  Tot:  +815.8%  $   698,797  DD: 16.6%  PF: 1.4  Tgt:12% Stp:80% Exp:8%
+  A2 RSI@50EMA  RSI<45 Stp:1.0 Tr:False                       1933 trd  WR: 22.2%  Avg: +0.44%  Tot:  +854.9%  $   765,713  DD: 19.7%  PF: 1.4  Tgt:13% Stp:76% Exp:11%
+  A2 RSI@50EMA  RSI<45 Stp:1.5 Tr:True                        2233 trd  WR: 38.9%  Avg: +0.44%  Tot:  +984.3%  $   883,431  DD: 19.7%  PF: 1.4  Tgt:15% Stp:72% Exp:13%
+  A2 RSI@50EMA  RSI<45 Stp:1.5 Tr:False                       2233 trd  WR: 30.9%  Avg: +0.46%  Tot: +1030.6%  $   977,963  DD: 21.5%  PF: 1.3  Tgt:17% Stp:66% Exp:18%
+
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:True V:1.01                    1167 trd  WR: 33.8%  Avg: +0.46%  Tot:  +536.6%  $   354,518  DD: 21.1%  PF: 1.4  Tgt:13% Stp:76% Exp:11%
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:True V:1.02                    1421 trd  WR: 37.0%  Avg: +0.51%  Tot:  +729.4%  $   553,765  DD: 17.2%  PF: 1.4  Tgt:14% Stp:73% Exp:14%
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:True V:1.03                    1549 trd  WR: 38.7%  Avg: +0.62%  Tot:  +967.0%  $   963,769  DD: 16.0%  PF: 1.4  Tgt:15% Stp:71% Exp:15%
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:False V:1.01                   1167 trd  WR: 28.1%  Avg: +0.58%  Tot:  +676.1%  $   499,209  DD: 18.5%  PF: 1.4  Tgt:16% Stp:70% Exp:14%
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:False V:1.02                   1421 trd  WR: 30.7%  Avg: +0.61%  Tot:  +867.9%  $   774,785  DD: 17.5%  PF: 1.4  Tgt:16% Stp:67% Exp:17%
+  A3 VP-VAL  RSI<40 Stp:1.0 Tr:False V:1.03                   1549 trd  WR: 32.5%  Avg: +0.71%  Tot: +1092.2%  $ 1,303,633  DD: 17.2%  PF: 1.4  Tgt:17% Stp:65% Exp:18%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:True V:1.01                    1209 trd  WR: 43.1%  Avg: +0.54%  Tot:  +651.4%  $   447,339  DD: 19.3%  PF: 1.3  Tgt:15% Stp:66% Exp:19%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:True V:1.02                    1459 trd  WR: 45.0%  Avg: +0.54%  Tot:  +793.9%  $   603,426  DD: 22.2%  PF: 1.3  Tgt:16% Stp:64% Exp:21%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:True V:1.03                    1586 trd  WR: 46.0%  Avg: +0.63%  Tot:  +995.9%  $   946,115  DD: 21.4%  PF: 1.3  Tgt:16% Stp:62% Exp:21%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:False V:1.01                   1209 trd  WR: 36.6%  Avg: +0.68%  Tot:  +826.3%  $   674,237  DD: 16.3%  PF: 1.4  Tgt:18% Stp:58% Exp:23%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:False V:1.02                   1459 trd  WR: 38.2%  Avg: +0.67%  Tot:  +976.2%  $   928,915  DD: 22.3%  PF: 1.3  Tgt:19% Stp:56% Exp:25%
+  A3 VP-VAL  RSI<40 Stp:1.5 Tr:False V:1.03                   1586 trd  WR: 39.2%  Avg: +0.72%  Tot: +1139.6%  $ 1,322,019  DD: 21.5%  PF: 1.4  Tgt:19% Stp:54% Exp:26%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:True V:1.01                    1219 trd  WR: 50.1%  Avg: +0.51%  Tot:  +627.3%  $   428,997  DD: 18.5%  PF: 1.3  Tgt:17% Stp:57% Exp:26%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:True V:1.02                    1466 trd  WR: 51.5%  Avg: +0.55%  Tot:  +802.7%  $   625,907  DD: 22.0%  PF: 1.3  Tgt:17% Stp:56% Exp:28%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:True V:1.03                    1592 trd  WR: 52.3%  Avg: +0.64%  Tot: +1018.1%  $   988,961  DD: 19.8%  PF: 1.3  Tgt:18% Stp:54% Exp:28%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:False V:1.01                   1219 trd  WR: 43.7%  Avg: +0.73%  Tot:  +891.4%  $   796,385  DD: 16.6%  PF: 1.3  Tgt:20% Stp:47% Exp:33%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:False V:1.02                   1466 trd  WR: 44.8%  Avg: +0.73%  Tot: +1073.2%  $ 1,194,613  DD: 20.0%  PF: 1.3  Tgt:21% Stp:45% Exp:34%
+  A3 VP-VAL  RSI<40 Stp:2.0 Tr:False V:1.03                   1592 trd  WR: 45.5%  Avg: +0.78%  Tot: +1243.2%  $ 1,688,612  DD: 18.1%  PF: 1.3  Tgt:21% Stp:44% Exp:35%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:True V:1.01                    1965 trd  WR: 39.6%  Avg: +0.38%  Tot:  +737.3%  $   558,823  DD: 20.4%  PF: 1.3  Tgt:17% Stp:75% Exp:8%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:True V:1.02                    2670 trd  WR: 44.5%  Avg: +0.39%  Tot: +1029.2%  $ 1,067,330  DD: 22.8%  PF: 1.3  Tgt:18% Stp:73% Exp:9%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:True V:1.03                    3082 trd  WR: 46.8%  Avg: +0.47%  Tot: +1450.2%  $ 2,859,010  DD: 21.4%  PF: 1.3  Tgt:19% Stp:70% Exp:10%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:False V:1.01                   1965 trd  WR: 31.6%  Avg: +0.51%  Tot: +1008.8%  $ 1,084,053  DD: 16.0%  PF: 1.4  Tgt:22% Stp:67% Exp:12%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:False V:1.02                   2670 trd  WR: 35.5%  Avg: +0.57%  Tot: +1511.4%  $ 3,454,357  DD: 21.4%  PF: 1.3  Tgt:24% Stp:62% Exp:13%
+  A3 VP-VAL  RSI<45 Stp:1.0 Tr:False V:1.03                   3082 trd  WR: 38.0%  Avg: +0.66%  Tot: +2043.4%  $12,133,911  DD: 23.9%  PF: 1.4  Tgt:26% Stp:59% Exp:15%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:True V:1.01                    2008 trd  WR: 49.2%  Avg: +0.49%  Tot:  +982.5%  $   907,748  DD: 20.9%  PF: 1.3  Tgt:20% Stp:66% Exp:14%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:True V:1.02                    2709 trd  WR: 52.6%  Avg: +0.46%  Tot: +1242.8%  $ 1,527,516  DD: 28.9%  PF: 1.3  Tgt:21% Stp:65% Exp:14%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:True V:1.03                    3118 trd  WR: 54.4%  Avg: +0.56%  Tot: +1731.5%  $ 4,522,842  DD: 31.9%  PF: 1.3  Tgt:22% Stp:63% Exp:15%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:False V:1.01                   2008 trd  WR: 40.2%  Avg: +0.64%  Tot: +1285.6%  $ 1,823,104  DD: 20.1%  PF: 1.3  Tgt:26% Stp:55% Exp:19%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:False V:1.02                   2709 trd  WR: 43.2%  Avg: +0.67%  Tot: +1813.6%  $ 5,924,353  DD: 27.7%  PF: 1.3  Tgt:28% Stp:52% Exp:20%
+  A3 VP-VAL  RSI<45 Stp:1.5 Tr:False V:1.03                   3118 trd  WR: 45.0%  Avg: +0.77%  Tot: +2388.8%  $21,338,631  DD: 33.2%  PF: 1.4  Tgt:29% Stp:49% Exp:22%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:True V:1.01                    2017 trd  WR: 55.9%  Avg: +0.53%  Tot: +1062.7%  $ 1,035,549  DD: 22.4%  PF: 1.3  Tgt:22% Stp:59% Exp:19%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:True V:1.02                    2715 trd  WR: 58.5%  Avg: +0.51%  Tot: +1387.5%  $ 2,088,194  DD: 23.3%  PF: 1.3  Tgt:23% Stp:58% Exp:19%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:True V:1.03                    3123 trd  WR: 59.7%  Avg: +0.60%  Tot: +1864.6%  $ 5,472,699  DD: 24.9%  PF: 1.3  Tgt:23% Stp:56% Exp:20%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.01                   2017 trd  WR: 47.6%  Avg: +0.76%  Tot: +1523.4%  $ 2,990,859  DD: 22.4%  PF: 1.4  Tgt:28% Stp:44% Exp:28%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.02                   2715 trd  WR: 49.6%  Avg: +0.78%  Tot: +2112.1%  $11,540,003  DD: 26.4%  PF: 1.4  Tgt:31% Stp:41% Exp:28%
+  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.03                   3123 trd  WR: 50.7%  Avg: +0.86%  Tot: +2679.8%  $36,668,509  DD: 23.1%  PF: 1.4  Tgt:31% Stp:39% Exp:30%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:True V:1.01                    2282 trd  WR: 41.8%  Avg: +0.26%  Tot:  +590.0%  $   384,578  DD: 21.8%  PF: 1.2  Tgt:18% Stp:76% Exp:7%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:True V:1.02                    3544 trd  WR: 49.3%  Avg: +0.25%  Tot:  +899.1%  $   758,252  DD: 26.6%  PF: 1.2  Tgt:20% Stp:73% Exp:7%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:True V:1.03                    4469 trd  WR: 52.9%  Avg: +0.26%  Tot: +1153.8%  $ 1,306,075  DD: 24.6%  PF: 1.2  Tgt:21% Stp:71% Exp:8%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:False V:1.01                   2282 trd  WR: 32.4%  Avg: +0.40%  Tot:  +916.6%  $   852,653  DD: 20.2%  PF: 1.3  Tgt:24% Stp:66% Exp:10%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:False V:1.02                   3544 trd  WR: 38.8%  Avg: +0.46%  Tot: +1630.6%  $ 4,518,465  DD: 20.8%  PF: 1.3  Tgt:30% Stp:59% Exp:10%
+  A3 VP-VAL  RSI<50 Stp:1.0 Tr:False V:1.03                   4469 trd  WR: 42.2%  Avg: +0.48%  Tot: +2151.7%  $14,903,474  DD: 22.5%  PF: 1.3  Tgt:33% Stp:54% Exp:13%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:True V:1.01                    2323 trd  WR: 50.6%  Avg: +0.31%  Tot:  +713.6%  $   460,315  DD: 28.2%  PF: 1.2  Tgt:20% Stp:69% Exp:11%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:True V:1.02                    3573 trd  WR: 56.5%  Avg: +0.28%  Tot: +1003.7%  $   796,678  DD: 31.4%  PF: 1.2  Tgt:22% Stp:67% Exp:11%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:True V:1.03                    4494 trd  WR: 59.3%  Avg: +0.29%  Tot: +1291.5%  $ 1,390,049  DD: 31.7%  PF: 1.2  Tgt:23% Stp:65% Exp:11%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:False V:1.01                   2323 trd  WR: 40.8%  Avg: +0.49%  Tot: +1139.7%  $ 1,249,751  DD: 24.6%  PF: 1.3  Tgt:29% Stp:55% Exp:16%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:False V:1.02                   3573 trd  WR: 45.9%  Avg: +0.53%  Tot: +1910.1%  $ 7,040,164  DD: 25.5%  PF: 1.3  Tgt:34% Stp:49% Exp:16%
+  A3 VP-VAL  RSI<50 Stp:1.5 Tr:False V:1.03                   4494 trd  WR: 48.6%  Avg: +0.55%  Tot: +2472.4%  $23,808,532  DD: 26.8%  PF: 1.3  Tgt:37% Stp:45% Exp:18%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:True V:1.01                    2331 trd  WR: 57.0%  Avg: +0.32%  Tot:  +753.0%  $   474,941  DD: 30.3%  PF: 1.2  Tgt:22% Stp:62% Exp:16%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:True V:1.02                    3579 trd  WR: 61.6%  Avg: +0.31%  Tot: +1093.3%  $   952,305  DD: 33.0%  PF: 1.2  Tgt:24% Stp:61% Exp:15%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:True V:1.03                    4499 trd  WR: 63.7%  Avg: +0.31%  Tot: +1402.2%  $ 1,647,396  DD: 33.4%  PF: 1.2  Tgt:25% Stp:60% Exp:16%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:False V:1.01                   2331 trd  WR: 48.1%  Avg: +0.59%  Tot: +1371.4%  $ 2,010,382  DD: 26.2%  PF: 1.3  Tgt:32% Stp:44% Exp:24%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:False V:1.02                   3579 trd  WR: 51.7%  Avg: +0.62%  Tot: +2212.5%  $13,390,023  DD: 29.5%  PF: 1.3  Tgt:37% Stp:40% Exp:24%
+  A3 VP-VAL  RSI<50 Stp:2.0 Tr:False V:1.03                   4499 trd  WR: 53.3%  Avg: +0.62%  Tot: +2784.2%  $43,017,827  DD: 28.1%  PF: 1.3  Tgt:39% Stp:36% Exp:25%
+
+==================================================================================================================================
+B. TREND FOLLOWING STRATEGIES
+==================================================================================================================================
+  B1 PwrTrend  RSI:35-55 S:0.3 T:True H:10                    3182 trd  WR: 56.2%  Avg: -0.05%  Tot:  -152.4%  $    62,525  DD: 42.4%  PF: 1.0  Tgt:18% Stp:72% Exp:11%
+  B1 PwrTrend  RSI:35-55 S:0.3 T:True H:15                    3182 trd  WR: 56.6%  Avg: -0.05%  Tot:  -174.1%  $    57,503  DD: 51.5%  PF: 0.9  Tgt:20% Stp:76% Exp:4%
+  B1 PwrTrend  RSI:35-55 S:0.3 T:True H:20                    3182 trd  WR: 56.7%  Avg: -0.04%  Tot:  -137.2%  $    61,895  DD: 46.9%  PF: 1.0  Tgt:20% Stp:77% Exp:2%
+  B1 PwrTrend  RSI:35-55 S:0.3 T:False H:10                   3182 trd  WR: 43.0%  Avg: +0.17%  Tot:  +527.7%  $   337,799  DD: 22.7%  PF: 1.1  Tgt:31% Stp:50% Exp:19%
+  B1 PwrTrend  RSI:35-55 S:0.3 T:False H:15                   3182 trd  WR: 41.3%  Avg: +0.16%  Tot:  +522.8%  $   320,003  DD: 26.8%  PF: 1.1  Tgt:36% Stp:55% Exp:9%
+  B1 PwrTrend  RSI:35-55 S:0.3 T:False H:20                   3182 trd  WR: 40.8%  Avg: +0.16%  Tot:  +510.3%  $   310,323  DD: 25.8%  PF: 1.1  Tgt:38% Stp:57% Exp:5%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:True H:10                    3190 trd  WR: 59.7%  Avg: -0.05%  Tot:  -160.1%  $    60,464  DD: 42.3%  PF: 1.0  Tgt:18% Stp:70% Exp:12%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:True H:15                    3190 trd  WR: 60.2%  Avg: -0.05%  Tot:  -174.8%  $    56,544  DD: 51.2%  PF: 0.9  Tgt:21% Stp:74% Exp:5%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:True H:20                    3190 trd  WR: 60.6%  Avg: -0.04%  Tot:  -127.2%  $    62,191  DD: 47.2%  PF: 1.0  Tgt:22% Stp:76% Exp:3%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:False H:10                   3190 trd  WR: 46.3%  Avg: +0.17%  Tot:  +547.2%  $   346,683  DD: 23.4%  PF: 1.1  Tgt:32% Stp:45% Exp:23%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:False H:15                   3190 trd  WR: 44.6%  Avg: +0.17%  Tot:  +527.0%  $   311,255  DD: 31.4%  PF: 1.1  Tgt:38% Stp:51% Exp:11%
+  B1 PwrTrend  RSI:35-55 S:0.5 T:False H:20                   3190 trd  WR: 44.3%  Avg: +0.16%  Tot:  +518.5%  $   310,280  DD: 33.1%  PF: 1.1  Tgt:41% Stp:53% Exp:6%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:True H:10                    3191 trd  WR: 62.1%  Avg: -0.07%  Tot:  -211.0%  $    53,194  DD: 48.4%  PF: 0.9  Tgt:19% Stp:67% Exp:14%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:True H:15                    3191 trd  WR: 62.9%  Avg: -0.07%  Tot:  -220.8%  $    49,714  DD: 56.8%  PF: 0.9  Tgt:22% Stp:72% Exp:6%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:True H:20                    3191 trd  WR: 63.5%  Avg: -0.05%  Tot:  -157.7%  $    56,476  DD: 51.2%  PF: 1.0  Tgt:23% Stp:74% Exp:3%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:False H:10                   3191 trd  WR: 49.0%  Avg: +0.17%  Tot:  +541.7%  $   338,322  DD: 22.7%  PF: 1.1  Tgt:34% Stp:40% Exp:26%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:False H:15                   3191 trd  WR: 47.5%  Avg: +0.17%  Tot:  +536.1%  $   310,264  DD: 33.4%  PF: 1.1  Tgt:40% Stp:46% Exp:14%
+  B1 PwrTrend  RSI:35-55 S:0.7 T:False H:20                   3191 trd  WR: 47.4%  Avg: +0.17%  Tot:  +531.0%  $   311,006  DD: 33.0%  PF: 1.1  Tgt:43% Stp:49% Exp:8%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:True H:10                    3191 trd  WR: 64.7%  Avg: -0.10%  Tot:  -307.7%  $    42,069  DD: 59.1%  PF: 0.9  Tgt:20% Stp:63% Exp:18%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:True H:15                    3191 trd  WR: 66.1%  Avg: -0.09%  Tot:  -285.9%  $    42,270  DD: 64.7%  PF: 0.9  Tgt:23% Stp:69% Exp:8%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:True H:20                    3191 trd  WR: 67.0%  Avg: -0.06%  Tot:  -206.8%  $    49,847  DD: 58.4%  PF: 0.9  Tgt:24% Stp:72% Exp:4%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:False H:10                   3191 trd  WR: 51.7%  Avg: +0.14%  Tot:  +462.5%  $   279,776  DD: 29.3%  PF: 1.1  Tgt:35% Stp:34% Exp:31%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:False H:15                   3191 trd  WR: 50.9%  Avg: +0.16%  Tot:  +522.1%  $   295,220  DD: 35.6%  PF: 1.1  Tgt:42% Stp:40% Exp:18%
+  B1 PwrTrend  RSI:35-55 S:1.0 T:False H:20                   3191 trd  WR: 51.1%  Avg: +0.18%  Tot:  +560.1%  $   327,399  DD: 34.2%  PF: 1.1  Tgt:46% Stp:44% Exp:11%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:True H:10                    4007 trd  WR: 60.1%  Avg: -0.11%  Tot:  -423.9%  $    31,805  DD: 68.3%  PF: 0.9  Tgt:18% Stp:71% Exp:11%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:True H:15                    4007 trd  WR: 60.7%  Avg: -0.11%  Tot:  -448.3%  $    28,870  DD: 73.3%  PF: 0.9  Tgt:20% Stp:76% Exp:5%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:True H:20                    4007 trd  WR: 60.9%  Avg: -0.10%  Tot:  -419.7%  $    30,349  DD: 71.5%  PF: 0.9  Tgt:21% Stp:77% Exp:2%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:False H:10                   4007 trd  WR: 46.7%  Avg: +0.13%  Tot:  +502.6%  $   315,321  DD: 24.6%  PF: 1.1  Tgt:34% Stp:45% Exp:21%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:False H:15                   4007 trd  WR: 45.6%  Avg: +0.14%  Tot:  +558.2%  $   342,127  DD: 28.0%  PF: 1.1  Tgt:40% Stp:50% Exp:10%
+  B1 PwrTrend  RSI:40-60 S:0.3 T:False H:20                   4007 trd  WR: 45.2%  Avg: +0.14%  Tot:  +561.7%  $   342,701  DD: 28.5%  PF: 1.1  Tgt:42% Stp:52% Exp:6%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:True H:10                    4014 trd  WR: 63.0%  Avg: -0.12%  Tot:  -464.3%  $    28,482  DD: 73.8%  PF: 0.9  Tgt:18% Stp:69% Exp:12%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:True H:15                    4014 trd  WR: 63.7%  Avg: -0.12%  Tot:  -482.0%  $    26,232  DD: 76.5%  PF: 0.9  Tgt:21% Stp:74% Exp:6%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:True H:20                    4014 trd  WR: 64.2%  Avg: -0.11%  Tot:  -453.0%  $    27,408  DD: 75.6%  PF: 0.9  Tgt:22% Stp:76% Exp:2%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:False H:10                   4014 trd  WR: 49.4%  Avg: +0.12%  Tot:  +474.9%  $   288,842  DD: 26.9%  PF: 1.1  Tgt:36% Stp:40% Exp:24%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:False H:15                   4014 trd  WR: 48.4%  Avg: +0.13%  Tot:  +506.3%  $   289,924  DD: 34.4%  PF: 1.1  Tgt:42% Stp:46% Exp:12%
+  B1 PwrTrend  RSI:40-60 S:0.5 T:False H:20                   4014 trd  WR: 48.1%  Avg: +0.12%  Tot:  +495.6%  $   284,331  DD: 37.5%  PF: 1.1  Tgt:44% Stp:49% Exp:7%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:True H:10                    4015 trd  WR: 64.9%  Avg: -0.13%  Tot:  -540.9%  $    23,636  DD: 78.0%  PF: 0.9  Tgt:19% Stp:67% Exp:14%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:True H:15                    4015 trd  WR: 66.0%  Avg: -0.14%  Tot:  -561.8%  $    21,299  DD: 80.8%  PF: 0.9  Tgt:22% Stp:72% Exp:6%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:True H:20                    4015 trd  WR: 66.6%  Avg: -0.13%  Tot:  -524.0%  $    22,560  DD: 79.9%  PF: 0.9  Tgt:22% Stp:74% Exp:3%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:False H:10                   4015 trd  WR: 51.6%  Avg: +0.11%  Tot:  +450.5%  $   269,223  DD: 27.3%  PF: 1.1  Tgt:37% Stp:36% Exp:27%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:False H:15                   4015 trd  WR: 50.9%  Avg: +0.12%  Tot:  +490.6%  $   271,601  DD: 37.4%  PF: 1.1  Tgt:44% Stp:42% Exp:14%
+  B1 PwrTrend  RSI:40-60 S:0.7 T:False H:20                   4015 trd  WR: 50.8%  Avg: +0.12%  Tot:  +475.2%  $   261,637  DD: 38.2%  PF: 1.1  Tgt:47% Stp:45% Exp:8%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:True H:10                    4015 trd  WR: 66.9%  Avg: -0.16%  Tot:  -654.8%  $    18,165  DD: 82.6%  PF: 0.9  Tgt:19% Stp:63% Exp:18%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:True H:15                    4015 trd  WR: 68.4%  Avg: -0.17%  Tot:  -665.9%  $    16,634  DD: 84.4%  PF: 0.9  Tgt:22% Stp:69% Exp:8%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:True H:20                    4015 trd  WR: 69.4%  Avg: -0.15%  Tot:  -610.9%  $    18,220  DD: 83.1%  PF: 0.9  Tgt:23% Stp:72% Exp:4%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:False H:10                   4015 trd  WR: 53.8%  Avg: +0.08%  Tot:  +341.0%  $   207,806  DD: 35.8%  PF: 1.1  Tgt:38% Stp:30% Exp:32%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:False H:15                   4015 trd  WR: 53.7%  Avg: +0.10%  Tot:  +404.2%  $   216,514  DD: 42.3%  PF: 1.1  Tgt:46% Stp:37% Exp:18%
+  B1 PwrTrend  RSI:40-60 S:1.0 T:False H:20                   4015 trd  WR: 53.9%  Avg: +0.11%  Tot:  +438.1%  $   231,257  DD: 43.9%  PF: 1.1  Tgt:49% Stp:40% Exp:11%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:True H:10                    4007 trd  WR: 60.1%  Avg: -0.11%  Tot:  -423.9%  $    31,805  DD: 68.3%  PF: 0.9  Tgt:18% Stp:71% Exp:11%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:True H:15                    4007 trd  WR: 60.7%  Avg: -0.11%  Tot:  -448.3%  $    28,870  DD: 73.3%  PF: 0.9  Tgt:20% Stp:76% Exp:5%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:True H:20                    4007 trd  WR: 60.9%  Avg: -0.10%  Tot:  -419.7%  $    30,349  DD: 71.5%  PF: 0.9  Tgt:21% Stp:77% Exp:2%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:False H:10                   4007 trd  WR: 46.7%  Avg: +0.13%  Tot:  +502.6%  $   315,321  DD: 24.6%  PF: 1.1  Tgt:34% Stp:45% Exp:21%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:False H:15                   4007 trd  WR: 45.6%  Avg: +0.14%  Tot:  +558.2%  $   342,127  DD: 28.0%  PF: 1.1  Tgt:40% Stp:50% Exp:10%
+  B1 PwrTrend  RSI:35-60 S:0.3 T:False H:20                   4007 trd  WR: 45.2%  Avg: +0.14%  Tot:  +561.7%  $   342,701  DD: 28.5%  PF: 1.1  Tgt:42% Stp:52% Exp:6%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:True H:10                    4014 trd  WR: 63.0%  Avg: -0.12%  Tot:  -464.3%  $    28,482  DD: 73.8%  PF: 0.9  Tgt:18% Stp:69% Exp:12%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:True H:15                    4014 trd  WR: 63.7%  Avg: -0.12%  Tot:  -482.0%  $    26,232  DD: 76.5%  PF: 0.9  Tgt:21% Stp:74% Exp:6%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:True H:20                    4014 trd  WR: 64.2%  Avg: -0.11%  Tot:  -453.0%  $    27,408  DD: 75.6%  PF: 0.9  Tgt:22% Stp:76% Exp:2%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:False H:10                   4014 trd  WR: 49.4%  Avg: +0.12%  Tot:  +474.9%  $   288,842  DD: 26.9%  PF: 1.1  Tgt:36% Stp:40% Exp:24%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:False H:15                   4014 trd  WR: 48.4%  Avg: +0.13%  Tot:  +506.3%  $   289,924  DD: 34.4%  PF: 1.1  Tgt:42% Stp:46% Exp:12%
+  B1 PwrTrend  RSI:35-60 S:0.5 T:False H:20                   4014 trd  WR: 48.1%  Avg: +0.12%  Tot:  +495.6%  $   284,331  DD: 37.5%  PF: 1.1  Tgt:44% Stp:49% Exp:7%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:True H:10                    4015 trd  WR: 64.9%  Avg: -0.13%  Tot:  -540.9%  $    23,636  DD: 78.0%  PF: 0.9  Tgt:19% Stp:67% Exp:14%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:True H:15                    4015 trd  WR: 66.0%  Avg: -0.14%  Tot:  -561.8%  $    21,299  DD: 80.8%  PF: 0.9  Tgt:22% Stp:72% Exp:6%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:True H:20                    4015 trd  WR: 66.6%  Avg: -0.13%  Tot:  -524.0%  $    22,560  DD: 79.9%  PF: 0.9  Tgt:22% Stp:74% Exp:3%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:False H:10                   4015 trd  WR: 51.6%  Avg: +0.11%  Tot:  +450.5%  $   269,223  DD: 27.3%  PF: 1.1  Tgt:37% Stp:36% Exp:27%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:False H:15                   4015 trd  WR: 50.9%  Avg: +0.12%  Tot:  +490.6%  $   271,601  DD: 37.4%  PF: 1.1  Tgt:44% Stp:42% Exp:14%
+  B1 PwrTrend  RSI:35-60 S:0.7 T:False H:20                   4015 trd  WR: 50.8%  Avg: +0.12%  Tot:  +475.2%  $   261,637  DD: 38.2%  PF: 1.1  Tgt:47% Stp:45% Exp:8%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:True H:10                    4015 trd  WR: 66.9%  Avg: -0.16%  Tot:  -654.8%  $    18,165  DD: 82.6%  PF: 0.9  Tgt:19% Stp:63% Exp:18%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:True H:15                    4015 trd  WR: 68.4%  Avg: -0.17%  Tot:  -665.9%  $    16,634  DD: 84.4%  PF: 0.9  Tgt:22% Stp:69% Exp:8%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:True H:20                    4015 trd  WR: 69.4%  Avg: -0.15%  Tot:  -610.9%  $    18,220  DD: 83.1%  PF: 0.9  Tgt:23% Stp:72% Exp:4%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:False H:10                   4015 trd  WR: 53.8%  Avg: +0.08%  Tot:  +341.0%  $   207,806  DD: 35.8%  PF: 1.1  Tgt:38% Stp:30% Exp:32%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:False H:15                   4015 trd  WR: 53.7%  Avg: +0.10%  Tot:  +404.2%  $   216,514  DD: 42.3%  PF: 1.1  Tgt:46% Stp:37% Exp:18%
+  B1 PwrTrend  RSI:35-60 S:1.0 T:False H:20                   4015 trd  WR: 53.9%  Avg: +0.11%  Tot:  +438.1%  $   231,257  DD: 43.9%  PF: 1.1  Tgt:49% Stp:40% Exp:11%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:True H:10                    3182 trd  WR: 56.2%  Avg: -0.05%  Tot:  -152.4%  $    62,525  DD: 42.4%  PF: 1.0  Tgt:18% Stp:72% Exp:11%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:True H:15                    3182 trd  WR: 56.6%  Avg: -0.05%  Tot:  -174.1%  $    57,503  DD: 51.5%  PF: 0.9  Tgt:20% Stp:76% Exp:4%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:True H:20                    3182 trd  WR: 56.7%  Avg: -0.04%  Tot:  -137.2%  $    61,895  DD: 46.9%  PF: 1.0  Tgt:20% Stp:77% Exp:2%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:False H:10                   3182 trd  WR: 43.0%  Avg: +0.17%  Tot:  +527.7%  $   337,799  DD: 22.7%  PF: 1.1  Tgt:31% Stp:50% Exp:19%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:False H:15                   3182 trd  WR: 41.3%  Avg: +0.16%  Tot:  +522.8%  $   320,003  DD: 26.8%  PF: 1.1  Tgt:36% Stp:55% Exp:9%
+  B1 PwrTrend  RSI:40-55 S:0.3 T:False H:20                   3182 trd  WR: 40.8%  Avg: +0.16%  Tot:  +510.3%  $   310,323  DD: 25.8%  PF: 1.1  Tgt:38% Stp:57% Exp:5%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:True H:10                    3190 trd  WR: 59.7%  Avg: -0.05%  Tot:  -160.1%  $    60,464  DD: 42.3%  PF: 1.0  Tgt:18% Stp:70% Exp:12%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:True H:15                    3190 trd  WR: 60.2%  Avg: -0.05%  Tot:  -174.8%  $    56,544  DD: 51.2%  PF: 0.9  Tgt:21% Stp:74% Exp:5%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:True H:20                    3190 trd  WR: 60.6%  Avg: -0.04%  Tot:  -127.2%  $    62,191  DD: 47.2%  PF: 1.0  Tgt:22% Stp:76% Exp:3%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:False H:10                   3190 trd  WR: 46.3%  Avg: +0.17%  Tot:  +547.2%  $   346,683  DD: 23.4%  PF: 1.1  Tgt:32% Stp:45% Exp:23%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:False H:15                   3190 trd  WR: 44.6%  Avg: +0.17%  Tot:  +527.0%  $   311,255  DD: 31.4%  PF: 1.1  Tgt:38% Stp:51% Exp:11%
+  B1 PwrTrend  RSI:40-55 S:0.5 T:False H:20                   3190 trd  WR: 44.3%  Avg: +0.16%  Tot:  +518.5%  $   310,280  DD: 33.1%  PF: 1.1  Tgt:41% Stp:53% Exp:6%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:True H:10                    3191 trd  WR: 62.1%  Avg: -0.07%  Tot:  -211.0%  $    53,194  DD: 48.4%  PF: 0.9  Tgt:19% Stp:67% Exp:14%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:True H:15                    3191 trd  WR: 62.9%  Avg: -0.07%  Tot:  -220.8%  $    49,714  DD: 56.8%  PF: 0.9  Tgt:22% Stp:72% Exp:6%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:True H:20                    3191 trd  WR: 63.5%  Avg: -0.05%  Tot:  -157.7%  $    56,476  DD: 51.2%  PF: 1.0  Tgt:23% Stp:74% Exp:3%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:False H:10                   3191 trd  WR: 49.0%  Avg: +0.17%  Tot:  +541.7%  $   338,322  DD: 22.7%  PF: 1.1  Tgt:34% Stp:40% Exp:26%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:False H:15                   3191 trd  WR: 47.5%  Avg: +0.17%  Tot:  +536.1%  $   310,264  DD: 33.4%  PF: 1.1  Tgt:40% Stp:46% Exp:14%
+  B1 PwrTrend  RSI:40-55 S:0.7 T:False H:20                   3191 trd  WR: 47.4%  Avg: +0.17%  Tot:  +531.0%  $   311,006  DD: 33.0%  PF: 1.1  Tgt:43% Stp:49% Exp:8%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:True H:10                    3191 trd  WR: 64.7%  Avg: -0.10%  Tot:  -307.7%  $    42,069  DD: 59.1%  PF: 0.9  Tgt:20% Stp:63% Exp:18%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:True H:15                    3191 trd  WR: 66.1%  Avg: -0.09%  Tot:  -285.9%  $    42,270  DD: 64.7%  PF: 0.9  Tgt:23% Stp:69% Exp:8%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:True H:20                    3191 trd  WR: 67.0%  Avg: -0.06%  Tot:  -206.8%  $    49,847  DD: 58.4%  PF: 0.9  Tgt:24% Stp:72% Exp:4%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:False H:10                   3191 trd  WR: 51.7%  Avg: +0.14%  Tot:  +462.5%  $   279,776  DD: 29.3%  PF: 1.1  Tgt:35% Stp:34% Exp:31%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:False H:15                   3191 trd  WR: 50.9%  Avg: +0.16%  Tot:  +522.1%  $   295,220  DD: 35.6%  PF: 1.1  Tgt:42% Stp:40% Exp:18%
+  B1 PwrTrend  RSI:40-55 S:1.0 T:False H:20                   3191 trd  WR: 51.1%  Avg: +0.18%  Tot:  +560.1%  $   327,399  DD: 34.2%  PF: 1.1  Tgt:46% Stp:44% Exp:11%
+
+  B2 50EMA PB  RSI<40 S:0.3 T:True                             310 trd  WR: 65.5%  Avg: +1.34%  Tot:  +416.1%  $   234,977  DD:  9.4%  PF: 2.0  Tgt:24% Stp:35% Exp:41%
+  B2 50EMA PB  RSI<40 S:0.3 T:False                            310 trd  WR: 57.4%  Avg: +1.48%  Tot:  +459.0%  $   259,664  DD:  7.1%  PF: 1.9  Tgt:27% Stp:21% Exp:52%
+  B2 50EMA PB  RSI<40 S:0.5 T:True                             310 trd  WR: 66.5%  Avg: +1.38%  Tot:  +427.3%  $   238,153  DD:  9.5%  PF: 2.0  Tgt:24% Stp:34% Exp:42%
+  B2 50EMA PB  RSI<40 S:0.5 T:False                            310 trd  WR: 58.7%  Avg: +1.54%  Tot:  +477.5%  $   267,598  DD:  7.3%  PF: 1.9  Tgt:28% Stp:18% Exp:54%
+  B2 50EMA PB  RSI<40 S:1.0 T:True                             310 trd  WR: 67.4%  Avg: +1.33%  Tot:  +412.7%  $   221,484  DD: 10.2%  PF: 1.9  Tgt:24% Stp:32% Exp:44%
+  B2 50EMA PB  RSI<40 S:1.0 T:False                            310 trd  WR: 59.7%  Avg: +1.50%  Tot:  +466.0%  $   246,324  DD:  8.6%  PF: 1.9  Tgt:28% Stp:16% Exp:57%
+  B2 50EMA PB  RSI<40 S:1.5 T:True                             310 trd  WR: 69.7%  Avg: +1.44%  Tot:  +444.9%  $   230,308  DD:  9.1%  PF: 2.0  Tgt:24% Stp:28% Exp:48%
+  B2 50EMA PB  RSI<40 S:1.5 T:False                            310 trd  WR: 61.9%  Avg: +1.62%  Tot:  +501.2%  $   254,880  DD:  7.4%  PF: 1.9  Tgt:28% Stp:10% Exp:62%
+  B2 50EMA PB  RSI<45 S:0.3 T:True                            1865 trd  WR: 62.8%  Avg: +0.78%  Tot: +1452.2%  $ 1,327,402  DD: 14.7%  PF: 1.5  Tgt:24% Stp:48% Exp:28%
+  B2 50EMA PB  RSI<45 S:0.3 T:False                           1865 trd  WR: 52.3%  Avg: +0.95%  Tot: +1774.9%  $ 2,703,766  DD: 16.3%  PF: 1.5  Tgt:30% Stp:29% Exp:41%
+  B2 50EMA PB  RSI<45 S:0.5 T:True                            1865 trd  WR: 64.0%  Avg: +0.77%  Tot: +1441.6%  $ 1,251,670  DD: 16.2%  PF: 1.4  Tgt:25% Stp:46% Exp:29%
+  B2 50EMA PB  RSI<45 S:0.5 T:False                           1865 trd  WR: 53.5%  Avg: +0.95%  Tot: +1768.4%  $ 2,532,196  DD: 17.0%  PF: 1.4  Tgt:31% Stp:27% Exp:42%
+  B2 50EMA PB  RSI<45 S:1.0 T:True                            1865 trd  WR: 66.0%  Avg: +0.72%  Tot: +1343.0%  $   928,872  DD: 18.0%  PF: 1.4  Tgt:25% Stp:43% Exp:32%
+  B2 50EMA PB  RSI<45 S:1.0 T:False                           1865 trd  WR: 55.2%  Avg: +0.89%  Tot: +1659.4%  $ 1,721,968  DD: 17.7%  PF: 1.4  Tgt:32% Stp:22% Exp:46%
+  B2 50EMA PB  RSI<45 S:1.5 T:True                            1865 trd  WR: 68.1%  Avg: +0.79%  Tot: +1475.0%  $ 1,171,019  DD: 13.9%  PF: 1.4  Tgt:26% Stp:39% Exp:35%
+  B2 50EMA PB  RSI<45 S:1.5 T:False                           1865 trd  WR: 57.6%  Avg: +0.98%  Tot: +1834.2%  $ 2,298,968  DD: 13.2%  PF: 1.4  Tgt:32% Stp:16% Exp:51%
+  B2 50EMA PB  RSI<50 S:0.3 T:True                            4383 trd  WR: 63.7%  Avg: +0.32%  Tot: +1385.4%  $ 1,090,149  DD: 28.7%  PF: 1.2  Tgt:24% Stp:54% Exp:22%
+  B2 50EMA PB  RSI<50 S:0.3 T:False                           4383 trd  WR: 51.6%  Avg: +0.50%  Tot: +2182.5%  $ 6,777,191  DD: 28.8%  PF: 1.2  Tgt:36% Stp:31% Exp:33%
+  B2 50EMA PB  RSI<50 S:0.5 T:True                            4383 trd  WR: 65.1%  Avg: +0.32%  Tot: +1380.8%  $ 1,060,207  DD: 30.9%  PF: 1.2  Tgt:25% Stp:52% Exp:23%
+  B2 50EMA PB  RSI<50 S:0.5 T:False                           4383 trd  WR: 52.9%  Avg: +0.49%  Tot: +2157.4%  $ 6,199,485  DD: 27.6%  PF: 1.2  Tgt:36% Stp:28% Exp:35%
+  B2 50EMA PB  RSI<50 S:1.0 T:True                            4383 trd  WR: 67.5%  Avg: +0.29%  Tot: +1257.6%  $   753,074  DD: 30.9%  PF: 1.2  Tgt:26% Stp:49% Exp:26%
+  B2 50EMA PB  RSI<50 S:1.0 T:False                           4383 trd  WR: 55.3%  Avg: +0.48%  Tot: +2083.1%  $ 4,660,432  DD: 29.2%  PF: 1.2  Tgt:38% Stp:23% Exp:39%
+  B2 50EMA PB  RSI<50 S:1.5 T:True                            4383 trd  WR: 69.2%  Avg: +0.30%  Tot: +1328.4%  $   845,986  DD: 30.0%  PF: 1.2  Tgt:26% Stp:45% Exp:28%
+  B2 50EMA PB  RSI<50 S:1.5 T:False                           4383 trd  WR: 57.1%  Avg: +0.50%  Tot: +2200.5%  $ 5,410,271  DD: 28.9%  PF: 1.2  Tgt:39% Stp:18% Exp:44%
+
+  B3 MACD  S:0.7 T:True H:15                                   999 trd  WR: 44.6%  Avg: +0.09%  Tot:   +86.2%  $   121,021  DD: 20.5%  PF: 1.1  Tgt:17% Stp:80% Exp:3%
+  B3 MACD  S:0.7 T:True H:20                                   999 trd  WR: 44.3%  Avg: +0.06%  Tot:   +59.0%  $   113,092  DD: 21.7%  PF: 1.1  Tgt:17% Stp:81% Exp:2%
+  B3 MACD  S:0.7 T:True H:30                                   999 trd  WR: 44.5%  Avg: +0.10%  Tot:   +99.9%  $   124,962  DD: 19.1%  PF: 1.1  Tgt:18% Stp:82% Exp:1%
+  B3 MACD  S:0.7 T:False H:15                                  999 trd  WR: 32.5%  Avg: +0.31%  Tot:  +309.3%  $   209,836  DD: 15.6%  PF: 1.3  Tgt:28% Stp:67% Exp:5%
+  B3 MACD  S:0.7 T:False H:20                                  999 trd  WR: 31.4%  Avg: +0.28%  Tot:  +280.2%  $   195,070  DD: 14.4%  PF: 1.2  Tgt:29% Stp:68% Exp:3%
+  B3 MACD  S:0.7 T:False H:30                                  999 trd  WR: 31.4%  Avg: +0.37%  Tot:  +371.0%  $   243,347  DD: 14.2%  PF: 1.3  Tgt:30% Stp:69% Exp:1%
+  B3 MACD  S:1.0 T:True H:15                                   999 trd  WR: 52.0%  Avg: +0.09%  Tot:   +91.1%  $   120,422  DD: 25.1%  PF: 1.1  Tgt:19% Stp:77% Exp:4%
+  B3 MACD  S:1.0 T:True H:20                                   999 trd  WR: 52.1%  Avg: +0.10%  Tot:   +96.6%  $   121,971  DD: 21.0%  PF: 1.1  Tgt:20% Stp:77% Exp:2%
+  B3 MACD  S:1.0 T:True H:30                                   999 trd  WR: 52.3%  Avg: +0.16%  Tot:  +157.4%  $   141,538  DD: 20.1%  PF: 1.1  Tgt:21% Stp:78% Exp:1%
+  B3 MACD  S:1.0 T:False H:15                                  999 trd  WR: 39.0%  Avg: +0.32%  Tot:  +316.8%  $   210,432  DD: 23.0%  PF: 1.2  Tgt:33% Stp:60% Exp:8%
+  B3 MACD  S:1.0 T:False H:20                                  999 trd  WR: 38.4%  Avg: +0.31%  Tot:  +311.3%  $   207,251  DD: 19.5%  PF: 1.2  Tgt:34% Stp:61% Exp:5%
+  B3 MACD  S:1.0 T:False H:30                                  999 trd  WR: 37.7%  Avg: +0.41%  Tot:  +405.3%  $   260,292  DD: 18.6%  PF: 1.3  Tgt:36% Stp:62% Exp:2%
+  B3 MACD  S:1.5 T:True H:15                                   999 trd  WR: 60.6%  Avg: +0.03%  Tot:   +27.3%  $    98,190  DD: 35.6%  PF: 1.0  Tgt:21% Stp:71% Exp:9%
+  B3 MACD  S:1.5 T:True H:20                                   999 trd  WR: 61.0%  Avg: +0.05%  Tot:   +47.4%  $   104,017  DD: 29.7%  PF: 1.0  Tgt:22% Stp:73% Exp:4%
+  B3 MACD  S:1.5 T:True H:30                                   999 trd  WR: 61.2%  Avg: +0.11%  Tot:  +108.3%  $   119,690  DD: 26.1%  PF: 1.1  Tgt:24% Stp:74% Exp:2%
+  B3 MACD  S:1.5 T:False H:15                                  999 trd  WR: 46.9%  Avg: +0.26%  Tot:  +258.2%  $   176,007  DD: 24.8%  PF: 1.1  Tgt:37% Stp:48% Exp:15%
+  B3 MACD  S:1.5 T:False H:20                                  999 trd  WR: 46.9%  Avg: +0.26%  Tot:  +257.6%  $   176,832  DD: 21.9%  PF: 1.1  Tgt:40% Stp:51% Exp:9%
+  B3 MACD  S:1.5 T:False H:30                                  999 trd  WR: 46.3%  Avg: +0.37%  Tot:  +369.6%  $   226,427  DD: 22.6%  PF: 1.2  Tgt:43% Stp:53% Exp:4%
+  B3 MACD  S:2.0 T:True H:15                                   999 trd  WR: 65.8%  Avg: +0.05%  Tot:   +45.6%  $   101,380  DD: 37.8%  PF: 1.0  Tgt:22% Stp:65% Exp:13%
+  B3 MACD  S:2.0 T:True H:20                                   999 trd  WR: 66.5%  Avg: +0.05%  Tot:   +50.4%  $   104,075  DD: 33.6%  PF: 1.0  Tgt:24% Stp:69% Exp:7%
+  B3 MACD  S:2.0 T:True H:30                                   999 trd  WR: 67.3%  Avg: +0.12%  Tot:  +117.6%  $   121,153  DD: 32.7%  PF: 1.1  Tgt:26% Stp:71% Exp:3%
+  B3 MACD  S:2.0 T:False H:15                                  999 trd  WR: 52.6%  Avg: +0.30%  Tot:  +301.8%  $   191,903  DD: 27.9%  PF: 1.2  Tgt:41% Stp:37% Exp:22%
+  B3 MACD  S:2.0 T:False H:20                                  999 trd  WR: 53.0%  Avg: +0.28%  Tot:  +279.8%  $   184,254  DD: 24.9%  PF: 1.1  Tgt:44% Stp:42% Exp:14%
+  B3 MACD  S:2.0 T:False H:30                                  999 trd  WR: 52.7%  Avg: +0.35%  Tot:  +351.2%  $   210,846  DD: 22.6%  PF: 1.2  Tgt:49% Stp:46% Exp:6%
+
+  B4 200EMA  RSI<40 S:0.5 T:True                               744 trd  WR: 26.5%  Avg: +0.60%  Tot:  +446.5%  $   291,951  DD: 15.9%  PF: 1.6  Tgt:10% Stp:80% Exp:10%
+  B4 200EMA  RSI<40 S:0.5 T:False                              744 trd  WR: 21.6%  Avg: +0.65%  Tot:  +486.1%  $   321,371  DD: 17.9%  PF: 1.6  Tgt:11% Stp:77% Exp:12%
+  B4 200EMA  RSI<40 S:1.0 T:True                               839 trd  WR: 33.6%  Avg: +0.30%  Tot:  +249.5%  $   175,420  DD: 33.2%  PF: 1.2  Tgt:12% Stp:74% Exp:14%
+  B4 200EMA  RSI<40 S:1.0 T:False                              839 trd  WR: 27.5%  Avg: +0.34%  Tot:  +286.6%  $   191,560  DD: 34.6%  PF: 1.2  Tgt:13% Stp:69% Exp:18%
+  B4 200EMA  RSI<40 S:1.5 T:True                               843 trd  WR: 41.6%  Avg: +0.13%  Tot:  +111.3%  $   122,359  DD: 29.1%  PF: 1.1  Tgt:14% Stp:66% Exp:20%
+  B4 200EMA  RSI<40 S:1.5 T:False                              843 trd  WR: 35.7%  Avg: +0.26%  Tot:  +219.4%  $   160,000  DD: 33.2%  PF: 1.1  Tgt:16% Stp:58% Exp:26%
+  B4 200EMA  RSI<45 S:0.5 T:True                              1302 trd  WR: 29.3%  Avg: +0.54%  Tot:  +705.8%  $   544,872  DD: 11.7%  PF: 1.6  Tgt:13% Stp:80% Exp:7%
+  B4 200EMA  RSI<45 S:0.5 T:False                             1302 trd  WR: 23.3%  Avg: +0.64%  Tot:  +839.6%  $   756,351  DD: 11.5%  PF: 1.6  Tgt:15% Stp:76% Exp:9%
+  B4 200EMA  RSI<45 S:1.0 T:True                              1452 trd  WR: 36.4%  Avg: +0.27%  Tot:  +390.4%  $   242,659  DD: 30.2%  PF: 1.2  Tgt:15% Stp:75% Exp:10%
+  B4 200EMA  RSI<45 S:1.0 T:False                             1452 trd  WR: 29.0%  Avg: +0.34%  Tot:  +490.5%  $   308,572  DD: 28.5%  PF: 1.2  Tgt:17% Stp:69% Exp:14%
+  B4 200EMA  RSI<45 S:1.5 T:True                              1457 trd  WR: 45.2%  Avg: +0.21%  Tot:  +298.7%  $   186,502  DD: 25.8%  PF: 1.1  Tgt:18% Stp:66% Exp:16%
+  B4 200EMA  RSI<45 S:1.5 T:False                             1457 trd  WR: 38.2%  Avg: +0.38%  Tot:  +557.0%  $   351,928  DD: 26.0%  PF: 1.2  Tgt:22% Stp:57% Exp:22%
+  B4 200EMA  RSI<50 S:0.5 T:True                              1919 trd  WR: 31.2%  Avg: +0.48%  Tot:  +921.0%  $   917,042  DD: 11.4%  PF: 1.5  Tgt:14% Stp:80% Exp:6%
+  B4 200EMA  RSI<50 S:0.5 T:False                             1919 trd  WR: 23.7%  Avg: +0.59%  Tot: +1134.2%  $ 1,545,408  DD: 11.0%  PF: 1.6  Tgt:17% Stp:76% Exp:7%
+  B4 200EMA  RSI<50 S:1.0 T:True                              2121 trd  WR: 40.0%  Avg: +0.26%  Tot:  +558.6%  $   359,967  DD: 23.1%  PF: 1.2  Tgt:16% Stp:75% Exp:8%
+  B4 200EMA  RSI<50 S:1.0 T:False                             2121 trd  WR: 30.9%  Avg: +0.40%  Tot:  +850.1%  $   730,936  DD: 19.6%  PF: 1.2  Tgt:21% Stp:67% Exp:12%
+  B4 200EMA  RSI<50 S:1.5 T:True                              2129 trd  WR: 48.8%  Avg: +0.21%  Tot:  +438.9%  $   254,700  DD: 29.8%  PF: 1.1  Tgt:20% Stp:68% Exp:13%
+  B4 200EMA  RSI<50 S:1.5 T:False                             2129 trd  WR: 39.5%  Avg: +0.42%  Tot:  +884.2%  $   756,708  DD: 27.8%  PF: 1.2  Tgt:26% Stp:55% Exp:19%
+
+  B5 GoldenX  RSI<40 S:0.5 T:True                             3476 trd  WR: 30.8%  Avg: +0.26%  Tot:  +915.5%  $   879,121  DD: 12.3%  PF: 1.3  Tgt:14% Stp:83% Exp:2%
+  B5 GoldenX  RSI<40 S:0.5 T:False                            3476 trd  WR: 20.5%  Avg: +0.30%  Tot: +1030.5%  $ 1,149,583  DD: 13.6%  PF: 1.3  Tgt:17% Stp:79% Exp:4%
+  B5 GoldenX  RSI<40 S:1.0 T:True                             3939 trd  WR: 40.5%  Avg: +0.19%  Tot:  +765.5%  $   567,720  DD: 25.0%  PF: 1.1  Tgt:19% Stp:77% Exp:4%
+  B5 GoldenX  RSI<40 S:1.0 T:False                            3939 trd  WR: 29.1%  Avg: +0.27%  Tot: +1066.7%  $ 1,161,152  DD: 23.3%  PF: 1.2  Tgt:23% Stp:69% Exp:8%
+  B5 GoldenX  RSI<40 S:1.5 T:True                             3952 trd  WR: 50.3%  Avg: +0.20%  Tot:  +793.2%  $   554,485  DD: 26.9%  PF: 1.1  Tgt:22% Stp:70% Exp:7%
+  B5 GoldenX  RSI<40 S:1.5 T:False                            3952 trd  WR: 38.3%  Avg: +0.30%  Tot: +1174.6%  $ 1,387,233  DD: 25.5%  PF: 1.1  Tgt:29% Stp:58% Exp:14%
+  B5 GoldenX  RSI<45 S:0.5 T:True                             3476 trd  WR: 30.8%  Avg: +0.26%  Tot:  +915.5%  $   879,121  DD: 12.3%  PF: 1.3  Tgt:14% Stp:83% Exp:2%
+  B5 GoldenX  RSI<45 S:0.5 T:False                            3476 trd  WR: 20.5%  Avg: +0.30%  Tot: +1030.5%  $ 1,149,583  DD: 13.6%  PF: 1.3  Tgt:17% Stp:79% Exp:4%
+  B5 GoldenX  RSI<45 S:1.0 T:True                             3939 trd  WR: 40.5%  Avg: +0.19%  Tot:  +765.5%  $   567,720  DD: 25.0%  PF: 1.1  Tgt:19% Stp:77% Exp:4%
+  B5 GoldenX  RSI<45 S:1.0 T:False                            3939 trd  WR: 29.1%  Avg: +0.27%  Tot: +1066.7%  $ 1,161,152  DD: 23.3%  PF: 1.2  Tgt:23% Stp:69% Exp:8%
+  B5 GoldenX  RSI<45 S:1.5 T:True                             3952 trd  WR: 50.3%  Avg: +0.20%  Tot:  +793.2%  $   554,485  DD: 26.9%  PF: 1.1  Tgt:22% Stp:70% Exp:7%
+  B5 GoldenX  RSI<45 S:1.5 T:False                            3952 trd  WR: 38.3%  Avg: +0.30%  Tot: +1174.6%  $ 1,387,233  DD: 25.5%  PF: 1.1  Tgt:29% Stp:58% Exp:14%
+  B5 GoldenX  RSI<50 S:0.5 T:True                             3476 trd  WR: 30.8%  Avg: +0.26%  Tot:  +915.5%  $   879,121  DD: 12.3%  PF: 1.3  Tgt:14% Stp:83% Exp:2%
+  B5 GoldenX  RSI<50 S:0.5 T:False                            3476 trd  WR: 20.5%  Avg: +0.30%  Tot: +1030.5%  $ 1,149,583  DD: 13.6%  PF: 1.3  Tgt:17% Stp:79% Exp:4%
+  B5 GoldenX  RSI<50 S:1.0 T:True                             3939 trd  WR: 40.5%  Avg: +0.19%  Tot:  +765.5%  $   567,720  DD: 25.0%  PF: 1.1  Tgt:19% Stp:77% Exp:4%
+  B5 GoldenX  RSI<50 S:1.0 T:False                            3939 trd  WR: 29.1%  Avg: +0.27%  Tot: +1066.7%  $ 1,161,152  DD: 23.3%  PF: 1.2  Tgt:23% Stp:69% Exp:8%
+  B5 GoldenX  RSI<50 S:1.5 T:True                             3952 trd  WR: 50.3%  Avg: +0.20%  Tot:  +793.2%  $   554,485  DD: 26.9%  PF: 1.1  Tgt:22% Stp:70% Exp:7%
+  B5 GoldenX  RSI<50 S:1.5 T:False                            3952 trd  WR: 38.3%  Avg: +0.30%  Tot: +1174.6%  $ 1,387,233  DD: 25.5%  PF: 1.1  Tgt:29% Stp:58% Exp:14%
+
+==================================================================================================================================
+C. BREAKOUT STRATEGIES
+==================================================================================================================================
+  C1 BBSqueeze  S:0.3 V>1.0 T:True                             254 trd  WR: 49.6%  Avg: +0.51%  Tot:  +129.7%  $   132,473  DD: 15.1%  PF: 1.2  Tgt:15% Stp:56% Exp:29%
+  C1 BBSqueeze  S:0.3 V>1.0 T:False                            254 trd  WR: 44.5%  Avg: +0.69%  Tot:  +174.5%  $   147,761  DD: 13.7%  PF: 1.3  Tgt:19% Stp:47% Exp:34%
+  C1 BBSqueeze  S:0.3 V>1.3 T:True                             126 trd  WR: 50.8%  Avg: +0.43%  Tot:   +53.6%  $   110,850  DD:  9.8%  PF: 1.2  Tgt:16% Stp:54% Exp:30%
+  C1 BBSqueeze  S:0.3 V>1.3 T:False                            126 trd  WR: 46.0%  Avg: +0.63%  Tot:   +79.1%  $   117,983  DD: 10.1%  PF: 1.3  Tgt:20% Stp:45% Exp:35%
+  C1 BBSqueeze  S:0.3 V>1.5 T:True                              81 trd  WR: 46.9%  Avg: +0.03%  Tot:    +2.6%  $    98,226  DD:  9.6%  PF: 1.0  Tgt:16% Stp:54% Exp:30%
+  C1 BBSqueeze  S:0.3 V>1.5 T:False                             81 trd  WR: 44.4%  Avg: +0.15%  Tot:   +12.5%  $   100,642  DD:  9.6%  PF: 1.1  Tgt:17% Stp:48% Exp:35%
+  C1 BBSqueeze  S:0.3 V>2.0 T:True                              31 trd  WR: 48.4%  Avg: +0.80%  Tot:   +24.8%  $   104,257  DD:  6.2%  PF: 1.3  Tgt:19% Stp:52% Exp:29%
+  C1 BBSqueeze  S:0.3 V>2.0 T:False                             31 trd  WR: 41.9%  Avg: +0.68%  Tot:   +21.0%  $   103,246  DD:  5.0%  PF: 1.2  Tgt:19% Stp:48% Exp:32%
+  C1 BBSqueeze  S:0.5 V>1.0 T:True                             254 trd  WR: 52.8%  Avg: +0.58%  Tot:  +147.2%  $   136,191  DD: 13.8%  PF: 1.3  Tgt:16% Stp:52% Exp:32%
+  C1 BBSqueeze  S:0.5 V>1.0 T:False                            254 trd  WR: 46.9%  Avg: +0.73%  Tot:  +185.2%  $   149,321  DD: 13.6%  PF: 1.3  Tgt:20% Stp:43% Exp:37%
+  C1 BBSqueeze  S:0.5 V>1.3 T:True                             126 trd  WR: 54.0%  Avg: +0.41%  Tot:   +51.1%  $   109,369  DD: 10.0%  PF: 1.2  Tgt:16% Stp:52% Exp:32%
+  C1 BBSqueeze  S:0.5 V>1.3 T:False                            126 trd  WR: 48.4%  Avg: +0.61%  Tot:   +76.3%  $   116,275  DD:  9.4%  PF: 1.3  Tgt:20% Stp:43% Exp:37%
+  C1 BBSqueeze  S:0.5 V>1.5 T:True                              81 trd  WR: 50.6%  Avg: +0.03%  Tot:    +2.0%  $    97,670  DD:  8.7%  PF: 1.0  Tgt:16% Stp:53% Exp:31%
+  C1 BBSqueeze  S:0.5 V>1.5 T:False                             81 trd  WR: 46.9%  Avg: +0.16%  Tot:   +12.8%  $   100,280  DD:  8.5%  PF: 1.1  Tgt:17% Stp:46% Exp:37%
+  C1 BBSqueeze  S:0.5 V>2.0 T:True                              31 trd  WR: 48.4%  Avg: +0.60%  Tot:   +18.5%  $   102,564  DD:  6.5%  PF: 1.2  Tgt:19% Stp:52% Exp:29%
+  C1 BBSqueeze  S:0.5 V>2.0 T:False                             31 trd  WR: 41.9%  Avg: +0.44%  Tot:   +13.7%  $   101,318  DD:  5.9%  PF: 1.1  Tgt:19% Stp:48% Exp:32%
+  C1 BBSqueeze  S:1.0 V>1.0 T:True                             254 trd  WR: 56.3%  Avg: +0.63%  Tot:  +159.4%  $   135,696  DD: 13.7%  PF: 1.3  Tgt:16% Stp:46% Exp:38%
+  C1 BBSqueeze  S:1.0 V>1.0 T:False                            254 trd  WR: 50.0%  Avg: +0.74%  Tot:  +187.9%  $   144,869  DD: 12.3%  PF: 1.3  Tgt:20% Stp:35% Exp:44%
+  C1 BBSqueeze  S:1.0 V>1.3 T:True                             126 trd  WR: 58.7%  Avg: +0.56%  Tot:   +70.5%  $   114,173  DD:  9.5%  PF: 1.3  Tgt:17% Stp:45% Exp:38%
+  C1 BBSqueeze  S:1.0 V>1.3 T:False                            126 trd  WR: 52.4%  Avg: +0.73%  Tot:   +92.4%  $   119,947  DD:  9.4%  PF: 1.3  Tgt:21% Stp:33% Exp:46%
+  C1 BBSqueeze  S:1.0 V>1.5 T:True                              81 trd  WR: 54.3%  Avg: +0.08%  Tot:    +6.8%  $    99,145  DD:  8.5%  PF: 1.0  Tgt:16% Stp:48% Exp:36%
+  C1 BBSqueeze  S:1.0 V>1.5 T:False                             81 trd  WR: 49.4%  Avg: +0.16%  Tot:   +12.7%  $   100,215  DD:  8.5%  PF: 1.1  Tgt:17% Stp:40% Exp:43%
+  C1 BBSqueeze  S:1.0 V>2.0 T:True                              31 trd  WR: 51.6%  Avg: +0.25%  Tot:    +7.6%  $   100,369  DD:  6.1%  PF: 1.1  Tgt:19% Stp:52% Exp:29%
+  C1 BBSqueeze  S:1.0 V>2.0 T:False                             31 trd  WR: 41.9%  Avg: -0.04%  Tot:    -1.3%  $    98,021  DD:  7.6%  PF: 1.0  Tgt:19% Stp:45% Exp:36%
+
+  C2 ResBreak  S:0.5 V>1.5 T:True                               52 trd  WR: 21.2%  Avg: -0.16%  Tot:    -8.5%  $    97,828  DD:  5.4%  PF: 0.8  Tgt:8% Stp:88% Exp:4%
+  C2 ResBreak  S:0.5 V>1.5 T:False                              52 trd  WR: 15.4%  Avg: -0.07%  Tot:    -3.7%  $    98,992  DD:  4.6%  PF: 0.9  Tgt:12% Stp:85% Exp:4%
+  C2 ResBreak  S:0.5 V>1.8 T:True                               20 trd  WR: 15.0%  Avg: -0.30%  Tot:    -6.0%  $    98,484  DD:  3.4%  PF: 0.6  Tgt:5% Stp:95% Exp:0%
+  C2 ResBreak  S:0.5 V>1.8 T:False                              20 trd  WR:  5.0%  Avg: -0.43%  Tot:    -8.7%  $    97,830  DD:  4.1%  PF: 0.5  Tgt:5% Stp:95% Exp:0%
+  C2 ResBreak  S:0.8 V>1.5 T:True                               53 trd  WR: 28.3%  Avg: -0.27%  Tot:   -14.4%  $    96,341  DD:  6.6%  PF: 0.8  Tgt:9% Stp:87% Exp:4%
+  C2 ResBreak  S:0.8 V>1.5 T:False                              53 trd  WR: 20.8%  Avg: -0.16%  Tot:    -8.2%  $    97,807  DD:  5.3%  PF: 0.9  Tgt:13% Stp:79% Exp:8%
+  C2 ResBreak  S:0.8 V>1.8 T:True                               20 trd  WR: 20.0%  Avg: -0.71%  Tot:   -14.1%  $    96,501  DD:  5.3%  PF: 0.4  Tgt:5% Stp:95% Exp:0%
+  C2 ResBreak  S:0.8 V>1.8 T:False                              20 trd  WR: 15.0%  Avg: -0.60%  Tot:   -11.9%  $    97,021  DD:  4.8%  PF: 0.5  Tgt:5% Stp:85% Exp:10%
+  C2 ResBreak  S:1.2 V>1.5 T:True                               53 trd  WR: 34.0%  Avg: -0.30%  Tot:   -15.8%  $    95,915  DD:  7.0%  PF: 0.8  Tgt:15% Stp:81% Exp:4%
+  C2 ResBreak  S:1.2 V>1.5 T:False                              53 trd  WR: 26.4%  Avg: -0.25%  Tot:   -13.1%  $    96,534  DD:  6.7%  PF: 0.8  Tgt:19% Stp:74% Exp:8%
+  C2 ResBreak  S:1.2 V>1.8 T:True                               20 trd  WR: 30.0%  Avg: -0.19%  Tot:    -3.7%  $    98,992  DD:  6.1%  PF: 0.9  Tgt:15% Stp:85% Exp:0%
+  C2 ResBreak  S:1.2 V>1.8 T:False                              20 trd  WR: 25.0%  Avg: -0.14%  Tot:    -2.8%  $    99,198  DD:  5.9%  PF: 0.9  Tgt:15% Stp:75% Exp:10%
+
+==================================================================================================================================
+E. PATTERN STRATEGIES
+==================================================================================================================================
+  E1 SwingFail  S:0.3 T:True 200:True                         1264 trd  WR: 55.1%  Avg: +0.11%  Tot:  +142.6%  $   139,308  DD: 28.2%  PF: 1.1  Tgt:19% Stp:64% Exp:17%
+  E1 SwingFail  S:0.3 T:True 200:False                        2922 trd  WR: 55.9%  Avg: +0.53%  Tot: +1560.4%  $ 1,448,456  DD: 14.1%  PF: 1.3  Tgt:17% Stp:59% Exp:24%
+  E1 SwingFail  S:0.3 T:False 200:True                        1264 trd  WR: 43.8%  Avg: +0.23%  Tot:  +286.2%  $   195,369  DD: 20.9%  PF: 1.1  Tgt:27% Stp:48% Exp:25%
+  E1 SwingFail  S:0.3 T:False 200:False                       2922 trd  WR: 46.2%  Avg: +0.63%  Tot: +1833.6%  $ 2,670,331  DD: 17.7%  PF: 1.3  Tgt:24% Stp:45% Exp:31%
+  E1 SwingFail  S:0.5 T:True 200:True                         1264 trd  WR: 58.2%  Avg: +0.14%  Tot:  +173.9%  $   153,686  DD: 27.8%  PF: 1.1  Tgt:20% Stp:60% Exp:20%
+  E1 SwingFail  S:0.5 T:True 200:False                        2922 trd  WR: 58.2%  Avg: +0.52%  Tot: +1515.6%  $ 1,115,473  DD: 17.9%  PF: 1.3  Tgt:17% Stp:56% Exp:26%
+  E1 SwingFail  S:0.5 T:False 200:True                        1264 trd  WR: 47.4%  Avg: +0.29%  Tot:  +362.9%  $   239,728  DD: 19.6%  PF: 1.1  Tgt:28% Stp:43% Exp:29%
+  E1 SwingFail  S:0.5 T:False 200:False                       2922 trd  WR: 48.8%  Avg: +0.63%  Tot: +1832.4%  $ 2,286,782  DD: 19.9%  PF: 1.3  Tgt:24% Stp:41% Exp:35%
+  E1 SwingFail  S:0.7 T:True 200:True                         1264 trd  WR: 59.6%  Avg: +0.06%  Tot:   +78.9%  $   127,638  DD: 33.6%  PF: 1.0  Tgt:20% Stp:58% Exp:23%
+  E1 SwingFail  S:0.7 T:True 200:False                        2922 trd  WR: 59.7%  Avg: +0.44%  Tot: +1275.8%  $   554,653  DD: 20.2%  PF: 1.2  Tgt:18% Stp:54% Exp:28%
+  E1 SwingFail  S:0.7 T:False 200:True                        1264 trd  WR: 48.7%  Avg: +0.21%  Tot:  +263.8%  $   197,283  DD: 24.4%  PF: 1.1  Tgt:28% Stp:39% Exp:33%
+  E1 SwingFail  S:0.7 T:False 200:False                       2922 trd  WR: 50.0%  Avg: +0.54%  Tot: +1572.8%  $ 1,080,288  DD: 21.4%  PF: 1.2  Tgt:25% Stp:38% Exp:37%
+  E1 SwingFail  S:1.0 T:True 200:True                         1264 trd  WR: 61.6%  Avg: +0.02%  Tot:   +21.3%  $   115,302  DD: 34.4%  PF: 1.0  Tgt:20% Stp:54% Exp:26%
+  E1 SwingFail  S:1.0 T:True 200:False                        2922 trd  WR: 61.7%  Avg: +0.40%  Tot: +1182.5%  $   378,121  DD: 21.6%  PF: 1.2  Tgt:18% Stp:51% Exp:31%
+  E1 SwingFail  S:1.0 T:False 200:True                        1264 trd  WR: 50.9%  Avg: +0.20%  Tot:  +254.7%  $   191,963  DD: 26.2%  PF: 1.1  Tgt:29% Stp:34% Exp:38%
+  E1 SwingFail  S:1.0 T:False 200:False                       2922 trd  WR: 52.3%  Avg: +0.52%  Tot: +1512.8%  $   807,559  DD: 25.6%  PF: 1.2  Tgt:25% Stp:33% Exp:42%
+
+  E2 Engulf  RSI<40 S:0.5 T:True                                39 trd  WR: 69.2%  Avg: +0.91%  Tot:   +35.5%  $   109,133  DD:  2.3%  PF: 2.0  Tgt:33% Stp:56% Exp:10%
+  E2 Engulf  RSI<40 S:0.5 T:False                               39 trd  WR: 59.0%  Avg: +1.56%  Tot:   +60.8%  $   116,145  DD:  2.8%  PF: 2.4  Tgt:51% Stp:33% Exp:15%
+  E2 Engulf  RSI<40 S:1.0 T:True                                39 trd  WR: 74.4%  Avg: +1.03%  Tot:   +40.3%  $   110,428  DD:  2.3%  PF: 2.3  Tgt:33% Stp:51% Exp:15%
+  E2 Engulf  RSI<40 S:1.0 T:False                               39 trd  WR: 69.2%  Avg: +1.96%  Tot:   +76.5%  $   120,198  DD:  2.3%  PF: 2.9  Tgt:56% Stp:20% Exp:23%
+  E2 Engulf  RSI<40 S:1.5 T:True                                39 trd  WR: 76.9%  Avg: +0.94%  Tot:   +36.7%  $   109,202  DD:  2.8%  PF: 2.0  Tgt:33% Stp:51% Exp:15%
+  E2 Engulf  RSI<40 S:1.5 T:False                               39 trd  WR: 71.8%  Avg: +2.07%  Tot:   +80.8%  $   120,988  DD:  2.8%  PF: 3.1  Tgt:56% Stp:15% Exp:28%
+  E2 Engulf  RSI<45 S:0.5 T:True                                87 trd  WR: 64.4%  Avg: +0.50%  Tot:   +43.8%  $   111,062  DD:  4.9%  PF: 1.5  Tgt:25% Stp:66% Exp:9%
+  E2 Engulf  RSI<45 S:0.5 T:False                               87 trd  WR: 50.6%  Avg: +0.80%  Tot:   +69.5%  $   118,235  DD:  4.8%  PF: 1.5  Tgt:39% Stp:46% Exp:15%
+  E2 Engulf  RSI<45 S:1.0 T:True                                87 trd  WR: 69.0%  Avg: +0.40%  Tot:   +35.1%  $   108,229  DD:  5.5%  PF: 1.3  Tgt:25% Stp:63% Exp:12%
+  E2 Engulf  RSI<45 S:1.0 T:False                               87 trd  WR: 57.5%  Avg: +0.95%  Tot:   +83.0%  $   120,846  DD:  6.5%  PF: 1.6  Tgt:44% Stp:33% Exp:23%
+  E2 Engulf  RSI<45 S:1.5 T:True                                87 trd  WR: 75.9%  Avg: +0.55%  Tot:   +47.7%  $   111,391  DD:  6.2%  PF: 1.5  Tgt:26% Stp:58% Exp:16%
+  E2 Engulf  RSI<45 S:1.5 T:False                               87 trd  WR: 63.2%  Avg: +1.21%  Tot:  +105.1%  $   126,203  DD:  6.0%  PF: 1.8  Tgt:46% Stp:23% Exp:31%
+
+  E3 3Down  RSI<35 S:1.0 T:True                                283 trd  WR: 49.1%  Avg: +0.15%  Tot:   +43.4%  $   110,058  DD: 17.0%  PF: 1.1  Tgt:13% Stp:71% Exp:15%
+  E3 3Down  RSI<35 S:1.0 T:False                               283 trd  WR: 38.2%  Avg: +0.34%  Tot:   +96.3%  $   124,581  DD: 15.4%  PF: 1.2  Tgt:19% Stp:58% Exp:23%
+  E3 3Down  RSI<35 S:1.5 T:True                                283 trd  WR: 59.0%  Avg: +0.18%  Tot:   +51.1%  $   112,511  DD: 18.7%  PF: 1.1  Tgt:16% Stp:60% Exp:24%
+  E3 3Down  RSI<35 S:1.5 T:False                               283 trd  WR: 52.3%  Avg: +0.63%  Tot:  +178.4%  $   152,215  DD: 14.1%  PF: 1.4  Tgt:24% Stp:39% Exp:38%
+  E3 3Down  RSI<35 S:2.0 T:True                                283 trd  WR: 62.5%  Avg: +0.14%  Tot:   +40.6%  $   109,032  DD: 20.6%  PF: 1.1  Tgt:17% Stp:52% Exp:31%
+  E3 3Down  RSI<35 S:2.0 T:False                               283 trd  WR: 56.2%  Avg: +0.66%  Tot:  +186.7%  $   153,100  DD: 15.4%  PF: 1.4  Tgt:25% Stp:28% Exp:47%
+  E3 4Down  RSI<35 S:1.0 T:True                                165 trd  WR: 47.3%  Avg: +0.27%  Tot:   +44.8%  $   110,906  DD: 12.5%  PF: 1.2  Tgt:15% Stp:71% Exp:14%
+  E3 4Down  RSI<35 S:1.0 T:False                               165 trd  WR: 38.2%  Avg: +0.57%  Tot:   +94.1%  $   125,243  DD: 10.3%  PF: 1.4  Tgt:23% Stp:59% Exp:18%
+  E3 4Down  RSI<35 S:1.5 T:True                                165 trd  WR: 57.0%  Avg: +0.28%  Tot:   +45.5%  $   111,896  DD: 13.2%  PF: 1.2  Tgt:18% Stp:58% Exp:24%
+  E3 4Down  RSI<35 S:1.5 T:False                               165 trd  WR: 49.7%  Avg: +0.68%  Tot:  +112.0%  $   131,892  DD: 12.8%  PF: 1.4  Tgt:27% Stp:41% Exp:32%
+  E3 4Down  RSI<35 S:2.0 T:True                                165 trd  WR: 58.8%  Avg: +0.16%  Tot:   +25.7%  $   106,779  DD: 15.7%  PF: 1.1  Tgt:18% Stp:50% Exp:32%
+  E3 4Down  RSI<35 S:2.0 T:False                               165 trd  WR: 51.5%  Avg: +0.60%  Tot:   +98.2%  $   126,836  DD: 15.3%  PF: 1.3  Tgt:28% Stp:31% Exp:41%
+  E3 5Down  RSI<35 S:1.0 T:True                                113 trd  WR: 46.9%  Avg: +0.11%  Tot:   +12.7%  $   102,589  DD: 11.0%  PF: 1.1  Tgt:15% Stp:76% Exp:9%
+  E3 5Down  RSI<35 S:1.0 T:False                               113 trd  WR: 35.4%  Avg: +0.43%  Tot:   +48.4%  $   112,004  DD:  7.0%  PF: 1.2  Tgt:24% Stp:61% Exp:15%
+  E3 5Down  RSI<35 S:1.5 T:True                                113 trd  WR: 59.3%  Avg: +0.24%  Tot:   +26.7%  $   107,060  DD: 11.0%  PF: 1.1  Tgt:20% Stp:60% Exp:20%
+  E3 5Down  RSI<35 S:1.5 T:False                               113 trd  WR: 50.4%  Avg: +0.72%  Tot:   +81.4%  $   122,583  DD:  8.8%  PF: 1.4  Tgt:30% Stp:39% Exp:31%
+  E3 5Down  RSI<35 S:2.0 T:True                                113 trd  WR: 60.2%  Avg: +0.13%  Tot:   +14.3%  $   104,507  DD: 12.7%  PF: 1.1  Tgt:20% Stp:52% Exp:28%
+  E3 5Down  RSI<35 S:2.0 T:False                               113 trd  WR: 51.3%  Avg: +0.59%  Tot:   +67.0%  $   119,042  DD: 10.2%  PF: 1.3  Tgt:30% Stp:29% Exp:41%
+  E3 3Down  RSI<40 S:1.0 T:True                                662 trd  WR: 53.3%  Avg: +0.13%  Tot:   +89.1%  $   121,932  DD: 15.9%  PF: 1.1  Tgt:18% Stp:72% Exp:10%
+  E3 3Down  RSI<40 S:1.0 T:False                               662 trd  WR: 39.3%  Avg: +0.26%  Tot:  +174.9%  $   149,360  DD: 12.3%  PF: 1.2  Tgt:26% Stp:56% Exp:17%
+  E3 3Down  RSI<40 S:1.5 T:True                                662 trd  WR: 62.2%  Avg: +0.14%  Tot:   +93.1%  $   123,719  DD: 19.0%  PF: 1.1  Tgt:20% Stp:62% Exp:17%
+  E3 3Down  RSI<40 S:1.5 T:False                               662 trd  WR: 49.5%  Avg: +0.34%  Tot:  +222.9%  $   166,911  DD: 13.8%  PF: 1.2  Tgt:29% Stp:40% Exp:30%
+  E3 3Down  RSI<40 S:2.0 T:True                                662 trd  WR: 66.5%  Avg: +0.11%  Tot:   +71.1%  $   117,825  DD: 24.8%  PF: 1.1  Tgt:21% Stp:56% Exp:23%
+  E3 3Down  RSI<40 S:2.0 T:False                               662 trd  WR: 54.1%  Avg: +0.36%  Tot:  +241.0%  $   174,065  DD: 16.8%  PF: 1.2  Tgt:31% Stp:29% Exp:40%
+  E3 4Down  RSI<40 S:1.0 T:True                                355 trd  WR: 51.5%  Avg: +0.24%  Tot:   +84.2%  $   121,615  DD: 10.4%  PF: 1.2  Tgt:19% Stp:71% Exp:9%
+  E3 4Down  RSI<40 S:1.0 T:False                               355 trd  WR: 39.7%  Avg: +0.45%  Tot:  +161.0%  $   146,885  DD:  8.1%  PF: 1.3  Tgt:28% Stp:57% Exp:16%
+  E3 4Down  RSI<40 S:1.5 T:True                                355 trd  WR: 60.0%  Avg: +0.24%  Tot:   +84.3%  $   122,055  DD: 12.4%  PF: 1.2  Tgt:22% Stp:61% Exp:17%
+  E3 4Down  RSI<40 S:1.5 T:False                               355 trd  WR: 48.2%  Avg: +0.42%  Tot:  +150.8%  $   143,581  DD: 11.0%  PF: 1.2  Tgt:32% Stp:42% Exp:27%
+  E3 4Down  RSI<40 S:2.0 T:True                                355 trd  WR: 63.1%  Avg: +0.12%  Tot:   +41.0%  $   110,204  DD: 17.9%  PF: 1.1  Tgt:22% Stp:55% Exp:22%
+  E3 4Down  RSI<40 S:2.0 T:False                               355 trd  WR: 51.0%  Avg: +0.37%  Tot:  +131.4%  $   137,248  DD: 17.1%  PF: 1.2  Tgt:33% Stp:30% Exp:37%
+  E3 5Down  RSI<40 S:1.0 T:True                                219 trd  WR: 52.5%  Avg: +0.25%  Tot:   +55.3%  $   113,643  DD:  7.0%  PF: 1.2  Tgt:20% Stp:74% Exp:7%
+  E3 5Down  RSI<40 S:1.0 T:False                               219 trd  WR: 39.7%  Avg: +0.53%  Tot:  +116.6%  $   132,191  DD:  6.5%  PF: 1.4  Tgt:29% Stp:57% Exp:14%
+  E3 5Down  RSI<40 S:1.5 T:True                                219 trd  WR: 60.7%  Avg: +0.26%  Tot:   +56.5%  $   114,248  DD: 10.4%  PF: 1.2  Tgt:23% Stp:62% Exp:16%
+  E3 5Down  RSI<40 S:1.5 T:False                               219 trd  WR: 49.3%  Avg: +0.59%  Tot:  +129.4%  $   136,772  DD:  8.9%  PF: 1.4  Tgt:33% Stp:39% Exp:27%
+  E3 5Down  RSI<40 S:2.0 T:True                                219 trd  WR: 63.5%  Avg: +0.13%  Tot:   +28.4%  $   107,495  DD: 12.6%  PF: 1.1  Tgt:23% Stp:56% Exp:22%
+  E3 5Down  RSI<40 S:2.0 T:False                               219 trd  WR: 51.6%  Avg: +0.50%  Tot:  +109.6%  $   131,358  DD: 11.3%  PF: 1.3  Tgt:34% Stp:28% Exp:37%
+  E3 3Down  RSI<45 S:1.0 T:True                               1171 trd  WR: 59.8%  Avg: +0.10%  Tot:  +113.1%  $   128,208  DD: 19.6%  PF: 1.1  Tgt:19% Stp:75% Exp:6%
+  E3 3Down  RSI<45 S:1.0 T:False                              1171 trd  WR: 44.6%  Avg: +0.36%  Tot:  +419.0%  $   265,683  DD: 14.5%  PF: 1.3  Tgt:36% Stp:52% Exp:12%
+  E3 3Down  RSI<45 S:1.5 T:True                               1171 trd  WR: 68.5%  Avg: +0.14%  Tot:  +162.4%  $   141,152  DD: 16.1%  PF: 1.1  Tgt:21% Stp:68% Exp:11%
+  E3 3Down  RSI<45 S:1.5 T:False                              1171 trd  WR: 55.5%  Avg: +0.50%  Tot:  +583.5%  $   371,211  DD:  9.1%  PF: 1.3  Tgt:42% Stp:36% Exp:21%
+  E3 3Down  RSI<45 S:2.0 T:True                               1171 trd  WR: 72.4%  Avg: +0.13%  Tot:  +157.3%  $   133,297  DD: 18.9%  PF: 1.1  Tgt:22% Stp:63% Exp:16%
+  E3 3Down  RSI<45 S:2.0 T:False                              1171 trd  WR: 60.1%  Avg: +0.55%  Tot:  +645.2%  $   404,493  DD: 11.9%  PF: 1.4  Tgt:45% Stp:26% Exp:29%
+  E3 4Down  RSI<45 S:1.0 T:True                                584 trd  WR: 55.8%  Avg: +0.14%  Tot:   +82.3%  $   120,432  DD: 10.8%  PF: 1.1  Tgt:20% Stp:74% Exp:6%
+  E3 4Down  RSI<45 S:1.0 T:False                               584 trd  WR: 43.3%  Avg: +0.41%  Tot:  +241.7%  $   178,047  DD: 12.0%  PF: 1.3  Tgt:35% Stp:54% Exp:11%
+  E3 4Down  RSI<45 S:1.5 T:True                                584 trd  WR: 63.5%  Avg: +0.11%  Tot:   +61.9%  $   112,150  DD: 13.2%  PF: 1.1  Tgt:22% Stp:67% Exp:11%
+  E3 4Down  RSI<45 S:1.5 T:False                               584 trd  WR: 51.4%  Avg: +0.37%  Tot:  +217.0%  $   162,062  DD: 12.7%  PF: 1.2  Tgt:39% Stp:41% Exp:20%
+  E3 4Down  RSI<45 S:2.0 T:True                                584 trd  WR: 67.1%  Avg: +0.01%  Tot:    +8.4%  $    97,119  DD: 19.9%  PF: 1.0  Tgt:23% Stp:62% Exp:16%
+  E3 4Down  RSI<45 S:2.0 T:False                               584 trd  WR: 54.8%  Avg: +0.32%  Tot:  +186.6%  $   147,647  DD: 18.1%  PF: 1.2  Tgt:41% Stp:30% Exp:29%
+  E3 5Down  RSI<45 S:1.0 T:True                                329 trd  WR: 54.7%  Avg: +0.09%  Tot:   +28.5%  $   106,058  DD:  8.6%  PF: 1.1  Tgt:20% Stp:75% Exp:6%
+  E3 5Down  RSI<45 S:1.0 T:False                               329 trd  WR: 41.3%  Avg: +0.40%  Tot:  +130.7%  $   136,225  DD:  8.8%  PF: 1.3  Tgt:33% Stp:55% Exp:12%
+  E3 5Down  RSI<45 S:1.5 T:True                                329 trd  WR: 63.2%  Avg: +0.11%  Tot:   +34.9%  $   107,543  DD: 12.6%  PF: 1.1  Tgt:23% Stp:65% Exp:12%
+  E3 5Down  RSI<45 S:1.5 T:False                               329 trd  WR: 51.1%  Avg: +0.47%  Tot:  +154.3%  $   143,036  DD: 11.2%  PF: 1.3  Tgt:38% Stp:39% Exp:23%
+  E3 5Down  RSI<45 S:2.0 T:True                                329 trd  WR: 66.0%  Avg: -0.02%  Tot:    -7.5%  $    97,615  DD: 17.0%  PF: 1.0  Tgt:23% Stp:60% Exp:17%
+  E3 5Down  RSI<45 S:2.0 T:False                               329 trd  WR: 52.9%  Avg: +0.33%  Tot:  +107.7%  $   127,606  DD: 15.2%  PF: 1.2  Tgt:39% Stp:30% Exp:32%
+
+  E4 GapRev  G<-1.5% S:1.0 T:True                               52 trd  WR: 71.2%  Avg: -1.60%  Tot:   -83.1%  $    86,315  DD: 13.7%  PF: 0.4  Tgt:23% Stp:67% Exp:10%
+  E4 GapRev  G<-1.5% S:1.0 T:False                              52 trd  WR: 57.7%  Avg: -1.38%  Tot:   -72.0%  $    88,980  DD: 11.0%  PF: 0.6  Tgt:50% Stp:33% Exp:17%
+  E4 GapRev  G<-1.5% S:1.5 T:True                               52 trd  WR: 75.0%  Avg: -1.35%  Tot:   -70.4%  $    91,424  DD:  8.6%  PF: 0.5  Tgt:25% Stp:60% Exp:15%
+  E4 GapRev  G<-1.5% S:1.5 T:False                              52 trd  WR: 63.5%  Avg: -1.09%  Tot:   -56.4%  $    94,914  DD:  8.0%  PF: 0.7  Tgt:54% Stp:23% Exp:23%
+  E4 GapRev  G<-1.5% S:2.0 T:True                               52 trd  WR: 75.0%  Avg: -0.20%  Tot:   -10.3%  $    98,261  DD:  3.0%  PF: 0.8  Tgt:25% Stp:48% Exp:27%
+  E4 GapRev  G<-1.5% S:2.0 T:False                              52 trd  WR: 63.5%  Avg: -0.09%  Tot:    -4.4%  $   100,364  DD:  4.9%  PF: 1.0  Tgt:54% Stp:12% Exp:35%
+  E4 GapRev  G<-2.0% S:1.0 T:True                               29 trd  WR: 75.9%  Avg: -1.54%  Tot:   -44.8%  $    92,388  DD:  7.8%  PF: 0.4  Tgt:21% Stp:72% Exp:7%
+  E4 GapRev  G<-2.0% S:1.0 T:False                              29 trd  WR: 62.1%  Avg: -0.96%  Tot:   -27.9%  $    95,091  DD:  5.6%  PF: 0.7  Tgt:55% Stp:31% Exp:14%
+  E4 GapRev  G<-2.0% S:1.5 T:True                               29 trd  WR: 82.8%  Avg: -0.86%  Tot:   -25.0%  $    97,478  DD:  3.9%  PF: 0.6  Tgt:24% Stp:62% Exp:14%
+  E4 GapRev  G<-2.0% S:1.5 T:False                              29 trd  WR: 72.4%  Avg: +0.01%  Tot:    +0.3%  $   101,369  DD:  3.5%  PF: 1.0  Tgt:62% Stp:17% Exp:21%
+  E4 GapRev  G<-2.0% S:2.0 T:True                               29 trd  WR: 82.8%  Avg: +0.42%  Tot:   +12.0%  $   101,165  DD:  2.3%  PF: 1.4  Tgt:24% Stp:52% Exp:24%
+  E4 GapRev  G<-2.0% S:2.0 T:False                              29 trd  WR: 72.4%  Avg: +1.20%  Tot:   +34.9%  $   104,082  DD:  2.0%  PF: 1.6  Tgt:62% Stp:7% Exp:31%
+
+==================================================================================================================================
+F. MOMENTUM / DIVERGENCE STRATEGIES
+==================================================================================================================================
+  F1 RSI Div  RSI<35 S:1.0 T:True                               43 trd  WR: 48.8%  Avg: -0.07%  Tot:    -3.2%  $    99,071  DD:  8.4%  PF: 0.9  Tgt:23% Stp:72% Exp:5%
+  F1 RSI Div  RSI<35 S:1.0 T:False                              43 trd  WR: 41.9%  Avg: +0.54%  Tot:   +23.3%  $   105,792  DD:  8.9%  PF: 1.4  Tgt:37% Stp:54% Exp:9%
+  F1 RSI Div  RSI<35 S:1.5 T:True                               43 trd  WR: 62.8%  Avg: +0.45%  Tot:   +19.5%  $   104,815  DD:  4.4%  PF: 1.4  Tgt:30% Stp:63% Exp:7%
+  F1 RSI Div  RSI<35 S:1.5 T:False                              43 trd  WR: 55.8%  Avg: +1.36%  Tot:   +58.3%  $   115,406  DD:  5.2%  PF: 2.0  Tgt:49% Stp:37% Exp:14%
+  F1 RSI Div  RSI<35 S:2.0 T:True                               43 trd  WR: 67.4%  Avg: +0.55%  Tot:   +23.5%  $   105,848  DD:  5.3%  PF: 1.5  Tgt:33% Stp:56% Exp:12%
+  F1 RSI Div  RSI<35 S:2.0 T:False                              43 trd  WR: 60.5%  Avg: +1.51%  Tot:   +65.1%  $   117,345  DD:  5.7%  PF: 2.1  Tgt:51% Stp:26% Exp:23%
+  F1 RSI Div  RSI<40 S:1.0 T:True                              108 trd  WR: 53.7%  Avg: +0.32%  Tot:   +34.2%  $   108,543  DD:  9.9%  PF: 1.3  Tgt:29% Stp:69% Exp:2%
+  F1 RSI Div  RSI<40 S:1.0 T:False                             108 trd  WR: 41.7%  Avg: +0.56%  Tot:   +60.2%  $   115,702  DD:  9.9%  PF: 1.4  Tgt:38% Stp:55% Exp:7%
+  F1 RSI Div  RSI<40 S:1.5 T:True                              108 trd  WR: 61.1%  Avg: +0.40%  Tot:   +43.0%  $   110,864  DD:  8.3%  PF: 1.3  Tgt:32% Stp:64% Exp:5%
+  F1 RSI Div  RSI<40 S:1.5 T:False                             108 trd  WR: 51.9%  Avg: +0.97%  Tot:  +104.6%  $   129,104  DD:  6.9%  PF: 1.6  Tgt:45% Stp:42% Exp:13%
+  F1 RSI Div  RSI<40 S:2.0 T:True                              108 trd  WR: 66.7%  Avg: +0.51%  Tot:   +55.5%  $   114,334  DD:  7.1%  PF: 1.4  Tgt:33% Stp:56% Exp:10%
+  F1 RSI Div  RSI<40 S:2.0 T:False                             108 trd  WR: 57.4%  Avg: +1.16%  Tot:  +125.5%  $   135,955  DD:  6.9%  PF: 1.8  Tgt:47% Stp:30% Exp:23%
+  F1 RSI Div  RSI<45 S:1.0 T:True                              171 trd  WR: 53.2%  Avg: +0.15%  Tot:   +25.8%  $   106,116  DD:  8.8%  PF: 1.1  Tgt:26% Stp:72% Exp:2%
+  F1 RSI Div  RSI<45 S:1.0 T:False                             171 trd  WR: 40.4%  Avg: +0.35%  Tot:   +59.1%  $   115,100  DD:  9.9%  PF: 1.2  Tgt:35% Stp:57% Exp:8%
+  F1 RSI Div  RSI<45 S:1.5 T:True                              171 trd  WR: 60.8%  Avg: +0.20%  Tot:   +33.4%  $   108,004  DD:  9.7%  PF: 1.1  Tgt:28% Stp:67% Exp:5%
+  F1 RSI Div  RSI<45 S:1.5 T:False                             171 trd  WR: 50.3%  Avg: +0.66%  Tot:  +113.3%  $   131,547  DD:  8.8%  PF: 1.4  Tgt:42% Stp:44% Exp:14%
+  F1 RSI Div  RSI<45 S:2.0 T:True                              171 trd  WR: 66.1%  Avg: +0.27%  Tot:   +45.8%  $   111,310  DD: 10.4%  PF: 1.2  Tgt:30% Stp:61% Exp:9%
+  F1 RSI Div  RSI<45 S:2.0 T:False                             171 trd  WR: 56.1%  Avg: +0.82%  Tot:  +139.5%  $   140,291  DD: 10.5%  PF: 1.5  Tgt:43% Stp:33% Exp:23%
+
+  F2 ROC  ROC>2.0 S:0.7 T:True                                1448 trd  WR: 50.0%  Avg: -0.10%  Tot:  -149.7%  $    66,805  DD: 37.1%  PF: 0.9  Tgt:15% Stp:84% Exp:2%
+  F2 ROC  ROC>2.0 S:0.7 T:False                               1448 trd  WR: 33.4%  Avg: +0.19%  Tot:  +280.5%  $   192,710  DD: 14.6%  PF: 1.2  Tgt:31% Stp:66% Exp:3%
+  F2 ROC  ROC>2.0 S:1.0 T:True                                1448 trd  WR: 58.3%  Avg: -0.08%  Tot:  -111.2%  $    72,456  DD: 38.7%  PF: 0.9  Tgt:18% Stp:79% Exp:3%
+  F2 ROC  ROC>2.0 S:1.0 T:False                               1448 trd  WR: 42.3%  Avg: +0.28%  Tot:  +411.6%  $   261,750  DD: 21.8%  PF: 1.2  Tgt:38% Stp:57% Exp:6%
+  F2 ROC  ROC>2.0 S:1.5 T:True                                1448 trd  WR: 65.5%  Avg: -0.18%  Tot:  -253.7%  $    49,809  DD: 54.3%  PF: 0.9  Tgt:20% Stp:75% Exp:5%
+  F2 ROC  ROC>2.0 S:1.5 T:False                               1448 trd  WR: 51.0%  Avg: +0.20%  Tot:  +289.2%  $   189,356  DD: 27.3%  PF: 1.1  Tgt:44% Stp:46% Exp:10%
+  F2 ROC  ROC>3.0 S:0.7 T:True                                1056 trd  WR: 47.2%  Avg: -0.03%  Tot:   -27.3%  $    90,902  DD: 22.6%  PF: 1.0  Tgt:16% Stp:82% Exp:2%
+  F2 ROC  ROC>3.0 S:0.7 T:False                               1056 trd  WR: 32.6%  Avg: +0.31%  Tot:  +322.8%  $   215,163  DD: 15.1%  PF: 1.2  Tgt:29% Stp:67% Exp:4%
+  F2 ROC  ROC>3.0 S:1.0 T:True                                1056 trd  WR: 56.2%  Avg: +0.04%  Tot:   +46.8%  $   107,885  DD: 22.8%  PF: 1.0  Tgt:20% Stp:76% Exp:4%
+  F2 ROC  ROC>3.0 S:1.0 T:False                               1056 trd  WR: 41.8%  Avg: +0.44%  Tot:  +466.4%  $   302,309  DD: 20.7%  PF: 1.3  Tgt:36% Stp:57% Exp:8%
+  F2 ROC  ROC>3.0 S:1.5 T:True                                1056 trd  WR: 63.8%  Avg: -0.05%  Tot:   -50.0%  $    83,096  DD: 29.3%  PF: 1.0  Tgt:22% Stp:71% Exp:6%
+  F2 ROC  ROC>3.0 S:1.5 T:False                               1056 trd  WR: 50.2%  Avg: +0.36%  Tot:  +381.0%  $   240,765  DD: 26.3%  PF: 1.2  Tgt:41% Stp:46% Exp:13%
+  F2 ROC  ROC>5.0 S:0.7 T:True                                 526 trd  WR: 42.4%  Avg: +0.00%  Tot:    +1.8%  $    98,411  DD: 17.0%  PF: 1.0  Tgt:14% Stp:82% Exp:4%
+  F2 ROC  ROC>5.0 S:0.7 T:False                                526 trd  WR: 29.7%  Avg: +0.38%  Tot:  +201.1%  $   160,502  DD: 16.6%  PF: 1.2  Tgt:23% Stp:70% Exp:7%
+  F2 ROC  ROC>5.0 S:1.0 T:True                                 526 trd  WR: 52.3%  Avg: +0.16%  Tot:   +86.2%  $   119,860  DD: 16.5%  PF: 1.1  Tgt:18% Stp:75% Exp:6%
+  F2 ROC  ROC>5.0 S:1.0 T:False                                526 trd  WR: 39.9%  Avg: +0.65%  Tot:  +340.5%  $   223,603  DD: 18.5%  PF: 1.4  Tgt:30% Stp:58% Exp:12%
+  F2 ROC  ROC>5.0 S:1.5 T:True                                 526 trd  WR: 58.7%  Avg: -0.00%  Tot:    -1.4%  $    93,813  DD: 24.4%  PF: 1.0  Tgt:20% Stp:69% Exp:10%
+  F2 ROC  ROC>5.0 S:1.5 T:False                                526 trd  WR: 47.1%  Avg: +0.47%  Tot:  +246.8%  $   173,411  DD: 25.8%  PF: 1.2  Tgt:33% Stp:48% Exp:18%
+
+==================================================================================================================================
+FINAL RANKINGS — TOP 30 BY TOTAL P&L (min 30 trades)
+==================================================================================================================================
+# 1  A3 VP-VAL  RSI<50 Stp:2.0 Tr:False V:1.03                   4499 trd  WR: 53.3%  Avg: +0.62%  Tot: +2784.2%  $43,017,827  DD: 28.1%  PF: 1.3  Tgt:39% Stp:36% Exp:25%
+# 2  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.03                   3123 trd  WR: 50.7%  Avg: +0.86%  Tot: +2679.8%  $36,668,509  DD: 23.1%  PF: 1.4  Tgt:31% Stp:39% Exp:30%
+# 3  A3 VP-VAL  RSI<50 Stp:1.5 Tr:False V:1.03                   4494 trd  WR: 48.6%  Avg: +0.55%  Tot: +2472.4%  $23,808,532  DD: 26.8%  PF: 1.3  Tgt:37% Stp:45% Exp:18%
+# 4  A3 VP-VAL  RSI<45 Stp:1.5 Tr:False V:1.03                   3118 trd  WR: 45.0%  Avg: +0.77%  Tot: +2388.8%  $21,338,631  DD: 33.2%  PF: 1.4  Tgt:29% Stp:49% Exp:22%
+# 5  A3 VP-VAL  RSI<50 Stp:2.0 Tr:False V:1.02                   3579 trd  WR: 51.7%  Avg: +0.62%  Tot: +2212.5%  $13,390,023  DD: 29.5%  PF: 1.3  Tgt:37% Stp:40% Exp:24%
+# 6  B2 50EMA PB  RSI<50 S:1.5 T:False                           4383 trd  WR: 57.1%  Avg: +0.50%  Tot: +2200.5%  $ 5,410,271  DD: 28.9%  PF: 1.2  Tgt:39% Stp:18% Exp:44%
+# 7  B2 50EMA PB  RSI<50 S:0.3 T:False                           4383 trd  WR: 51.6%  Avg: +0.50%  Tot: +2182.5%  $ 6,777,191  DD: 28.8%  PF: 1.2  Tgt:36% Stp:31% Exp:33%
+# 8  B2 50EMA PB  RSI<50 S:0.5 T:False                           4383 trd  WR: 52.9%  Avg: +0.49%  Tot: +2157.4%  $ 6,199,485  DD: 27.6%  PF: 1.2  Tgt:36% Stp:28% Exp:35%
+# 9  A3 VP-VAL  RSI<50 Stp:1.0 Tr:False V:1.03                   4469 trd  WR: 42.2%  Avg: +0.48%  Tot: +2151.7%  $14,903,474  DD: 22.5%  PF: 1.3  Tgt:33% Stp:54% Exp:13%
+#10  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.02                   2715 trd  WR: 49.6%  Avg: +0.78%  Tot: +2112.1%  $11,540,003  DD: 26.4%  PF: 1.4  Tgt:31% Stp:41% Exp:28%
+#11  B2 50EMA PB  RSI<50 S:1.0 T:False                           4383 trd  WR: 55.3%  Avg: +0.48%  Tot: +2083.1%  $ 4,660,432  DD: 29.2%  PF: 1.2  Tgt:38% Stp:23% Exp:39%
+#12  A3 VP-VAL  RSI<45 Stp:1.0 Tr:False V:1.03                   3082 trd  WR: 38.0%  Avg: +0.66%  Tot: +2043.4%  $12,133,911  DD: 23.9%  PF: 1.4  Tgt:26% Stp:59% Exp:15%
+#13  A3 VP-VAL  RSI<50 Stp:1.5 Tr:False V:1.02                   3573 trd  WR: 45.9%  Avg: +0.53%  Tot: +1910.1%  $ 7,040,164  DD: 25.5%  PF: 1.3  Tgt:34% Stp:49% Exp:16%
+#14  A3 VP-VAL  RSI<45 Stp:2.0 Tr:True V:1.03                    3123 trd  WR: 59.7%  Avg: +0.60%  Tot: +1864.6%  $ 5,472,699  DD: 24.9%  PF: 1.3  Tgt:23% Stp:56% Exp:20%
+#15  B2 50EMA PB  RSI<45 S:1.5 T:False                           1865 trd  WR: 57.6%  Avg: +0.98%  Tot: +1834.2%  $ 2,298,968  DD: 13.2%  PF: 1.4  Tgt:32% Stp:16% Exp:51%
+#16  E1 SwingFail  S:0.3 T:False 200:False                       2922 trd  WR: 46.2%  Avg: +0.63%  Tot: +1833.6%  $ 2,670,331  DD: 17.7%  PF: 1.3  Tgt:24% Stp:45% Exp:31%
+#17  E1 SwingFail  S:0.5 T:False 200:False                       2922 trd  WR: 48.8%  Avg: +0.63%  Tot: +1832.4%  $ 2,286,782  DD: 19.9%  PF: 1.3  Tgt:24% Stp:41% Exp:35%
+#18  A3 VP-VAL  RSI<45 Stp:1.5 Tr:False V:1.02                   2709 trd  WR: 43.2%  Avg: +0.67%  Tot: +1813.6%  $ 5,924,353  DD: 27.7%  PF: 1.3  Tgt:28% Stp:52% Exp:20%
+#19  B2 50EMA PB  RSI<45 S:0.3 T:False                           1865 trd  WR: 52.3%  Avg: +0.95%  Tot: +1774.9%  $ 2,703,766  DD: 16.3%  PF: 1.5  Tgt:30% Stp:29% Exp:41%
+#20  B2 50EMA PB  RSI<45 S:0.5 T:False                           1865 trd  WR: 53.5%  Avg: +0.95%  Tot: +1768.4%  $ 2,532,196  DD: 17.0%  PF: 1.4  Tgt:31% Stp:27% Exp:42%
+#21  A3 VP-VAL  RSI<45 Stp:1.5 Tr:True V:1.03                    3118 trd  WR: 54.4%  Avg: +0.56%  Tot: +1731.5%  $ 4,522,842  DD: 31.9%  PF: 1.3  Tgt:22% Stp:63% Exp:15%
+#22  B2 50EMA PB  RSI<45 S:1.0 T:False                           1865 trd  WR: 55.2%  Avg: +0.89%  Tot: +1659.4%  $ 1,721,968  DD: 17.7%  PF: 1.4  Tgt:32% Stp:22% Exp:46%
+#23  A3 VP-VAL  RSI<50 Stp:1.0 Tr:False V:1.02                   3544 trd  WR: 38.8%  Avg: +0.46%  Tot: +1630.6%  $ 4,518,465  DD: 20.8%  PF: 1.3  Tgt:30% Stp:59% Exp:10%
+#24  E1 SwingFail  S:0.7 T:False 200:False                       2922 trd  WR: 50.0%  Avg: +0.54%  Tot: +1572.8%  $ 1,080,288  DD: 21.4%  PF: 1.2  Tgt:25% Stp:38% Exp:37%
+#25  E1 SwingFail  S:0.3 T:True 200:False                        2922 trd  WR: 55.9%  Avg: +0.53%  Tot: +1560.4%  $ 1,448,456  DD: 14.1%  PF: 1.3  Tgt:17% Stp:59% Exp:24%
+#26  A3 VP-VAL  RSI<45 Stp:2.0 Tr:False V:1.01                   2017 trd  WR: 47.6%  Avg: +0.76%  Tot: +1523.4%  $ 2,990,859  DD: 22.4%  PF: 1.4  Tgt:28% Stp:44% Exp:28%
+#27  E1 SwingFail  S:0.5 T:True 200:False                        2922 trd  WR: 58.2%  Avg: +0.52%  Tot: +1515.6%  $ 1,115,473  DD: 17.9%  PF: 1.3  Tgt:17% Stp:56% Exp:26%
+#28  E1 SwingFail  S:1.0 T:False 200:False                       2922 trd  WR: 52.3%  Avg: +0.52%  Tot: +1512.8%  $   807,559  DD: 25.6%  PF: 1.2  Tgt:25% Stp:33% Exp:42%
+#29  A3 VP-VAL  RSI<45 Stp:1.0 Tr:False V:1.02                   2670 trd  WR: 35.5%  Avg: +0.57%  Tot: +1511.4%  $ 3,454,357  DD: 21.4%  PF: 1.3  Tgt:24% Stp:62% Exp:13%
+#30  B2 50EMA PB  RSI<45 S:1.5 T:True                            1865 trd  WR: 68.1%  Avg: +0.79%  Tot: +1475.0%  $ 1,171,019  DD: 13.9%  PF: 1.4  Tgt:26% Stp:39% Exp:35%
+
+==================================================================================================================================
+TOP 20 BY WIN RATE (min 30 trades)
+==================================================================================================================================
+# 1  E2 Engulf  RSI<40 S:1.5 T:True                                39 trd  WR: 76.9%  Avg: +0.94%  Tot:   +36.7%  $   109,202  DD:  2.8%  PF: 2.0  Tgt:33% Stp:51% Exp:15%
+# 2  E2 Engulf  RSI<45 S:1.5 T:True                                87 trd  WR: 75.9%  Avg: +0.55%  Tot:   +47.7%  $   111,391  DD:  6.2%  PF: 1.5  Tgt:26% Stp:58% Exp:16%
+# 3  E4 GapRev  G<-1.5% S:1.5 T:True                               52 trd  WR: 75.0%  Avg: -1.35%  Tot:   -70.4%  $    91,424  DD:  8.6%  PF: 0.5  Tgt:25% Stp:60% Exp:15%
+# 4  E4 GapRev  G<-1.5% S:2.0 T:True                               52 trd  WR: 75.0%  Avg: -0.20%  Tot:   -10.3%  $    98,261  DD:  3.0%  PF: 0.8  Tgt:25% Stp:48% Exp:27%
+# 5  E2 Engulf  RSI<40 S:1.0 T:True                                39 trd  WR: 74.4%  Avg: +1.03%  Tot:   +40.3%  $   110,428  DD:  2.3%  PF: 2.3  Tgt:33% Stp:51% Exp:15%
+# 6  E3 3Down  RSI<45 S:2.0 T:True                               1171 trd  WR: 72.4%  Avg: +0.13%  Tot:  +157.3%  $   133,297  DD: 18.9%  PF: 1.1  Tgt:22% Stp:63% Exp:16%
+# 7  E2 Engulf  RSI<40 S:1.5 T:False                               39 trd  WR: 71.8%  Avg: +2.07%  Tot:   +80.8%  $   120,988  DD:  2.8%  PF: 3.1  Tgt:56% Stp:15% Exp:28%
+# 8  E4 GapRev  G<-1.5% S:1.0 T:True                               52 trd  WR: 71.2%  Avg: -1.60%  Tot:   -83.1%  $    86,315  DD: 13.7%  PF: 0.4  Tgt:23% Stp:67% Exp:10%
+# 9  A1 RSI-BB  RSI<40 Stp:2.5 Tr:True H:20                      1219 trd  WR: 70.4%  Avg: +0.17%  Tot:  +209.2%  $   177,411  DD: 18.2%  PF: 1.1  Tgt:27% Stp:63% Exp:10%
+#10  B2 50EMA PB  RSI<40 S:1.5 T:True                             310 trd  WR: 69.7%  Avg: +1.44%  Tot:  +444.9%  $   230,308  DD:  9.1%  PF: 2.0  Tgt:24% Stp:28% Exp:48%
+#11  B1 PwrTrend  RSI:40-60 S:1.0 T:True H:20                    4015 trd  WR: 69.4%  Avg: -0.15%  Tot:  -610.9%  $    18,220  DD: 83.1%  PF: 0.9  Tgt:23% Stp:72% Exp:4%
+#12  B1 PwrTrend  RSI:35-60 S:1.0 T:True H:20                    4015 trd  WR: 69.4%  Avg: -0.15%  Tot:  -610.9%  $    18,220  DD: 83.1%  PF: 0.9  Tgt:23% Stp:72% Exp:4%
+#13  A1 RSI-BB  RSI<40 Stp:2.5 Tr:True H:15                      1219 trd  WR: 69.2%  Avg: +0.18%  Tot:  +214.5%  $   173,889  DD: 22.5%  PF: 1.1  Tgt:25% Stp:58% Exp:16%
+#14  B2 50EMA PB  RSI<50 S:1.5 T:True                            4383 trd  WR: 69.2%  Avg: +0.30%  Tot: +1328.4%  $   845,986  DD: 30.0%  PF: 1.2  Tgt:26% Stp:45% Exp:28%
+#15  E2 Engulf  RSI<40 S:0.5 T:True                                39 trd  WR: 69.2%  Avg: +0.91%  Tot:   +35.5%  $   109,133  DD:  2.3%  PF: 2.0  Tgt:33% Stp:56% Exp:10%
+#16  E2 Engulf  RSI<40 S:1.0 T:False                               39 trd  WR: 69.2%  Avg: +1.96%  Tot:   +76.5%  $   120,198  DD:  2.3%  PF: 2.9  Tgt:56% Stp:20% Exp:23%
+#17  E2 Engulf  RSI<45 S:1.0 T:True                                87 trd  WR: 69.0%  Avg: +0.40%  Tot:   +35.1%  $   108,229  DD:  5.5%  PF: 1.3  Tgt:25% Stp:63% Exp:12%
+#18  E3 3Down  RSI<45 S:1.5 T:True                               1171 trd  WR: 68.5%  Avg: +0.14%  Tot:  +162.4%  $   141,152  DD: 16.1%  PF: 1.1  Tgt:21% Stp:68% Exp:11%
+#19  B1 PwrTrend  RSI:40-60 S:1.0 T:True H:15                    4015 trd  WR: 68.4%  Avg: -0.17%  Tot:  -665.9%  $    16,634  DD: 84.4%  PF: 0.9  Tgt:22% Stp:69% Exp:8%
+#20  B1 PwrTrend  RSI:35-60 S:1.0 T:True H:15                    4015 trd  WR: 68.4%  Avg: -0.17%  Tot:  -665.9%  $    16,634  DD: 84.4%  PF: 0.9  Tgt:22% Stp:69% Exp:8%
+
+==================================================================================================================================
+TOP 20 BY AVG P&L PER TRADE (min 30 trades)
+==================================================================================================================================
+# 1  E2 Engulf  RSI<40 S:1.5 T:False                               39 trd  WR: 71.8%  Avg: +2.07%  Tot:   +80.8%  $   120,988  DD:  2.8%  PF: 3.1  Tgt:56% Stp:15% Exp:28%
+# 2  E2 Engulf  RSI<40 S:1.0 T:False                               39 trd  WR: 69.2%  Avg: +1.96%  Tot:   +76.5%  $   120,198  DD:  2.3%  PF: 2.9  Tgt:56% Stp:20% Exp:23%
+# 3  B2 50EMA PB  RSI<40 S:1.5 T:False                            310 trd  WR: 61.9%  Avg: +1.62%  Tot:  +501.2%  $   254,880  DD:  7.4%  PF: 1.9  Tgt:28% Stp:10% Exp:62%
+# 4  E2 Engulf  RSI<40 S:0.5 T:False                               39 trd  WR: 59.0%  Avg: +1.56%  Tot:   +60.8%  $   116,145  DD:  2.8%  PF: 2.4  Tgt:51% Stp:33% Exp:15%
+# 5  B2 50EMA PB  RSI<40 S:0.5 T:False                            310 trd  WR: 58.7%  Avg: +1.54%  Tot:  +477.5%  $   267,598  DD:  7.3%  PF: 1.9  Tgt:28% Stp:18% Exp:54%
+# 6  F1 RSI Div  RSI<35 S:2.0 T:False                              43 trd  WR: 60.5%  Avg: +1.51%  Tot:   +65.1%  $   117,345  DD:  5.7%  PF: 2.1  Tgt:51% Stp:26% Exp:23%
+# 7  B2 50EMA PB  RSI<40 S:1.0 T:False                            310 trd  WR: 59.7%  Avg: +1.50%  Tot:  +466.0%  $   246,324  DD:  8.6%  PF: 1.9  Tgt:28% Stp:16% Exp:57%
+# 8  B2 50EMA PB  RSI<40 S:0.3 T:False                            310 trd  WR: 57.4%  Avg: +1.48%  Tot:  +459.0%  $   259,664  DD:  7.1%  PF: 1.9  Tgt:27% Stp:21% Exp:52%
+# 9  B2 50EMA PB  RSI<40 S:1.5 T:True                             310 trd  WR: 69.7%  Avg: +1.44%  Tot:  +444.9%  $   230,308  DD:  9.1%  PF: 2.0  Tgt:24% Stp:28% Exp:48%
+#10  B2 50EMA PB  RSI<40 S:0.5 T:True                             310 trd  WR: 66.5%  Avg: +1.38%  Tot:  +427.3%  $   238,153  DD:  9.5%  PF: 2.0  Tgt:24% Stp:34% Exp:42%
+#11  F1 RSI Div  RSI<35 S:1.5 T:False                              43 trd  WR: 55.8%  Avg: +1.36%  Tot:   +58.3%  $   115,406  DD:  5.2%  PF: 2.0  Tgt:49% Stp:37% Exp:14%
+#12  B2 50EMA PB  RSI<40 S:0.3 T:True                             310 trd  WR: 65.5%  Avg: +1.34%  Tot:  +416.1%  $   234,977  DD:  9.4%  PF: 2.0  Tgt:24% Stp:35% Exp:41%
+#13  B2 50EMA PB  RSI<40 S:1.0 T:True                             310 trd  WR: 67.4%  Avg: +1.33%  Tot:  +412.7%  $   221,484  DD: 10.2%  PF: 1.9  Tgt:24% Stp:32% Exp:44%
+#14  E2 Engulf  RSI<45 S:1.5 T:False                               87 trd  WR: 63.2%  Avg: +1.21%  Tot:  +105.1%  $   126,203  DD:  6.0%  PF: 1.8  Tgt:46% Stp:23% Exp:31%
+#15  F1 RSI Div  RSI<40 S:2.0 T:False                             108 trd  WR: 57.4%  Avg: +1.16%  Tot:  +125.5%  $   135,955  DD:  6.9%  PF: 1.8  Tgt:47% Stp:30% Exp:23%
+#16  E2 Engulf  RSI<40 S:1.0 T:True                                39 trd  WR: 74.4%  Avg: +1.03%  Tot:   +40.3%  $   110,428  DD:  2.3%  PF: 2.3  Tgt:33% Stp:51% Exp:15%
+#17  B2 50EMA PB  RSI<45 S:1.5 T:False                           1865 trd  WR: 57.6%  Avg: +0.98%  Tot: +1834.2%  $ 2,298,968  DD: 13.2%  PF: 1.4  Tgt:32% Stp:16% Exp:51%
+#18  F1 RSI Div  RSI<40 S:1.5 T:False                             108 trd  WR: 51.9%  Avg: +0.97%  Tot:  +104.6%  $   129,104  DD:  6.9%  PF: 1.6  Tgt:45% Stp:42% Exp:13%
+#19  B2 50EMA PB  RSI<45 S:0.3 T:False                           1865 trd  WR: 52.3%  Avg: +0.95%  Tot: +1774.9%  $ 2,703,766  DD: 16.3%  PF: 1.5  Tgt:30% Stp:29% Exp:41%
+#20  B2 50EMA PB  RSI<45 S:0.5 T:False                           1865 trd  WR: 53.5%  Avg: +0.95%  Tot: +1768.4%  $ 2,532,196  DD: 17.0%  PF: 1.4  Tgt:31% Stp:27% Exp:42%
+
+==================================================================================================================================
+TOP 15 BY PROFIT FACTOR (min 30 trades)
+==================================================================================================================================
+# 1  E2 Engulf  RSI<40 S:1.5 T:False                               39 trd  WR: 71.8%  Avg: +2.07%  Tot:   +80.8%  $   120,988  DD:  2.8%  PF: 3.1  Tgt:56% Stp:15% Exp:28%
+# 2  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:True                          90 trd  WR: 20.0%  Avg: +0.74%  Tot:   +66.8%  $   117,776  DD:  1.9%  PF: 3.0  Tgt:9% Stp:87% Exp:4%
+# 3  E2 Engulf  RSI<40 S:1.0 T:False                               39 trd  WR: 69.2%  Avg: +1.96%  Tot:   +76.5%  $   120,198  DD:  2.3%  PF: 2.9  Tgt:56% Stp:20% Exp:23%
+# 4  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:False                         90 trd  WR: 15.6%  Avg: +0.77%  Tot:   +69.7%  $   118,616  DD:  2.1%  PF: 2.9  Tgt:9% Stp:84% Exp:7%
+# 5  E2 Engulf  RSI<40 S:0.5 T:False                               39 trd  WR: 59.0%  Avg: +1.56%  Tot:   +60.8%  $   116,145  DD:  2.8%  PF: 2.4  Tgt:51% Stp:33% Exp:15%
+# 6  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:True                          33 trd  WR: 27.3%  Avg: +0.74%  Tot:   +24.6%  $   106,226  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+# 7  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:False                         33 trd  WR: 24.2%  Avg: +0.74%  Tot:   +24.4%  $   106,188  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+# 8  E2 Engulf  RSI<40 S:1.0 T:True                                39 trd  WR: 74.4%  Avg: +1.03%  Tot:   +40.3%  $   110,428  DD:  2.3%  PF: 2.3  Tgt:33% Stp:51% Exp:15%
+# 9  F1 RSI Div  RSI<35 S:2.0 T:False                              43 trd  WR: 60.5%  Avg: +1.51%  Tot:   +65.1%  $   117,345  DD:  5.7%  PF: 2.1  Tgt:51% Stp:26% Exp:23%
+#10  B2 50EMA PB  RSI<40 S:1.5 T:True                             310 trd  WR: 69.7%  Avg: +1.44%  Tot:  +444.9%  $   230,308  DD:  9.1%  PF: 2.0  Tgt:24% Stp:28% Exp:48%
+#11  E2 Engulf  RSI<40 S:0.5 T:True                                39 trd  WR: 69.2%  Avg: +0.91%  Tot:   +35.5%  $   109,133  DD:  2.3%  PF: 2.0  Tgt:33% Stp:56% Exp:10%
+#12  E2 Engulf  RSI<40 S:1.5 T:True                                39 trd  WR: 76.9%  Avg: +0.94%  Tot:   +36.7%  $   109,202  DD:  2.8%  PF: 2.0  Tgt:33% Stp:51% Exp:15%
+#13  B2 50EMA PB  RSI<40 S:0.5 T:True                             310 trd  WR: 66.5%  Avg: +1.38%  Tot:  +427.3%  $   238,153  DD:  9.5%  PF: 2.0  Tgt:24% Stp:34% Exp:42%
+#14  F1 RSI Div  RSI<35 S:1.5 T:False                              43 trd  WR: 55.8%  Avg: +1.36%  Tot:   +58.3%  $   115,406  DD:  5.2%  PF: 2.0  Tgt:49% Stp:37% Exp:14%
+#15  B2 50EMA PB  RSI<40 S:0.3 T:True                             310 trd  WR: 65.5%  Avg: +1.34%  Tot:  +416.1%  $   234,977  DD:  9.4%  PF: 2.0  Tgt:24% Stp:35% Exp:41%
+
+==================================================================================================================================
+BEST RISK-ADJUSTED (min 30 trades, positive P&L, lowest DD)
+==================================================================================================================================
+# 1  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:True                          33 trd  WR: 27.3%  Avg: +0.74%  Tot:   +24.6%  $   106,226  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+# 2  A2 RSI@50EMA  RSI<35 Stp:1.5 Tr:False                         33 trd  WR: 24.2%  Avg: +0.74%  Tot:   +24.4%  $   106,188  DD:  1.4%  PF: 2.3  Tgt:6% Stp:73% Exp:21%
+# 3  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:True                          90 trd  WR: 20.0%  Avg: +0.74%  Tot:   +66.8%  $   117,776  DD:  1.9%  PF: 3.0  Tgt:9% Stp:87% Exp:4%
+# 4  A2 RSI@50EMA  RSI<40 Stp:0.5 Tr:False                         90 trd  WR: 15.6%  Avg: +0.77%  Tot:   +69.7%  $   118,616  DD:  2.1%  PF: 2.9  Tgt:9% Stp:84% Exp:7%
+# 5  E2 Engulf  RSI<40 S:0.5 T:True                                39 trd  WR: 69.2%  Avg: +0.91%  Tot:   +35.5%  $   109,133  DD:  2.3%  PF: 2.0  Tgt:33% Stp:56% Exp:10%
+# 6  E2 Engulf  RSI<40 S:1.0 T:True                                39 trd  WR: 74.4%  Avg: +1.03%  Tot:   +40.3%  $   110,428  DD:  2.3%  PF: 2.3  Tgt:33% Stp:51% Exp:15%
+# 7  E2 Engulf  RSI<40 S:1.0 T:False                               39 trd  WR: 69.2%  Avg: +1.96%  Tot:   +76.5%  $   120,198  DD:  2.3%  PF: 2.9  Tgt:56% Stp:20% Exp:23%
+# 8  E2 Engulf  RSI<40 S:0.5 T:False                               39 trd  WR: 59.0%  Avg: +1.56%  Tot:   +60.8%  $   116,145  DD:  2.8%  PF: 2.4  Tgt:51% Stp:33% Exp:15%
+# 9  E2 Engulf  RSI<40 S:1.5 T:True                                39 trd  WR: 76.9%  Avg: +0.94%  Tot:   +36.7%  $   109,202  DD:  2.8%  PF: 2.0  Tgt:33% Stp:51% Exp:15%
+#10  E2 Engulf  RSI<40 S:1.5 T:False                               39 trd  WR: 71.8%  Avg: +2.07%  Tot:   +80.8%  $   120,988  DD:  2.8%  PF: 3.1  Tgt:56% Stp:15% Exp:28%
+#11  A2 RSI@50EMA  RSI<40 Stp:1.0 Tr:False                        304 trd  WR: 17.1%  Avg: +0.54%  Tot:  +165.2%  $   149,497  DD:  4.0%  PF: 1.8  Tgt:10% Stp:83% Exp:8%
+#12  A2 RSI@50EMA  RSI<40 Stp:1.0 Tr:True                         304 trd  WR: 21.4%  Avg: +0.52%  Tot:  +157.9%  $   146,854  DD:  4.1%  PF: 1.8  Tgt:9% Stp:84% Exp:7%
+#13  F1 RSI Div  RSI<35 S:1.5 T:True                               43 trd  WR: 62.8%  Avg: +0.45%  Tot:   +19.5%  $   104,815  DD:  4.4%  PF: 1.4  Tgt:30% Stp:63% Exp:7%
+#14  E2 Engulf  RSI<45 S:0.5 T:False                               87 trd  WR: 50.6%  Avg: +0.80%  Tot:   +69.5%  $   118,235  DD:  4.8%  PF: 1.5  Tgt:39% Stp:46% Exp:15%
+#15  E2 Engulf  RSI<45 S:0.5 T:True                                87 trd  WR: 64.4%  Avg: +0.50%  Tot:   +43.8%  $   111,062  DD:  4.9%  PF: 1.5  Tgt:25% Stp:66% Exp:9%
+
+Total combos tested: 514
+Combos with >= 15 trades: 486
+Time: 2.2 minutes

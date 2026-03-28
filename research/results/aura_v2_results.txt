@@ -1,0 +1,251 @@
+Total parameter combos: 1872
+Found 517 symbols
+Downloading 3y data for 517 stocks...
+Got data for 515 stocks
+Pre-computing extended indicators...
+Pre-computed 515 stocks in 2.0s
+
+Running 1872 strategy combos across 515 stocks...
+
+  [500/1872] 27% done, ETA: 8.2m
+  [1000/1872] 53% done, ETA: 4.9m
+  [1500/1872] 80% done, ETA: 2.1m
+
+================================================================================
+AURA V2 MEGA TEST COMPLETE — 10.3 minutes
+================================================================================
+Total combos: 1872
+With 30+ trades & positive avg: 962
+With 20+ trades & positive avg: 1044
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 40 BY AURA SCORE (30+ trades, positive P&L)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 84.5  WideRange s:1.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 67.6%  Avg: +2.02%  Tot:   +68.6%  $   117,925  DD:  4.0%  PF: 2.1  Tgt:29% Stp:21% Exp:50%
+  AURA: 80.5  WideRange s:0.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 58.8%  Avg: +1.56%  Tot:   +53.0%  $   115,760  DD:  3.8%  PF: 1.8  Tgt:29% Stp:35% Exp:35%
+  AURA: 80.3  WideRange s:1.0 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 64.7%  Avg: +1.55%  Tot:   +52.6%  $   117,086  DD:  3.7%  PF: 1.7  Tgt:29% Stp:26% Exp:44%
+  AURA: 77.3  WideRange s:1.5 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.55%  Tot:   +52.7%  $   114,115  DD:  4.7%  PF: 1.6  Tgt:35% Stp:24% Exp:41%
+  AURA: 74.4  WideRange s:1.5 h:10 b:1.5 r:55 v:1.0                         42 trd  WR: 59.5%  Avg: +1.22%  Tot:   +51.3%  $   112,383  DD:  4.4%  PF: 1.6  Tgt:38% Stp:19% Exp:43%
+  AURA: 73.3  WideRange s:1.5 h:10 b:1.0 r:55 v:1.0                         72 trd  WR: 61.1%  Avg: +1.15%  Tot:   +82.9%  $   122,413  DD:  7.2%  PF: 1.5  Tgt:36% Stp:24% Exp:40%
+  AURA: 72.8  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:40                     124 trd  WR: 62.1%  Avg: +0.89%  Tot:  +110.1%  $   127,992  DD:  7.8%  PF: 1.5  Tgt:57% Stp:28% Exp:14%
+  AURA: 72.4  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:2.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AURA: 72.4  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:3.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AURA: 72.1  3BarPlay s:1.5 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 62.5%  Avg: +1.21%  Tot:   +38.8%  $   108,736  DD:  7.1%  PF: 1.6  Tgt:53% Stp:28% Exp:19%
+  AURA: 71.9  3BarPlay s:1.0 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 56.2%  Avg: +1.13%  Tot:   +36.3%  $   109,201  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AURA: 71.9  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.94%  Tot:   +88.7%  $   122,698  DD:  6.9%  PF: 1.5  Tgt:58% Stp:28% Exp:14%
+  AURA: 70.6  3BarPlay s:1.5 h:20 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 65.6%  Avg: +0.98%  Tot:   +59.8%  $   115,133  DD:  6.1%  PF: 1.5  Tgt:61% Stp:26% Exp:13%
+  AURA: 70.5  3BarPlay s:1.5 h:15 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.87%  Tot:   +82.2%  $   120,777  DD:  6.9%  PF: 1.5  Tgt:57% Stp:27% Exp:16%
+  AURA: 70.5  MomAccel s:1.5 h:20 sl:12 r:30-50                            158 trd  WR: 48.1%  Avg: +0.87%  Tot:  +137.2%  $   137,818  DD:  7.2%  PF: 1.4  Tgt:35% Stp:46% Exp:19%
+  AURA: 70.2  BBRevert s:1.5 h:15 r:35 bb:0.5 cp:50                         51 trd  WR: 56.9%  Avg: +0.97%  Tot:   +49.4%  $   113,468  DD:  5.6%  PF: 1.6  Tgt:24% Stp:18% Exp:59%
+  AURA: 70.2  3BarPlay s:1.5 h:15 d:2 r:50 b:0.5 cp:60                     113 trd  WR: 61.9%  Avg: +0.76%  Tot:   +85.8%  $   120,610  DD:  5.5%  PF: 1.4  Tgt:57% Stp:25% Exp:19%
+  AURA: 69.9  3BarPlay s:1.5 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 59.4%  Avg: +1.08%  Tot:   +34.7%  $   107,672  DD:  6.4%  PF: 1.5  Tgt:53% Stp:25% Exp:22%
+  AURA: 69.7  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:50                     113 trd  WR: 60.2%  Avg: +0.80%  Tot:   +90.1%  $   121,775  DD:  7.8%  PF: 1.4  Tgt:56% Stp:29% Exp:15%
+  AURA: 69.3  3BarPlay s:1.5 h:20 d:3 r:40 b:0.3 cp:50                      36 trd  WR: 58.3%  Avg: +0.96%  Tot:   +34.5%  $   107,250  DD:  4.4%  PF: 1.5  Tgt:53% Stp:28% Exp:19%
+  AURA: 69.2  WideRange s:1.0 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 52.9%  Avg: +1.14%  Tot:   +38.8%  $   113,112  DD:  3.7%  PF: 1.4  Tgt:32% Stp:32% Exp:35%
+  AURA: 69.1  WideRange s:1.0 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.14%  Tot:   +38.8%  $   113,179  DD:  4.6%  PF: 1.4  Tgt:38% Stp:35% Exp:26%
+  AURA: 69.0  DblSignal s:1.5 h:10 r:35 tr:False                           108 trd  WR: 53.7%  Avg: +0.70%  Tot:   +75.4%  $   115,917  DD:  6.1%  PF: 1.6  Tgt:23% Stp:18% Exp:59%
+  AURA: 68.7  MomAccel s:1.5 h:20 sl:12 r:35-50                            157 trd  WR: 47.8%  Avg: +0.79%  Tot:  +123.4%  $   133,215  DD:  7.2%  PF: 1.4  Tgt:35% Stp:46% Exp:19%
+  AURA: 68.6  MomAccel s:1.5 h:20 sl:12 r:30-55                            377 trd  WR: 50.4%  Avg: +0.66%  Tot:  +250.7%  $   174,620  DD:  9.9%  PF: 1.4  Tgt:43% Stp:45% Exp:13%
+  AURA: 68.5  3BarPlay s:1.0 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 53.1%  Avg: +1.03%  Tot:   +32.9%  $   108,276  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AURA: 68.5  MomAccel s:1.5 h:15 sl:12 r:30-55                            377 trd  WR: 52.5%  Avg: +0.62%  Tot:  +235.3%  $   167,541  DD: 10.0%  PF: 1.4  Tgt:37% Stp:43% Exp:20%
+  AURA: 68.4  3BarPlay s:1.5 h:15 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 63.9%  Avg: +0.86%  Tot:   +52.3%  $   113,041  DD:  5.4%  PF: 1.4  Tgt:61% Stp:25% Exp:15%
+  AURA: 68.4  DblSignal s:1.5 h:20 r:35 tr:False                           108 trd  WR: 58.3%  Avg: +0.87%  Tot:   +93.6%  $   123,190  DD:  9.6%  PF: 1.4  Tgt:41% Stp:34% Exp:25%
+  AURA: 68.3  Breakout s:2.0 h:10 v:1.3 tm:0.8 tr:False                    111 trd  WR: 55.9%  Avg: +0.73%  Tot:   +81.4%  $   121,800  DD:  7.5%  PF: 1.5  Tgt:19% Stp:29% Exp:52%
+  AURA: 68.3  WideRange s:1.5 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 61.8%  Avg: +1.10%  Tot:   +37.4%  $   113,359  DD:  5.7%  PF: 1.4  Tgt:41% Stp:29% Exp:29%
+  AURA: 68.2  DblSignal s:1.5 h:15 r:35 tr:True                            108 trd  WR: 69.4%  Avg: +0.52%  Tot:   +56.1%  $   115,716  DD:  4.2%  PF: 1.4  Tgt:21% Stp:51% Exp:28%
+  AURA: 68.2  DblSignal s:1.5 h:15 r:35 tr:False                           108 trd  WR: 56.5%  Avg: +0.78%  Tot:   +84.5%  $   120,091  DD:  7.6%  PF: 1.4  Tgt:32% Stp:30% Exp:38%
+  AURA: 68.0  DblSignal s:1.5 h:20 r:35 tr:True                            108 trd  WR: 71.3%  Avg: +0.55%  Tot:   +59.4%  $   116,603  DD:  5.0%  PF: 1.4  Tgt:27% Stp:58% Exp:15%
+  AURA: 67.9  MomAccel s:1.5 h:15 sl:12 r:35-55                            376 trd  WR: 52.4%  Avg: +0.59%  Tot:  +223.7%  $   162,823  DD: 10.0%  PF: 1.3  Tgt:37% Stp:43% Exp:20%
+  AURA: 67.8  EMARibbon s:0.3 h:15 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.20%  Tot:   +72.7%  $   119,591  DD:  2.2%  PF: 2.0  Tgt:8% Stp:92% Exp:0%
+  AURA: 67.8  MomAccel s:1.5 h:20 sl:12 r:35-55                            376 trd  WR: 50.3%  Avg: +0.63%  Tot:  +236.9%  $   168,788  DD:  9.9%  PF: 1.3  Tgt:43% Stp:45% Exp:13%
+  AURA: 67.7  EMARibbon s:0.3 h:10 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.19%  Tot:   +71.5%  $   119,258  DD:  2.2%  PF: 2.0  Tgt:7% Stp:92% Exp:1%
+  AURA: 67.5  3BarPlay s:1.5 h:15 d:3 r:50 b:0.3 cp:40                     124 trd  WR: 60.5%  Avg: +0.71%  Tot:   +88.0%  $   121,569  DD:  9.7%  PF: 1.4  Tgt:54% Stp:27% Exp:18%
+  AURA: 67.2  3BarPlay s:1.5 h:20 d:2 r:50 b:0.5 cp:60                     113 trd  WR: 63.7%  Avg: +0.64%  Tot:   +72.6%  $   120,895  DD:  5.6%  PF: 1.3  Tgt:58% Stp:27% Exp:15%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 30 BY PROFIT FACTOR (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  PF: 2.09  WideRange s:1.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 67.6%  Avg: +2.02%  Tot:   +68.6%  $   117,925  DD:  4.0%  PF: 2.1  Tgt:29% Stp:21% Exp:50%
+  PF: 2.02  EMARibbon s:0.3 h:15 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.20%  Tot:   +72.7%  $   119,591  DD:  2.2%  PF: 2.0  Tgt:8% Stp:92% Exp:0%
+  PF: 2.01  Dip21EMA s:0.3 h:20 r:45 ed:1.5 tr:True                      125 trd  WR: 20.0%  Avg: +0.36%  Tot:   +44.8%  $   111,684  DD:  2.4%  PF: 2.0  Tgt:14% Stp:86% Exp:0%
+  PF: 2.00  EMARibbon s:0.3 h:10 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.19%  Tot:   +71.5%  $   119,258  DD:  2.2%  PF: 2.0  Tgt:7% Stp:92% Exp:1%
+  PF: 2.00  Dip21EMA s:0.3 h:15 r:45 ed:1.5 tr:True                      125 trd  WR: 20.0%  Avg: +0.36%  Tot:   +44.6%  $   111,631  DD:  2.4%  PF: 2.0  Tgt:14% Stp:86% Exp:1%
+  PF: 1.98  EMARibbon s:0.3 h:15 r:50 tr:False                           371 trd  WR:  9.7%  Avg: +0.22%  Tot:   +79.9%  $   121,791  DD:  2.5%  PF: 2.0  Tgt:9% Stp:90% Exp:0%
+  PF: 1.96  EMARibbon s:0.3 h:10 r:50 tr:False                           371 trd  WR:  9.7%  Avg: +0.21%  Tot:   +78.4%  $   121,347  DD:  2.5%  PF: 2.0  Tgt:9% Stp:90% Exp:1%
+  PF: 1.96  Dip21EMA s:0.3 h:20 r:45 ed:1.5 tr:False                     125 trd  WR: 16.0%  Avg: +0.36%  Tot:   +45.1%  $   111,758  DD:  2.4%  PF: 2.0  Tgt:14% Stp:84% Exp:2%
+  PF: 1.95  EMARibbon s:0.3 h:20 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.18%  Tot:   +67.7%  $   118,133  DD:  2.2%  PF: 1.9  Tgt:8% Stp:92% Exp:0%
+  PF: 1.92  Dip21EMA s:0.3 h:15 r:45 ed:1.5 tr:False                     125 trd  WR: 16.0%  Avg: +0.35%  Tot:   +43.2%  $   111,218  DD:  2.4%  PF: 1.9  Tgt:14% Stp:84% Exp:2%
+  PF: 1.91  Dip21EMA s:0.3 h:20 r:45 ed:2.0 tr:True                      132 trd  WR: 19.7%  Avg: +0.33%  Tot:   +43.1%  $   111,189  DD:  2.3%  PF: 1.9  Tgt:14% Stp:86% Exp:0%
+  PF: 1.91  EMARibbon s:0.3 h:20 r:50 tr:False                           371 trd  WR:  9.4%  Avg: +0.20%  Tot:   +74.3%  $   120,099  DD:  2.5%  PF: 1.9  Tgt:9% Stp:91% Exp:0%
+  PF: 1.89  Dip21EMA s:0.3 h:15 r:45 ed:2.0 tr:True                      132 trd  WR: 19.7%  Avg: +0.32%  Tot:   +42.0%  $   110,888  DD:  2.3%  PF: 1.9  Tgt:12% Stp:86% Exp:2%
+  PF: 1.87  Dip21EMA s:0.3 h:10 r:45 ed:1.5 tr:True                      125 trd  WR: 20.0%  Avg: +0.31%  Tot:   +38.8%  $   110,048  DD:  2.4%  PF: 1.9  Tgt:12% Stp:85% Exp:3%
+  PF: 1.86  Dip21EMA s:0.3 h:20 r:45 ed:2.0 tr:False                     132 trd  WR: 15.2%  Avg: +0.33%  Tot:   +43.0%  $   111,172  DD:  2.5%  PF: 1.9  Tgt:14% Stp:85% Exp:2%
+  PF: 1.81  Dip21EMA s:0.3 h:15 r:45 ed:2.0 tr:False                     132 trd  WR: 15.2%  Avg: +0.30%  Tot:   +40.2%  $   110,386  DD:  2.5%  PF: 1.8  Tgt:12% Stp:85% Exp:3%
+  PF: 1.77  Dip21EMA s:0.3 h:10 r:45 ed:1.5 tr:False                     125 trd  WR: 16.0%  Avg: +0.29%  Tot:   +36.2%  $   109,334  DD:  2.4%  PF: 1.8  Tgt:12% Stp:84% Exp:4%
+  PF: 1.75  WideRange s:0.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 58.8%  Avg: +1.56%  Tot:   +53.0%  $   115,760  DD:  3.8%  PF: 1.8  Tgt:29% Stp:35% Exp:35%
+  PF: 1.74  Dip21EMA s:0.3 h:10 r:45 ed:2.0 tr:True                      132 trd  WR: 19.7%  Avg: +0.26%  Tot:   +34.9%  $   108,983  DD:  2.3%  PF: 1.7  Tgt:11% Stp:86% Exp:4%
+  PF: 1.72  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:2.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  PF: 1.72  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:3.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  PF: 1.70  WideRange s:1.0 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 64.7%  Avg: +1.55%  Tot:   +52.6%  $   117,086  DD:  3.7%  PF: 1.7  Tgt:29% Stp:26% Exp:44%
+  PF: 1.64  WideRange s:1.5 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.55%  Tot:   +52.7%  $   114,115  DD:  4.7%  PF: 1.6  Tgt:35% Stp:24% Exp:41%
+  PF: 1.64  Dip21EMA s:0.3 h:10 r:45 ed:2.0 tr:False                     132 trd  WR: 15.2%  Avg: +0.24%  Tot:   +32.0%  $   108,187  DD:  2.5%  PF: 1.6  Tgt:11% Stp:85% Exp:4%
+  PF: 1.62  3BarPlay s:1.0 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 56.2%  Avg: +1.13%  Tot:   +36.3%  $   109,201  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  PF: 1.61  EMARibbon s:0.5 h:10 r:50 tr:False                           704 trd  WR: 14.3%  Avg: +0.25%  Tot:  +173.9%  $   153,259  DD:  3.6%  PF: 1.6  Tgt:12% Stp:86% Exp:2%
+  PF: 1.61  EMARibbon s:0.5 h:15 r:50 tr:False                           704 trd  WR: 13.8%  Avg: +0.25%  Tot:  +174.7%  $   153,499  DD:  3.6%  PF: 1.6  Tgt:13% Stp:86% Exp:0%
+  PF: 1.59  3BarPlay s:1.5 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 62.5%  Avg: +1.21%  Tot:   +38.8%  $   108,736  DD:  7.1%  PF: 1.6  Tgt:53% Stp:28% Exp:19%
+  PF: 1.58  BBRevert s:1.5 h:15 r:35 bb:0.5 cp:50                         51 trd  WR: 56.9%  Avg: +0.97%  Tot:   +49.4%  $   113,468  DD:  5.6%  PF: 1.6  Tgt:24% Stp:18% Exp:59%
+  PF: 1.57  EMARibbon s:0.5 h:20 r:50 tr:False                           704 trd  WR: 13.5%  Avg: +0.23%  Tot:  +165.2%  $   149,920  DD:  3.6%  PF: 1.6  Tgt:13% Stp:86% Exp:0%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 30 BY WIN RATE (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  WR: 74.6%  DblSignal s:1.5 h:20 r:40 tr:True                            393 trd  WR: 74.6%  Avg: +0.26%  Tot:  +101.7%  $   120,563  DD: 15.7%  PF: 1.2  Tgt:26% Stp:67% Exp:7%
+  WR: 73.5%  Breakout s:2.0 h:10 v:1.5 tm:0.5 tr:True                      68 trd  WR: 73.5%  Avg: +0.11%  Tot:    +7.3%  $   101,647  DD:  5.5%  PF: 1.1  Tgt:15% Stp:62% Exp:24%
+  WR: 72.5%  DblSignal s:1.5 h:15 r:40 tr:True                            393 trd  WR: 72.5%  Avg: +0.21%  Tot:   +84.0%  $   115,901  DD: 17.1%  PF: 1.2  Tgt:23% Stp:62% Exp:15%
+  WR: 71.3%  DblSignal s:1.5 h:20 r:35 tr:True                            108 trd  WR: 71.3%  Avg: +0.55%  Tot:   +59.4%  $   116,603  DD:  5.0%  PF: 1.4  Tgt:27% Stp:58% Exp:15%
+  WR: 70.6%  SqzPop s:1.0 h:20 v:1.3 tm:0.8 tr:True                       126 trd  WR: 70.6%  Avg: +0.13%  Tot:   +15.8%  $   101,797  DD:  7.3%  PF: 1.1  Tgt:25% Stp:61% Exp:14%
+  WR: 70.6%  Breakout s:1.5 h:10 v:1.5 tm:0.5 tr:True                      68 trd  WR: 70.6%  Avg: +0.09%  Tot:    +6.1%  $   101,370  DD:  4.3%  PF: 1.1  Tgt:13% Stp:71% Exp:16%
+  WR: 70.3%  Breakout s:2.0 h:10 v:1.3 tm:0.5 tr:True                     111 trd  WR: 70.3%  Avg: +0.18%  Tot:   +19.5%  $   104,360  DD:  7.1%  PF: 1.2  Tgt:19% Stp:60% Exp:21%
+  WR: 69.4%  DblSignal s:1.5 h:15 r:35 tr:True                            108 trd  WR: 69.4%  Avg: +0.52%  Tot:   +56.1%  $   115,716  DD:  4.2%  PF: 1.4  Tgt:21% Stp:51% Exp:28%
+  WR: 69.1%  Breakout s:2.0 h:20 v:1.5 tm:0.5 tr:True                      68 trd  WR: 69.1%  Avg: +0.04%  Tot:    +2.7%  $   100,405  DD:  7.9%  PF: 1.0  Tgt:19% Stp:75% Exp:6%
+  WR: 68.5%  Breakout s:1.5 h:10 v:1.3 tm:0.5 tr:True                     111 trd  WR: 68.5%  Avg: +0.21%  Tot:   +23.4%  $   105,689  DD:  7.0%  PF: 1.2  Tgt:18% Stp:69% Exp:13%
+  WR: 68.2%  DblSignal s:1.0 h:20 r:40 tr:True                            393 trd  WR: 68.2%  Avg: +0.12%  Tot:   +46.2%  $   106,741  DD: 19.4%  PF: 1.1  Tgt:23% Stp:72% Exp:5%
+  WR: 67.6%  WideRange s:1.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 67.6%  Avg: +2.02%  Tot:   +68.6%  $   117,925  DD:  4.0%  PF: 2.1  Tgt:29% Stp:21% Exp:50%
+  WR: 67.6%  Breakout s:2.0 h:20 v:1.3 tm:0.5 tr:True                     111 trd  WR: 67.6%  Avg: +0.08%  Tot:    +9.3%  $   101,614  DD:  6.0%  PF: 1.1  Tgt:22% Stp:73% Exp:4%
+  WR: 67.5%  SqzPop s:0.5 h:20 v:1.3 tm:0.8 tr:True                       126 trd  WR: 67.5%  Avg: +0.03%  Tot:    +3.8%  $    99,025  DD:  8.3%  PF: 1.0  Tgt:24% Stp:66% Exp:10%
+  WR: 66.9%  DblSignal s:1.0 h:15 r:40 tr:True                            393 trd  WR: 66.9%  Avg: +0.12%  Tot:   +45.4%  $   106,241  DD: 19.7%  PF: 1.1  Tgt:21% Stp:69% Exp:11%
+  WR: 66.4%  DblSignal s:1.5 h:10 r:40 tr:True                            393 trd  WR: 66.4%  Avg: +0.05%  Tot:   +19.6%  $    99,972  DD: 18.5%  PF: 1.0  Tgt:19% Stp:51% Exp:30%
+  WR: 65.8%  Breakout s:2.0 h:15 v:1.3 tm:0.5 tr:True                     111 trd  WR: 65.8%  Avg: +0.04%  Tot:    +4.2%  $   100,371  DD:  6.8%  PF: 1.0  Tgt:22% Stp:69% Exp:9%
+  WR: 65.6%  3BarPlay s:1.5 h:20 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 65.6%  Avg: +0.98%  Tot:   +59.8%  $   115,133  DD:  6.1%  PF: 1.5  Tgt:61% Stp:26% Exp:13%
+  WR: 65.5%  3BarPlay s:1.5 h:20 d:2 r:50 b:1.0 cp:50                      55 trd  WR: 65.5%  Avg: +0.15%  Tot:    +8.2%  $   104,932  DD:  7.0%  PF: 1.1  Tgt:53% Stp:29% Exp:18%
+  WR: 65.2%  3BarPlay s:1.5 h:20 d:2 r:50 b:1.0 cp:60                      46 trd  WR: 65.2%  Avg: +0.38%  Tot:   +17.4%  $   106,729  DD:  7.0%  PF: 1.1  Tgt:54% Stp:28% Exp:17%
+  WR: 64.9%  Breakout s:1.5 h:15 v:1.3 tm:0.5 tr:True                     111 trd  WR: 64.9%  Avg: +0.15%  Tot:   +16.3%  $   103,767  DD:  7.0%  PF: 1.1  Tgt:21% Stp:76% Exp:4%
+  WR: 64.9%  3BarPlay s:1.5 h:20 d:2 r:50 b:1.0 cp:40                      57 trd  WR: 64.9%  Avg: +0.05%  Tot:    +2.8%  $   103,368  DD:  8.0%  PF: 1.0  Tgt:53% Stp:30% Exp:18%
+  WR: 64.8%  DblSignal s:1.0 h:20 r:35 tr:True                            108 trd  WR: 64.8%  Avg: +0.21%  Tot:   +22.5%  $   105,644  DD:  5.4%  PF: 1.2  Tgt:21% Stp:67% Exp:12%
+  WR: 64.7%  WideRange s:1.0 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 64.7%  Avg: +1.55%  Tot:   +52.6%  $   117,086  DD:  3.7%  PF: 1.7  Tgt:29% Stp:26% Exp:44%
+  WR: 64.0%  Breakout s:1.5 h:20 v:1.3 tm:0.5 tr:True                     111 trd  WR: 64.0%  Avg: +0.15%  Tot:   +16.2%  $   103,720  DD:  7.0%  PF: 1.1  Tgt:22% Stp:77% Exp:2%
+  WR: 63.9%  3BarPlay s:1.5 h:15 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 63.9%  Avg: +0.86%  Tot:   +52.3%  $   113,041  DD:  5.4%  PF: 1.4  Tgt:61% Stp:25% Exp:15%
+  WR: 63.7%  3BarPlay s:1.5 h:20 d:2 r:50 b:0.5 cp:60                     113 trd  WR: 63.7%  Avg: +0.64%  Tot:   +72.6%  $   120,895  DD:  5.6%  PF: 1.3  Tgt:58% Stp:27% Exp:15%
+  WR: 63.6%  3BarPlay s:1.5 h:10 d:2 r:50 b:1.0 cp:50                      55 trd  WR: 63.6%  Avg: +0.48%  Tot:   +26.3%  $   106,019  DD:  7.1%  PF: 1.2  Tgt:44% Stp:24% Exp:33%
+  WR: 63.4%  SqzPop s:1.0 h:20 v:1.0 tm:1.0 tr:True                       254 trd  WR: 63.4%  Avg: +0.23%  Tot:   +59.6%  $   110,949  DD: 17.6%  PF: 1.1  Tgt:23% Stp:54% Exp:22%
+  WR: 63.2%  3BarPlay s:1.5 h:10 d:2 r:50 b:1.0 cp:40                      57 trd  WR: 63.2%  Avg: +0.37%  Tot:   +20.9%  $   104,439  DD:  7.1%  PF: 1.2  Tgt:44% Stp:25% Exp:32%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 30 BY AVG P&L (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  AVG:+2.02%  WideRange s:1.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 67.6%  Avg: +2.02%  Tot:   +68.6%  $   117,925  DD:  4.0%  PF: 2.1  Tgt:29% Stp:21% Exp:50%
+  AVG:+1.56%  WideRange s:0.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 58.8%  Avg: +1.56%  Tot:   +53.0%  $   115,760  DD:  3.8%  PF: 1.8  Tgt:29% Stp:35% Exp:35%
+  AVG:+1.55%  WideRange s:1.0 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 64.7%  Avg: +1.55%  Tot:   +52.6%  $   117,086  DD:  3.7%  PF: 1.7  Tgt:29% Stp:26% Exp:44%
+  AVG:+1.55%  WideRange s:1.5 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.55%  Tot:   +52.7%  $   114,115  DD:  4.7%  PF: 1.6  Tgt:35% Stp:24% Exp:41%
+  AVG:+1.22%  WideRange s:1.5 h:10 b:1.5 r:55 v:1.0                         42 trd  WR: 59.5%  Avg: +1.22%  Tot:   +51.3%  $   112,383  DD:  4.4%  PF: 1.6  Tgt:38% Stp:19% Exp:43%
+  AVG:+1.21%  3BarPlay s:1.5 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 62.5%  Avg: +1.21%  Tot:   +38.8%  $   108,736  DD:  7.1%  PF: 1.6  Tgt:53% Stp:28% Exp:19%
+  AVG:+1.15%  WideRange s:1.5 h:10 b:1.0 r:55 v:1.0                         72 trd  WR: 61.1%  Avg: +1.15%  Tot:   +82.9%  $   122,413  DD:  7.2%  PF: 1.5  Tgt:36% Stp:24% Exp:40%
+  AVG:+1.14%  WideRange s:1.0 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 52.9%  Avg: +1.14%  Tot:   +38.8%  $   113,112  DD:  3.7%  PF: 1.4  Tgt:32% Stp:32% Exp:35%
+  AVG:+1.14%  WideRange s:1.0 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.14%  Tot:   +38.8%  $   113,179  DD:  4.6%  PF: 1.4  Tgt:38% Stp:35% Exp:26%
+  AVG:+1.13%  3BarPlay s:1.0 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 56.2%  Avg: +1.13%  Tot:   +36.3%  $   109,201  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AVG:+1.10%  WideRange s:1.5 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 61.8%  Avg: +1.10%  Tot:   +37.4%  $   113,359  DD:  5.7%  PF: 1.4  Tgt:41% Stp:29% Exp:29%
+  AVG:+1.08%  3BarPlay s:1.5 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 59.4%  Avg: +1.08%  Tot:   +34.7%  $   107,672  DD:  6.4%  PF: 1.5  Tgt:53% Stp:25% Exp:22%
+  AVG:+1.06%  WideRange s:0.5 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 50.0%  Avg: +1.06%  Tot:   +36.2%  $   110,953  DD:  4.7%  PF: 1.4  Tgt:32% Stp:44% Exp:24%
+  AVG:+1.04%  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:2.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AVG:+1.04%  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:3.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AVG:+1.03%  3BarPlay s:1.0 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 53.1%  Avg: +1.03%  Tot:   +32.9%  $   108,276  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AVG:+0.98%  3BarPlay s:1.5 h:20 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 65.6%  Avg: +0.98%  Tot:   +59.8%  $   115,133  DD:  6.1%  PF: 1.5  Tgt:61% Stp:26% Exp:13%
+  AVG:+0.97%  BBRevert s:1.5 h:15 r:35 bb:0.5 cp:50                         51 trd  WR: 56.9%  Avg: +0.97%  Tot:   +49.4%  $   113,468  DD:  5.6%  PF: 1.6  Tgt:24% Stp:18% Exp:59%
+  AVG:+0.96%  3BarPlay s:1.5 h:20 d:3 r:40 b:0.3 cp:50                      36 trd  WR: 58.3%  Avg: +0.96%  Tot:   +34.5%  $   107,250  DD:  4.4%  PF: 1.5  Tgt:53% Stp:28% Exp:19%
+  AVG:+0.94%  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.94%  Tot:   +88.7%  $   122,698  DD:  6.9%  PF: 1.5  Tgt:58% Stp:28% Exp:14%
+  AVG:+0.89%  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:40                     124 trd  WR: 62.1%  Avg: +0.89%  Tot:  +110.1%  $   127,992  DD:  7.8%  PF: 1.5  Tgt:57% Stp:28% Exp:14%
+  AVG:+0.88%  3BarPlay s:1.0 h:20 d:3 r:40 b:0.3 cp:50                      36 trd  WR: 52.8%  Avg: +0.88%  Tot:   +31.8%  $   107,601  DD:  3.4%  PF: 1.5  Tgt:50% Stp:39% Exp:11%
+  AVG:+0.87%  3BarPlay s:1.5 h:15 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.87%  Tot:   +82.2%  $   120,777  DD:  6.9%  PF: 1.5  Tgt:57% Stp:27% Exp:16%
+  AVG:+0.87%  MomAccel s:1.5 h:20 sl:12 r:30-50                            158 trd  WR: 48.1%  Avg: +0.87%  Tot:  +137.2%  $   137,818  DD:  7.2%  PF: 1.4  Tgt:35% Stp:46% Exp:19%
+  AVG:+0.87%  DblSignal s:1.5 h:20 r:35 tr:False                           108 trd  WR: 58.3%  Avg: +0.87%  Tot:   +93.6%  $   123,190  DD:  9.6%  PF: 1.4  Tgt:41% Stp:34% Exp:25%
+  AVG:+0.87%  GapRecov s:1.5 h:15 g:-2.0 r:45 cp:60                         60 trd  WR: 48.3%  Avg: +0.87%  Tot:   +52.4%  $   114,673  DD:  7.4%  PF: 1.2  Tgt:27% Stp:33% Exp:40%
+  AVG:+0.86%  3BarPlay s:1.5 h:15 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 63.9%  Avg: +0.86%  Tot:   +52.3%  $   113,041  DD:  5.4%  PF: 1.4  Tgt:61% Stp:25% Exp:15%
+  AVG:+0.86%  WideRange s:0.5 h:10 b:1.0 r:55 v:1.0                         72 trd  WR: 52.8%  Avg: +0.86%  Tot:   +61.7%  $   117,970  DD:  8.6%  PF: 1.4  Tgt:33% Stp:40% Exp:26%
+  AVG:+0.85%  WideRange s:0.5 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 50.0%  Avg: +0.85%  Tot:   +28.9%  $   108,942  DD:  5.1%  PF: 1.3  Tgt:35% Stp:47% Exp:18%
+  AVG:+0.82%  WideRange s:1.0 h:10 b:1.0 r:55 v:1.0                         72 trd  WR: 56.9%  Avg: +0.82%  Tot:   +59.0%  $   118,420  DD:  6.4%  PF: 1.4  Tgt:35% Stp:32% Exp:33%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 20 BY ENDING EQUITY (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  $ 1,030,238  EMARibbon s:0.5 h:10 r:60 tr:False                          4720 trd  WR: 34.3%  Avg: +0.21%  Tot:  +992.6%  $ 1,030,238  DD: 16.1%  PF: 1.2  Tgt:28% Stp:64% Exp:8%
+  $ 1,027,087  EMARibbon s:1.0 h:20 r:60 tr:False                          4786 trd  WR: 43.1%  Avg: +0.21%  Tot: +1017.2%  $ 1,027,087  DD: 26.1%  PF: 1.1  Tgt:41% Stp:56% Exp:3%
+  $ 1,015,901  EMARibbon s:0.5 h:20 r:60 tr:False                          4720 trd  WR: 32.6%  Avg: +0.21%  Tot:  +992.0%  $ 1,015,901  DD: 18.9%  PF: 1.2  Tgt:32% Stp:67% Exp:1%
+  $   984,113  Dip21EMA s:0.5 h:10 r:55 ed:1.0 tr:False                    4186 trd  WR: 43.9%  Avg: +0.23%  Tot:  +979.1%  $   984,113  DD: 30.6%  PF: 1.2  Tgt:30% Stp:49% Exp:21%
+  $   928,784  Dip21EMA s:0.5 h:10 r:55 ed:1.5 tr:False                    5041 trd  WR: 41.8%  Avg: +0.19%  Tot:  +962.6%  $   928,784  DD: 28.4%  PF: 1.1  Tgt:28% Stp:52% Exp:20%
+  $   908,951  EMARibbon s:0.5 h:15 r:60 tr:False                          4720 trd  WR: 32.9%  Avg: +0.20%  Tot:  +945.8%  $   908,951  DD: 17.1%  PF: 1.2  Tgt:31% Stp:66% Exp:3%
+  $   893,790  Dip21EMA s:0.3 h:10 r:55 ed:1.5 tr:False                    4930 trd  WR: 38.6%  Avg: +0.19%  Tot:  +937.0%  $   893,790  DD: 19.6%  PF: 1.1  Tgt:27% Stp:56% Exp:17%
+  $   884,702  EMARibbon s:1.0 h:15 r:60 tr:False                          4786 trd  WR: 43.4%  Avg: +0.20%  Tot:  +959.2%  $   884,702  DD: 24.2%  PF: 1.1  Tgt:39% Stp:54% Exp:6%
+  $   863,588  Dip21EMA s:0.5 h:10 r:55 ed:2.0 tr:False                    5124 trd  WR: 41.8%  Avg: +0.18%  Tot:  +937.3%  $   863,588  DD: 30.3%  PF: 1.1  Tgt:28% Stp:52% Exp:20%
+  $   861,034  Dip21EMA s:0.5 h:15 r:55 ed:1.0 tr:False                    4186 trd  WR: 42.0%  Avg: +0.23%  Tot:  +942.6%  $   861,034  DD: 36.6%  PF: 1.1  Tgt:35% Stp:54% Exp:11%
+  $   848,884  EMARibbon s:0.3 h:20 r:60 tr:False                          4481 trd  WR: 28.3%  Avg: +0.20%  Tot:  +901.9%  $   848,884  DD: 14.5%  PF: 1.2  Tgt:28% Stp:72% Exp:1%
+  $   846,498  Dip21EMA s:0.3 h:15 r:55 ed:1.5 tr:False                    4930 trd  WR: 36.9%  Avg: +0.19%  Tot:  +932.7%  $   846,498  DD: 28.5%  PF: 1.1  Tgt:31% Stp:60% Exp:8%
+  $   840,772  Dip21EMA s:0.3 h:10 r:55 ed:1.0 tr:False                    4150 trd  WR: 40.2%  Avg: +0.22%  Tot:  +901.3%  $   840,772  DD: 22.2%  PF: 1.2  Tgt:28% Stp:54% Exp:18%
+  $   827,335  Dip21EMA s:0.3 h:10 r:55 ed:2.0 tr:False                    5011 trd  WR: 38.7%  Avg: +0.18%  Tot:  +905.4%  $   827,335  DD: 19.9%  PF: 1.1  Tgt:27% Stp:56% Exp:17%
+  $   809,342  Dip21EMA s:0.5 h:15 r:55 ed:1.5 tr:False                    5041 trd  WR: 40.0%  Avg: +0.18%  Tot:  +930.2%  $   809,342  DD: 34.0%  PF: 1.1  Tgt:33% Stp:56% Exp:10%
+  $   807,401  EMARibbon s:0.3 h:10 r:60 tr:False                          4481 trd  WR: 29.6%  Avg: +0.20%  Tot:  +877.8%  $   807,401  DD: 14.4%  PF: 1.2  Tgt:25% Stp:69% Exp:6%
+  $   800,820  EMARibbon s:0.3 h:15 r:60 tr:False                          4481 trd  WR: 28.5%  Avg: +0.20%  Tot:  +877.7%  $   800,820  DD: 15.0%  PF: 1.2  Tgt:27% Stp:71% Exp:2%
+  $   786,979  Dip21EMA s:0.3 h:15 r:55 ed:1.0 tr:False                    4150 trd  WR: 38.4%  Avg: +0.21%  Tot:  +886.9%  $   786,979  DD: 31.5%  PF: 1.1  Tgt:32% Stp:59% Exp:9%
+  $   783,237  Dip21EMA s:0.5 h:20 r:55 ed:1.0 tr:False                    4186 trd  WR: 41.2%  Avg: +0.22%  Tot:  +901.6%  $   783,237  DD: 42.0%  PF: 1.1  Tgt:38% Stp:57% Exp:6%
+  $   775,266  Dip21EMA s:0.3 h:20 r:55 ed:1.5 tr:False                    4930 trd  WR: 36.1%  Avg: +0.18%  Tot:  +896.9%  $   775,266  DD: 30.3%  PF: 1.1  Tgt:33% Stp:62% Exp:5%
+
+────────────────────────────────────────────────────────────────────────────────
+BEST PER STRATEGY FAMILY (20+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  3BarPlay         AURA: 82.9  3BarPlay s:1.5 h:20 d:3 r:40 b:0.5 cp:50                      23 trd  WR: 65.2%  Avg: +1.59%  Tot:   +36.6%  $   107,880  DD:  3.5%  PF: 1.9  Tgt:56% Stp:26% Exp:17%
+  BBRevert         AURA: 70.2  BBRevert s:1.5 h:15 r:35 bb:0.5 cp:50                         51 trd  WR: 56.9%  Avg: +0.97%  Tot:   +49.4%  $   113,468  DD:  5.6%  PF: 1.6  Tgt:24% Stp:18% Exp:59%
+  Breakout         AURA: 68.3  Breakout s:2.0 h:10 v:1.3 tm:0.8 tr:False                    111 trd  WR: 55.9%  Avg: +0.73%  Tot:   +81.4%  $   121,800  DD:  7.5%  PF: 1.5  Tgt:19% Stp:29% Exp:52%
+  DblSignal        AURA: 69.0  DblSignal s:1.5 h:10 r:35 tr:False                           108 trd  WR: 53.7%  Avg: +0.70%  Tot:   +75.4%  $   115,917  DD:  6.1%  PF: 1.6  Tgt:23% Stp:18% Exp:59%
+  Dip21EMA         AURA: 64.0  Dip21EMA s:0.3 h:15 r:45 ed:1.5 tr:True                      125 trd  WR: 20.0%  Avg: +0.36%  Tot:   +44.6%  $   111,631  DD:  2.4%  PF: 2.0  Tgt:14% Stp:86% Exp:1%
+  EMARibbon        AURA: 67.8  EMARibbon s:0.3 h:15 r:50 tr:True                            371 trd  WR: 20.5%  Avg: +0.20%  Tot:   +72.7%  $   119,591  DD:  2.2%  PF: 2.0  Tgt:8% Stp:92% Exp:0%
+  GapRecov         AURA: 63.8  GapRecov s:1.5 h:15 g:-1.0 r:45 cp:60                        191 trd  WR: 49.7%  Avg: +0.67%  Tot:  +128.8%  $   146,360  DD: 11.9%  PF: 1.2  Tgt:22% Stp:35% Exp:43%
+  InsideBreak      AURA: 62.5  InsideBreak s:1.5 h:20 b:0.8 t:2.5                           835 trd  WR: 56.0%  Avg: +0.59%  Tot:  +489.6%  $   224,039  DD: 17.0%  PF: 1.2  Tgt:46% Stp:35% Exp:19%
+  MACDShift        AURA: 63.9  MACDShift s:0.5 h:10 r:60 t:3.5 tr:False                     691 trd  WR: 30.2%  Avg: +0.46%  Tot:  +315.8%  $   216,245  DD:  7.2%  PF: 1.5  Tgt:22% Stp:69% Exp:8%
+  MomAccel         AURA: 70.5  MomAccel s:1.5 h:20 sl:12 r:30-50                            158 trd  WR: 48.1%  Avg: +0.87%  Tot:  +137.2%  $   137,818  DD:  7.2%  PF: 1.4  Tgt:35% Stp:46% Exp:19%
+  RSIRecov         AURA: 55.5  RSIRecov s:1.5 h:20 r:30-55 t:2.5                            298 trd  WR: 53.4%  Avg: +0.41%  Tot:  +121.7%  $   119,925  DD: 24.0%  PF: 1.1  Tgt:25% Stp:27% Exp:48%
+  SqzPop           AURA: 67.0  SqzPop s:1.0 h:20 v:1.0 tm:1.5 tr:False                      254 trd  WR: 50.0%  Avg: +0.74%  Tot:  +187.9%  $   144,869  DD: 12.3%  PF: 1.3  Tgt:20% Stp:35% Exp:44%
+  VolSpikeRev      AURA: 75.9  VolSpikeRev s:0.5 h:15 v:2.5 r:40 cp:30 t:2.5                 25 trd  WR: 56.0%  Avg: +1.11%  Tot:   +27.6%  $   107,021  DD:  2.7%  PF: 1.8  Tgt:36% Stp:40% Exp:24%
+  WideRange        AURA: 85.0  WideRange s:1.5 h:10 b:1.0 r:45 v:1.3                         22 trd  WR: 72.7%  Avg: +2.66%  Tot:   +58.5%  $   114,089  DD:  2.2%  PF: 2.8  Tgt:23% Stp:18% Exp:59%
+
+────────────────────────────────────────────────────────────────────────────────
+STRATEGIES WITH >= 50% WIN RATE AND 30+ TRADES (453 found)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 84.5  WideRange s:1.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 67.6%  Avg: +2.02%  Tot:   +68.6%  $   117,925  DD:  4.0%  PF: 2.1  Tgt:29% Stp:21% Exp:50%
+  AURA: 80.5  WideRange s:0.5 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 58.8%  Avg: +1.56%  Tot:   +53.0%  $   115,760  DD:  3.8%  PF: 1.8  Tgt:29% Stp:35% Exp:35%
+  AURA: 80.3  WideRange s:1.0 h:10 b:1.0 r:45 v:1.0                         34 trd  WR: 64.7%  Avg: +1.55%  Tot:   +52.6%  $   117,086  DD:  3.7%  PF: 1.7  Tgt:29% Stp:26% Exp:44%
+  AURA: 77.3  WideRange s:1.5 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.55%  Tot:   +52.7%  $   114,115  DD:  4.7%  PF: 1.6  Tgt:35% Stp:24% Exp:41%
+  AURA: 74.4  WideRange s:1.5 h:10 b:1.5 r:55 v:1.0                         42 trd  WR: 59.5%  Avg: +1.22%  Tot:   +51.3%  $   112,383  DD:  4.4%  PF: 1.6  Tgt:38% Stp:19% Exp:43%
+  AURA: 73.3  WideRange s:1.5 h:10 b:1.0 r:55 v:1.0                         72 trd  WR: 61.1%  Avg: +1.15%  Tot:   +82.9%  $   122,413  DD:  7.2%  PF: 1.5  Tgt:36% Stp:24% Exp:40%
+  AURA: 72.8  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:40                     124 trd  WR: 62.1%  Avg: +0.89%  Tot:  +110.1%  $   127,992  DD:  7.8%  PF: 1.5  Tgt:57% Stp:28% Exp:14%
+  AURA: 72.4  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:2.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AURA: 72.4  VolSpikeRev s:1.5 h:15 v:2.0 r:40 cp:50 t:3.5                 33 trd  WR: 60.6%  Avg: +1.04%  Tot:   +34.2%  $   108,099  DD:  6.3%  PF: 1.7  Tgt:33% Stp:15% Exp:52%
+  AURA: 72.1  3BarPlay s:1.5 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 62.5%  Avg: +1.21%  Tot:   +38.8%  $   108,736  DD:  7.1%  PF: 1.6  Tgt:53% Stp:28% Exp:19%
+  AURA: 71.9  3BarPlay s:1.0 h:20 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 56.2%  Avg: +1.13%  Tot:   +36.3%  $   109,201  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AURA: 71.9  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.94%  Tot:   +88.7%  $   122,698  DD:  6.9%  PF: 1.5  Tgt:58% Stp:28% Exp:14%
+  AURA: 70.6  3BarPlay s:1.5 h:20 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 65.6%  Avg: +0.98%  Tot:   +59.8%  $   115,133  DD:  6.1%  PF: 1.5  Tgt:61% Stp:26% Exp:13%
+  AURA: 70.5  3BarPlay s:1.5 h:15 d:3 r:50 b:0.3 cp:60                      94 trd  WR: 62.8%  Avg: +0.87%  Tot:   +82.2%  $   120,777  DD:  6.9%  PF: 1.5  Tgt:57% Stp:27% Exp:16%
+  AURA: 70.2  BBRevert s:1.5 h:15 r:35 bb:0.5 cp:50                         51 trd  WR: 56.9%  Avg: +0.97%  Tot:   +49.4%  $   113,468  DD:  5.6%  PF: 1.6  Tgt:24% Stp:18% Exp:59%
+  AURA: 70.2  3BarPlay s:1.5 h:15 d:2 r:50 b:0.5 cp:60                     113 trd  WR: 61.9%  Avg: +0.76%  Tot:   +85.8%  $   120,610  DD:  5.5%  PF: 1.4  Tgt:57% Stp:25% Exp:19%
+  AURA: 69.9  3BarPlay s:1.5 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 59.4%  Avg: +1.08%  Tot:   +34.7%  $   107,672  DD:  6.4%  PF: 1.5  Tgt:53% Stp:25% Exp:22%
+  AURA: 69.7  3BarPlay s:1.5 h:20 d:3 r:50 b:0.3 cp:50                     113 trd  WR: 60.2%  Avg: +0.80%  Tot:   +90.1%  $   121,775  DD:  7.8%  PF: 1.4  Tgt:56% Stp:29% Exp:15%
+  AURA: 69.3  3BarPlay s:1.5 h:20 d:3 r:40 b:0.3 cp:50                      36 trd  WR: 58.3%  Avg: +0.96%  Tot:   +34.5%  $   107,250  DD:  4.4%  PF: 1.5  Tgt:53% Stp:28% Exp:19%
+  AURA: 69.2  WideRange s:1.0 h:15 b:1.0 r:45 v:1.0                         34 trd  WR: 52.9%  Avg: +1.14%  Tot:   +38.8%  $   113,112  DD:  3.7%  PF: 1.4  Tgt:32% Stp:32% Exp:35%
+  AURA: 69.1  WideRange s:1.0 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 55.9%  Avg: +1.14%  Tot:   +38.8%  $   113,179  DD:  4.6%  PF: 1.4  Tgt:38% Stp:35% Exp:26%
+  AURA: 69.0  DblSignal s:1.5 h:10 r:35 tr:False                           108 trd  WR: 53.7%  Avg: +0.70%  Tot:   +75.4%  $   115,917  DD:  6.1%  PF: 1.6  Tgt:23% Stp:18% Exp:59%
+  AURA: 68.6  MomAccel s:1.5 h:20 sl:12 r:30-55                            377 trd  WR: 50.4%  Avg: +0.66%  Tot:  +250.7%  $   174,620  DD:  9.9%  PF: 1.4  Tgt:43% Stp:45% Exp:13%
+  AURA: 68.5  3BarPlay s:1.0 h:15 d:2 r:40 b:0.5 cp:60                      32 trd  WR: 53.1%  Avg: +1.03%  Tot:   +32.9%  $   108,276  DD:  4.8%  PF: 1.6  Tgt:50% Stp:34% Exp:16%
+  AURA: 68.5  MomAccel s:1.5 h:15 sl:12 r:30-55                            377 trd  WR: 52.5%  Avg: +0.62%  Tot:  +235.3%  $   167,541  DD: 10.0%  PF: 1.4  Tgt:37% Stp:43% Exp:20%
+  AURA: 68.4  3BarPlay s:1.5 h:15 d:3 r:50 b:0.5 cp:60                      61 trd  WR: 63.9%  Avg: +0.86%  Tot:   +52.3%  $   113,041  DD:  5.4%  PF: 1.4  Tgt:61% Stp:25% Exp:15%
+  AURA: 68.4  DblSignal s:1.5 h:20 r:35 tr:False                           108 trd  WR: 58.3%  Avg: +0.87%  Tot:   +93.6%  $   123,190  DD:  9.6%  PF: 1.4  Tgt:41% Stp:34% Exp:25%
+  AURA: 68.3  Breakout s:2.0 h:10 v:1.3 tm:0.8 tr:False                    111 trd  WR: 55.9%  Avg: +0.73%  Tot:   +81.4%  $   121,800  DD:  7.5%  PF: 1.5  Tgt:19% Stp:29% Exp:52%
+  AURA: 68.3  WideRange s:1.5 h:20 b:1.0 r:45 v:1.0                         34 trd  WR: 61.8%  Avg: +1.10%  Tot:   +37.4%  $   113,359  DD:  5.7%  PF: 1.4  Tgt:41% Stp:29% Exp:29%
+  AURA: 68.2  DblSignal s:1.5 h:15 r:35 tr:True                            108 trd  WR: 69.4%  Avg: +0.52%  Tot:   +56.1%  $   115,716  DD:  4.2%  PF: 1.4  Tgt:21% Stp:51% Exp:28%
+
+================================================================================
+SUMMARY
+================================================================================
+  Best AURA score: 84.5 — WideRange s:1.5 h:10 b:1.0 r:45 v:1.0
+    34 trades, 67.6% WR, +2.02% avg, PF:2.09, DD:4.0%
+  Best 50%+ WR: 67.6% — WideRange s:1.5 h:10 b:1.0 r:45 v:1.0
+    34 trades, +2.02% avg, PF:2.09, DD:4.0%
+  Time: 10.3 minutes
+

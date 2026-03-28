@@ -1,0 +1,13 @@
+Total bars checked: 2477
+Pass VP: 2477
+Pass EZ<=0.20: 636
+  + green candle: 208
+  + RSI<50: 550
+  + vol>=0.8: 422
+  + vol>=1.0: 259
+  + strong close>=0.5: 263
+  + green AND RSI<50: 158
+  + fib hit: 132
+  + fib AND basic: 28
+  + score>=3: 165
+  + score>=4: 47

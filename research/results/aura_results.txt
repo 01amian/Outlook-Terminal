@@ -1,0 +1,505 @@
+Universes: S&P500=503, NDX100=101, Combined=517
+Downloading data...
+Downloading 3y data for 517 stocks...
+Got data for 515 stocks
+Pre-computing extended indicators...
+Pre-computed 515 stocks in 3.6s
+
+================================================================================
+AURA MEGA TEST — SEARCHING FOR 70% WR, 1:3 RR
+================================================================================
+
+Testing CONFLUENCE strategies...
+  [100 combos tested, 100 valid, 46s]
+  [200 combos tested, 200 valid, 69s]
+  [300 combos tested, 300 valid, 92s]
+  [400 combos tested, 400 valid, 116s]
+  [500 combos tested, 500 valid, 139s]
+  [600 combos tested, 600 valid, 163s]
+  [700 combos tested, 700 valid, 187s]
+  [800 combos tested, 800 valid, 211s]
+  [900 combos tested, 900 valid, 217s]
+  [1000 combos tested, 1000 valid, 222s]
+  [1100 combos tested, 1100 valid, 227s]
+  [1200 combos tested, 1200 valid, 231s]
+  [1300 combos tested, 1300 valid, 236s]
+  [1400 combos tested, 1400 valid, 241s]
+  [1500 combos tested, 1500 valid, 246s]
+  [1600 combos tested, 1600 valid, 251s]
+  [1700 combos tested, 1700 valid, 271s]
+  [1800 combos tested, 1800 valid, 295s]
+  [1900 combos tested, 1900 valid, 319s]
+  [2000 combos tested, 2000 valid, 343s]
+  [2100 combos tested, 2100 valid, 367s]
+  [2200 combos tested, 2200 valid, 391s]
+  [2300 combos tested, 2300 valid, 415s]
+  [2400 combos tested, 2400 valid, 440s]
+After confluence: 2430 combos, 2430 valid
+Testing CANDLE CONFLUENCE strategies...
+  [2500 combos tested, 2500 valid, 464s]
+  [2600 combos tested, 2600 valid, 489s]
+  [2700 combos tested, 2700 valid, 513s]
+  [2800 combos tested, 2800 valid, 528s]
+  [2900 combos tested, 2900 valid, 533s]
+  [3000 combos tested, 3000 valid, 538s]
+  [3100 combos tested, 3100 valid, 548s]
+  [3200 combos tested, 3200 valid, 573s]
+  [3300 combos tested, 3300 valid, 598s]
+  [3400 combos tested, 3400 valid, 649s]
+After candle confluence: 3402 combos, 3402 valid
+Testing MEAN REVERSION strategies...
+  [3700 combos tested, 3439 valid, 731s]
+  [4500 combos tested, 3492 valid, 816s]
+After mean reversion: 4860 combos, 3564 valid
+Testing DEEP OVERSOLD strategies...
+  [5000 combos tested, 3580 valid, 921s]
+  [5200 combos tested, 3635 valid, 961s]
+  [5500 combos tested, 3749 valid, 1022s]
+  [5700 combos tested, 3801 valid, 1063s]
+  [6700 combos tested, 3854 valid, 1127s]
+  [6800 combos tested, 3913 valid, 1148s]
+  [7000 combos tested, 3965 valid, 1190s]
+  [7200 combos tested, 4017 valid, 1232s]
+  [7400 combos tested, 4070 valid, 1273s]
+After deep oversold: 7668 combos, 4104 valid
+Testing POWER TREND strategies...
+  [7700 combos tested, 4136 valid, 1324s]
+  [7800 combos tested, 4236 valid, 1345s]
+  [7900 combos tested, 4336 valid, 1365s]
+  [8000 combos tested, 4436 valid, 1386s]
+  [8100 combos tested, 4536 valid, 1406s]
+  [8200 combos tested, 4636 valid, 1427s]
+  [8300 combos tested, 4736 valid, 1448s]
+  [8400 combos tested, 4822 valid, 1455s]
+  [8500 combos tested, 4918 valid, 1459s]
+  [8600 combos tested, 5018 valid, 1463s]
+  [8700 combos tested, 5118 valid, 1467s]
+  [8800 combos tested, 5218 valid, 1471s]
+  [8900 combos tested, 5318 valid, 1475s]
+  [9000 combos tested, 5418 valid, 1486s]
+  [9100 combos tested, 5518 valid, 1507s]
+  [9200 combos tested, 5618 valid, 1528s]
+  [9300 combos tested, 5718 valid, 1550s]
+  [9400 combos tested, 5818 valid, 1571s]
+  [9500 combos tested, 5918 valid, 1592s]
+  [9600 combos tested, 6018 valid, 1613s]
+After power trend: 9612 combos, 6030 valid
+Testing ENGULFING AT SUPPORT strategies...
+  [9800 combos tested, 6137 valid, 1654s]
+  [9900 combos tested, 6210 valid, 1674s]
+  [10100 combos tested, 6229 valid, 1682s]
+  [10300 combos tested, 6304 valid, 1709s]
+  [10400 combos tested, 6377 valid, 1730s]
+After engulfing: 10476 combos, 6426 valid
+Testing HAMMER AT SUPPORT strategies...
+  [10500 combos tested, 6450 valid, 1750s]
+  [10700 combos tested, 6578 valid, 1773s]
+  [10800 combos tested, 6678 valid, 1794s]
+After hammer: 10800 combos, 6678 valid
+Testing BB SQUEEZE strategies...
+  [10900 combos tested, 6778 valid, 1814s]
+  [11000 combos tested, 6866 valid, 1829s]
+  [11100 combos tested, 6936 valid, 1833s]
+  [11200 combos tested, 7024 valid, 1850s]
+After squeeze: 11286 combos, 7110 valid
+Testing VOLUME REVERSAL strategies...
+  [11300 combos tested, 7124 valid, 1871s]
+  [11400 combos tested, 7206 valid, 1891s]
+  [11500 combos tested, 7306 valid, 1912s]
+  [11600 combos tested, 7394 valid, 1932s]
+  [11700 combos tested, 7488 valid, 1952s]
+  [11800 combos tested, 7582 valid, 1973s]
+  [11900 combos tested, 7670 valid, 1993s]
+  [12000 combos tested, 7770 valid, 2013s]
+  [12400 combos tested, 7837 valid, 2032s]
+  [12800 combos tested, 7964 valid, 2058s]
+  [12900 combos tested, 8058 valid, 2079s]
+  [13000 combos tested, 8158 valid, 2100s]
+  [13100 combos tested, 8240 valid, 2121s]
+  [13200 combos tested, 8340 valid, 2142s]
+  [13300 combos tested, 8428 valid, 2163s]
+  [13400 combos tested, 8522 valid, 2184s]
+After volume reversal: 13473 combos, 8595 valid
+Testing 3-BAR REVERSAL strategies...
+After 3-bar reversal: 14445 combos, 8595 valid
+Testing GAP RECOVERY strategies...
+  [14500 combos tested, 8641 valid, 2356s]
+  [14600 combos tested, 8732 valid, 2377s]
+  [14700 combos tested, 8823 valid, 2397s]
+  [15000 combos tested, 9024 valid, 2421s]
+  [15100 combos tested, 9088 valid, 2426s]
+  [15200 combos tested, 9179 valid, 2447s]
+  [15300 combos tested, 9270 valid, 2468s]
+  [15400 combos tested, 9361 valid, 2489s]
+After gap recovery: 15417 combos, 9378 valid
+Testing DOUBLE BOTTOM strategies...
+  [15500 combos tested, 9411 valid, 2510s]
+  [15800 combos tested, 9589 valid, 2572s]
+  [15900 combos tested, 9672 valid, 2592s]
+  [16500 combos tested, 9785 valid, 2637s]
+  [16700 combos tested, 9916 valid, 2679s]
+  [16800 combos tested, 9963 valid, 2700s]
+After double bottom: 16875 combos, 10026 valid
+Testing RSI DIVERGENCE strategies...
+  [17600 combos tested, 10382 valid, 2811s]
+  [17700 combos tested, 10464 valid, 2831s]
+  [17800 combos tested, 10546 valid, 2852s]
+After RSI divergence: 17847 combos, 10593 valid
+Testing MORNING STAR strategies...
+  [17900 combos tested, 10628 valid, 2873s]
+After morning star: 18090 combos, 10701 valid
+Testing THREE WHITE SOLDIERS strategies...
+  [18100 combos tested, 10711 valid, 2900s]
+  [18300 combos tested, 10884 valid, 2928s]
+After three white: 18333 combos, 10917 valid
+
+================================================================================
+AURA MEGA TEST COMPLETE — 18333 combos tested, 10917 with 15+ trades, 48.9 minutes
+================================================================================
+
+Results with 30+ trades: 9342
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 50 BY AURA SCORE (optimized for 70% WR + 1:3 RR)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 76.1    NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False               31 trd  WR: 58.1%  Avg: +2.11%  PF: 2.1  DD:  5.9%  WinRR: 1.7  $   117,409  Tgt:32% Stp:42% Exp:26%
+  AURA: 75.9    NDX100|EngSupp S:1.0 R:50 H:20 T:5.0 V:False               31 trd  WR: 58.1%  Avg: +2.16%  PF: 2.1  DD:  5.9%  WinRR: 1.6  $   117,751  Tgt:19% Stp:42% Exp:39%
+  AURA: 75.8    NDX100|EngSupp S:1.0 R:50 H:15 T:4.0 V:False               31 trd  WR: 61.3%  Avg: +1.98%  PF: 2.2  DD:  5.1%  WinRR: 1.5  $   116,288  Tgt:26% Stp:32% Exp:42%
+  AURA: 75.5    NDX100|EngSupp S:1.0 R:50 H:20 T:3.0 V:False               31 trd  WR: 58.1%  Avg: +2.02%  PF: 2.0  DD:  5.9%  WinRR: 1.6  $   116,630  Tgt:39% Stp:42% Exp:19%
+  AURA: 75.4    NDX100|EngSupp S:1.0 R:50 H:15 T:5.0 V:False               31 trd  WR: 61.3%  Avg: +1.92%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,779  Tgt:13% Stp:32% Exp:55%
+  AURA: 75.4    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 40.6%  Avg: +1.86%  PF: 2.2  DD:  4.3%  WinRR: 2.7  $   115,497  Tgt:6% Stp:53% Exp:41%
+  AURA: 75.3    NDX100|EngSupp S:1.0 R:50 H:15 T:3.0 V:False               31 trd  WR: 61.3%  Avg: +1.90%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,562  Tgt:32% Stp:32% Exp:36%
+  AURA: 74.1    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 40.6%  Avg: +1.74%  PF: 2.1  DD:  4.3%  WinRR: 2.5  $   114,442  Tgt:16% Stp:53% Exp:31%
+  AURA: 72.8    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 43.8%  Avg: +1.88%  PF: 2.1  DD:  5.1%  WinRR: 2.2  $   115,688  Tgt:6% Stp:44% Exp:50%
+  AURA: 72.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0            43 trd  WR: 51.2%  Avg: +2.07%  PF: 2.1  DD:  3.7%  WinRR: 1.6  $   124,045  Tgt:19% Stp:42% Exp:40%
+  AURA: 72.2    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0            43 trd  WR: 53.5%  Avg: +1.99%  PF: 2.1  DD:  3.1%  WinRR: 1.4  $   122,685  Tgt:26% Stp:42% Exp:33%
+  AURA: 71.7    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 43.8%  Avg: +1.76%  PF: 2.1  DD:  5.1%  WinRR: 2.1  $   114,631  Tgt:16% Stp:44% Exp:41%
+  AURA: 71.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0           117 trd  WR: 52.1%  Avg: +2.02%  PF: 2.2  DD:  5.3%  WinRR: 1.5  $   176,920  Tgt:15% Stp:42% Exp:43%
+  AURA: 71.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0             120 trd  WR: 51.7%  Avg: +2.00%  PF: 2.1  DD:  5.3%  WinRR: 1.5  $   178,515  Tgt:15% Stp:42% Exp:42%
+  AURA: 71.0    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0              44 trd  WR: 50.0%  Avg: +1.88%  PF: 2.0  DD:  4.6%  WinRR: 1.6  $   122,070  Tgt:18% Stp:43% Exp:39%
+  AURA: 70.7    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0            97 trd  WR: 50.5%  Avg: +1.86%  PF: 2.0  DD:  6.1%  WinRR: 1.6  $   154,518  Tgt:14% Stp:44% Exp:41%
+  AURA: 70.6    NDX100|VolRev S:0.3 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 31.2%  Avg: +1.55%  PF: 1.8  DD:  4.3%  WinRR: 3.6  $   112,551  Tgt:19% Stp:69% Exp:12%
+  AURA: 70.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0           117 trd  WR: 53.0%  Avg: +1.83%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   167,210  Tgt:21% Stp:42% Exp:37%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0             120 trd  WR: 52.5%  Avg: +1.82%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   168,820  Tgt:22% Stp:42% Exp:36%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0              44 trd  WR: 52.3%  Avg: +1.80%  PF: 1.9  DD:  4.6%  WinRR: 1.4  $   120,731  Tgt:25% Stp:43% Exp:32%
+  AURA: 70.0    NDX100|EngSupp S:0.7 R:50 H:20 T:4.0 V:False               31 trd  WR: 51.6%  Avg: +1.37%  PF: 1.8  DD:  5.1%  WinRR: 1.8  $   110,872  Tgt:26% Stp:48% Exp:26%
+  AURA: 70.0    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:5.0            74 trd  WR: 50.0%  Avg: +1.80%  PF: 2.0  DD:  5.8%  WinRR: 1.5  $   137,646  Tgt:15% Stp:43% Exp:42%
+  AURA: 69.9    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:5.0            59 trd  WR: 49.2%  Avg: +1.78%  PF: 1.9  DD:  4.0%  WinRR: 1.6  $   128,885  Tgt:17% Stp:46% Exp:37%
+  AURA: 69.6    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:4.0            97 trd  WR: 51.5%  Avg: +1.74%  PF: 2.0  DD:  6.1%  WinRR: 1.4  $   149,864  Tgt:22% Stp:44% Exp:34%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:4.0            74 trd  WR: 51.4%  Avg: +1.71%  PF: 2.0  DD:  4.5%  WinRR: 1.4  $   135,174  Tgt:20% Stp:43% Exp:36%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0            73 trd  WR: 49.3%  Avg: +1.78%  PF: 1.9  DD:  4.7%  WinRR: 1.6  $   136,769  Tgt:18% Stp:45% Exp:37%
+  AURA: 69.5    NDX100|VolRev S:0.5 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 34.4%  Avg: +1.40%  PF: 1.6  DD:  5.2%  WinRR: 2.9  $   111,212  Tgt:19% Stp:66% Exp:16%
+  AURA: 69.4    NDX100|EngSupp S:0.7 R:50 H:20 T:5.0 V:False               31 trd  WR: 51.6%  Avg: +1.37%  PF: 1.8  DD:  5.1%  WinRR: 1.7  $   110,776  Tgt:16% Stp:48% Exp:36%
+  AURA: 69.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0              99 trd  WR: 49.5%  Avg: +1.74%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   151,274  Tgt:14% Stp:46% Exp:40%
+  AURA: 69.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0              75 trd  WR: 49.3%  Avg: +1.81%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   138,716  Tgt:17% Stp:45% Exp:37%
+  AURA: 68.8    NDX100|EngSupp S:0.7 R:50 H:20 T:3.0 V:False               31 trd  WR: 51.6%  Avg: +1.28%  PF: 1.7  DD:  5.1%  WinRR: 1.7  $   110,136  Tgt:32% Stp:48% Exp:19%
+  AURA: 68.7    ALL|EngSupp S:1.0 R:50 H:20 T:4.0 V:True                   48 trd  WR: 47.9%  Avg: +1.64%  PF: 1.9  DD:  6.8%  WinRR: 1.7  $   121,021  Tgt:23% Stp:44% Exp:33%
+  AURA: 68.7    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:3.0            43 trd  WR: 53.5%  Avg: +1.58%  PF: 1.9  DD:  3.1%  WinRR: 1.3  $   117,428  Tgt:37% Stp:42% Exp:21%
+  AURA: 68.7    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:4.0            59 trd  WR: 50.8%  Avg: +1.69%  PF: 1.9  DD:  4.0%  WinRR: 1.4  $   126,740  Tgt:25% Stp:46% Exp:29%
+  AURA: 68.7    NDX100|VolRev S:1.0 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 46.9%  Avg: +1.88%  PF: 1.8  DD:  4.7%  WinRR: 1.8  $   116,183  Tgt:19% Stp:50% Exp:31%
+  AURA: 68.5    SP500|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 59.4%  Avg: +1.53%  PF: 1.9  DD:  3.4%  WinRR: 0.9  $   137,097  Tgt:15% Stp:44% Exp:42%
+  AURA: 68.3    SP500|MeanRev S:0.3 R:40 H:10 BB:1.5 E:True T:0.5          30 trd  WR: 36.7%  Avg: +0.60%  PF: 1.6  DD:  2.0%  WinRR: 2.8  $   104,496  Tgt:30% Stp:63% Exp:7%
+  AURA: 68.2    SP500|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 64.5%  Avg: +1.59%  PF: 1.8  DD:  6.7%  WinRR: 0.7  $   121,545  Tgt:21% Stp:47% Exp:32%
+  AURA: 68.1    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:3.0           32 trd  WR: 40.6%  Avg: +1.25%  PF: 1.8  DD:  4.3%  WinRR: 2.2  $   110,182  Tgt:22% Stp:53% Exp:25%
+  AURA: 68.0    SP500|DeepOS S:0.5 R:35 H:15 D:3 T:0.07 V:False            31 trd  WR: 41.9%  Avg: +0.92%  PF: 1.7  DD:  3.1%  WinRR: 2.2  $   107,189  Tgt:29% Stp:58% Exp:13%
+  AURA: 68.0    NDX100|VolRev S:0.3 R:45 H:20 V:1.5 BB:3.0 T:4.0           32 trd  WR: 31.2%  Avg: +1.16%  PF: 1.6  DD:  4.3%  WinRR: 3.3  $   109,245  Tgt:25% Stp:69% Exp:6%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:5.0              76 trd  WR: 48.7%  Avg: +1.64%  PF: 1.9  DD:  5.8%  WinRR: 1.5  $   134,756  Tgt:14% Stp:45% Exp:41%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:4.0              99 trd  WR: 50.5%  Avg: +1.62%  PF: 1.9  DD:  6.1%  WinRR: 1.4  $   146,718  Tgt:21% Stp:46% Exp:33%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:5.0              60 trd  WR: 48.3%  Avg: +1.65%  PF: 1.8  DD:  4.7%  WinRR: 1.6  $   126,833  Tgt:17% Stp:47% Exp:37%
+  AURA: 67.9    SP500|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 61.5%  Avg: +1.51%  PF: 1.9  DD:  3.6%  WinRR: 0.7  $   134,377  Tgt:15% Stp:38% Exp:48%
+  AURA: 67.7    SP500|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 64.6%  Avg: +1.41%  PF: 1.8  DD:  4.6%  WinRR: 0.7  $   131,688  Tgt:18% Stp:45% Exp:38%
+  AURA: 67.7    NDX100|3White S:0.3 R:65 H:20 T:4.0                        40 trd  WR: 35.0%  Avg: +1.19%  PF: 1.7  DD:  7.2%  WinRR: 2.6  $   111,778  Tgt:20% Stp:62% Exp:18%
+  AURA: 67.7    NDX100|3White S:0.3 R:65 H:20 T:5.0                        40 trd  WR: 35.0%  Avg: +1.17%  PF: 1.7  DD:  6.9%  WinRR: 2.6  $   111,471  Tgt:12% Stp:62% Exp:25%
+  AURA: 67.6    ALL|EngSupp S:1.0 R:50 H:20 T:5.0 V:True                   48 trd  WR: 45.8%  Avg: +1.57%  PF: 1.8  DD:  7.4%  WinRR: 1.8  $   120,072  Tgt:17% Stp:44% Exp:40%
+  AURA: 67.5    NDX100|3White S:0.3 R:65 H:15 T:5.0                        40 trd  WR: 35.0%  Avg: +1.20%  PF: 1.7  DD:  5.3%  WinRR: 2.5  $   111,631  Tgt:10% Stp:62% Exp:28%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 40 BY WIN RATE (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 67.7    SP500|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 64.6%  Avg: +1.41%  PF: 1.8  DD:  4.6%  WinRR: 0.7  $   131,688  Tgt:18% Stp:45% Exp:38%
+  AURA: 68.2    SP500|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 64.5%  Avg: +1.59%  PF: 1.8  DD:  6.7%  WinRR: 0.7  $   121,545  Tgt:21% Stp:47% Exp:32%
+  AURA: 64.8    ALL|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True                102 trd  WR: 63.7%  Avg: +1.21%  PF: 1.6  DD:  7.0%  WinRR: 0.7  $   128,439  Tgt:18% Stp:46% Exp:36%
+  AURA: 63.1    ALL|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True                 67 trd  WR: 62.7%  Avg: +1.12%  PF: 1.5  DD:  6.7%  WinRR: 0.7  $   115,200  Tgt:19% Stp:49% Exp:31%
+  AURA: 67.9    SP500|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 61.5%  Avg: +1.51%  PF: 1.9  DD:  3.6%  WinRR: 0.7  $   134,377  Tgt:15% Stp:38% Exp:48%
+  AURA: 75.3    NDX100|EngSupp S:1.0 R:50 H:15 T:3.0 V:False               31 trd  WR: 61.3%  Avg: +1.90%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,562  Tgt:32% Stp:32% Exp:36%
+  AURA: 75.8    NDX100|EngSupp S:1.0 R:50 H:15 T:4.0 V:False               31 trd  WR: 61.3%  Avg: +1.98%  PF: 2.2  DD:  5.1%  WinRR: 1.5  $   116,288  Tgt:26% Stp:32% Exp:42%
+  AURA: 75.4    NDX100|EngSupp S:1.0 R:50 H:15 T:5.0 V:False               31 trd  WR: 61.3%  Avg: +1.92%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,779  Tgt:13% Stp:32% Exp:55%
+  AURA: 65.0    ALL|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True                102 trd  WR: 60.8%  Avg: +1.32%  PF: 1.7  DD:  5.5%  WinRR: 0.7  $   131,385  Tgt:15% Stp:39% Exp:46%
+  AURA: 66.6    SP500|Squeeze S:0.5 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 60.4%  Avg: +1.30%  PF: 1.7  DD:  3.6%  WinRR: 0.8  $   129,779  Tgt:18% Stp:50% Exp:32%
+  AURA: 64.5    SP500|Squeeze S:0.7 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 60.4%  Avg: +1.17%  PF: 1.6  DD:  4.0%  WinRR: 0.8  $   125,056  Tgt:18% Stp:49% Exp:33%
+  AURA: 64.1    ALL|Squeeze S:0.5 H:20 V:1.3 T:1.5 Tr:True                102 trd  WR: 59.8%  Avg: +1.15%  PF: 1.6  DD:  6.4%  WinRR: 0.8  $   127,294  Tgt:18% Stp:51% Exp:31%
+  AURA: 62.1    ALL|Squeeze S:0.7 H:20 V:1.3 T:1.5 Tr:True                102 trd  WR: 59.8%  Avg: +1.01%  PF: 1.5  DD:  6.9%  WinRR: 0.8  $   122,264  Tgt:18% Stp:50% Exp:32%
+  AURA: 67.3    SP500|Squeeze S:0.5 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 59.7%  Avg: +1.50%  PF: 1.8  DD:  5.4%  WinRR: 0.9  $   120,595  Tgt:21% Stp:50% Exp:29%
+  AURA: 64.8    SP500|Squeeze S:0.7 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 59.7%  Avg: +1.33%  PF: 1.6  DD:  6.0%  WinRR: 0.8  $   117,342  Tgt:21% Stp:50% Exp:29%
+  AURA: 66.1    SP500|Squeeze S:1.0 H:20 V:1.5 T:2.0 Tr:True               62 trd  WR: 59.7%  Avg: +1.70%  PF: 1.8  DD:  8.6%  WinRR: 0.8  $   121,046  Tgt:11% Stp:44% Exp:45%
+  AURA: 68.5    SP500|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 59.4%  Avg: +1.53%  PF: 1.9  DD:  3.4%  WinRR: 0.9  $   137,097  Tgt:15% Stp:44% Exp:42%
+  AURA: 66.6    SP500|Squeeze S:0.7 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 59.4%  Avg: +1.42%  PF: 1.8  DD:  3.7%  WinRR: 0.8  $   132,597  Tgt:15% Stp:43% Exp:43%
+  AURA: 66.2    ALL|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True                102 trd  WR: 58.8%  Avg: +1.38%  PF: 1.8  DD:  4.8%  WinRR: 0.9  $   134,861  Tgt:15% Stp:45% Exp:40%
+  AURA: 64.3    ALL|Squeeze S:0.7 H:15 V:1.3 T:1.5 Tr:True                102 trd  WR: 58.8%  Avg: +1.26%  PF: 1.7  DD:  5.1%  WinRR: 0.8  $   129,987  Tgt:15% Stp:44% Exp:41%
+  AURA: 65.4    SP500|Squeeze S:1.0 H:20 V:1.3 T:2.0 Tr:True               96 trd  WR: 58.3%  Avg: +1.53%  PF: 1.7  DD:  5.0%  WinRR: 0.8  $   132,082  Tgt:12% Stp:40% Exp:49%
+  AURA: 62.6    ALL|Squeeze S:0.5 H:20 V:1.5 T:1.5 Tr:True                 67 trd  WR: 58.2%  Avg: +1.10%  PF: 1.5  DD:  5.7%  WinRR: 0.9  $   114,946  Tgt:19% Stp:52% Exp:28%
+  AURA: 60.6    ALL|Squeeze S:0.7 H:20 V:1.5 T:1.5 Tr:True                 67 trd  WR: 58.2%  Avg: +0.92%  PF: 1.4  DD:  6.0%  WinRR: 0.8  $   111,484  Tgt:19% Stp:52% Exp:28%
+  AURA: 61.9    ALL|Squeeze S:1.0 H:20 V:1.5 T:2.0 Tr:True                 67 trd  WR: 58.2%  Avg: +1.30%  PF: 1.5  DD:  8.6%  WinRR: 0.8  $   116,094  Tgt:10% Stp:45% Exp:45%
+  AURA: 75.5    NDX100|EngSupp S:1.0 R:50 H:20 T:3.0 V:False               31 trd  WR: 58.1%  Avg: +2.02%  PF: 2.0  DD:  5.9%  WinRR: 1.6  $   116,630  Tgt:39% Stp:42% Exp:19%
+  AURA: 76.1    NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False               31 trd  WR: 58.1%  Avg: +2.11%  PF: 2.1  DD:  5.9%  WinRR: 1.7  $   117,409  Tgt:32% Stp:42% Exp:26%
+  AURA: 75.9    NDX100|EngSupp S:1.0 R:50 H:20 T:5.0 V:False               31 trd  WR: 58.1%  Avg: +2.16%  PF: 2.1  DD:  5.9%  WinRR: 1.6  $   117,751  Tgt:19% Stp:42% Exp:39%
+  AURA: 63.6    ALL|Squeeze S:1.0 H:20 V:1.3 T:2.0 Tr:True                102 trd  WR: 57.8%  Avg: +1.41%  PF: 1.6  DD:  7.0%  WinRR: 0.8  $   131,587  Tgt:12% Stp:40% Exp:48%
+  AURA: 61.3    ALL|EngSupp S:1.0 R:40 H:10 T:3.0 V:False                  33 trd  WR: 57.6%  Avg: +0.54%  PF: 1.6  DD:  3.8%  WinRR: 0.8  $   104,478  Tgt:3% Stp:15% Exp:82%
+  AURA: 61.3    ALL|EngSupp S:1.0 R:40 H:10 T:4.0 V:False                  33 trd  WR: 57.6%  Avg: +0.54%  PF: 1.6  DD:  3.8%  WinRR: 0.8  $   104,478  Tgt:3% Stp:15% Exp:82%
+  AURA: 61.1    ALL|EngSupp S:1.0 R:40 H:10 T:5.0 V:False                  33 trd  WR: 57.6%  Avg: +0.52%  PF: 1.6  DD:  3.8%  WinRR: 0.8  $   104,352  Tgt:0% Stp:15% Exp:85%
+  AURA: 63.3    SP500|Squeeze S:1.0 H:15 V:1.5 T:1.5 Tr:True               62 trd  WR: 56.5%  Avg: +1.43%  PF: 1.7  DD:  6.0%  WinRR: 0.8  $   118,257  Tgt:14% Stp:40% Exp:45%
+  AURA: 60.5    SP500|EngSupp S:1.0 R:40 H:10 T:3.0 V:False                32 trd  WR: 56.2%  Avg: +0.53%  PF: 1.5  DD:  3.8%  WinRR: 0.8  $   104,246  Tgt:3% Stp:16% Exp:81%
+  AURA: 60.5    SP500|EngSupp S:1.0 R:40 H:10 T:4.0 V:False                32 trd  WR: 56.2%  Avg: +0.53%  PF: 1.5  DD:  3.8%  WinRR: 0.8  $   104,246  Tgt:3% Stp:16% Exp:81%
+  AURA: 60.2    SP500|EngSupp S:1.0 R:40 H:10 T:5.0 V:False                32 trd  WR: 56.2%  Avg: +0.51%  PF: 1.5  DD:  3.8%  WinRR: 0.8  $   104,120  Tgt:0% Stp:16% Exp:84%
+  AURA: 62.7    SP500|Squeeze S:1.0 H:10 V:1.3 T:1.5 Tr:True               96 trd  WR: 56.2%  Avg: +1.09%  PF: 1.8  DD:  3.5%  WinRR: 0.7  $   124,264  Tgt:12% Stp:24% Exp:64%
+  AURA: 65.0    SP500|Squeeze S:1.0 H:15 V:1.3 T:2.0 Tr:True               96 trd  WR: 56.2%  Avg: +1.53%  PF: 1.8  DD:  4.3%  WinRR: 0.8  $   133,491  Tgt:7% Stp:33% Exp:59%
+  AURA: 63.1    ALL|Squeeze S:1.0 H:15 V:1.3 T:2.0 Tr:True                102 trd  WR: 55.9%  Avg: +1.39%  PF: 1.7  DD:  5.5%  WinRR: 0.8  $   132,330  Tgt:8% Stp:34% Exp:58%
+  AURA: 61.9    SP500|Squeeze S:0.5 H:10 V:1.3 T:1.5 Tr:True               96 trd  WR: 55.2%  Avg: +0.99%  PF: 1.7  DD:  4.2%  WinRR: 0.8  $   122,540  Tgt:12% Stp:32% Exp:55%
+  AURA: 60.1    SP500|Squeeze S:0.7 H:10 V:1.3 T:1.5 Tr:True               96 trd  WR: 55.2%  Avg: +0.89%  PF: 1.6  DD:  4.7%  WinRR: 0.7  $   119,253  Tgt:12% Stp:32% Exp:55%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 40 BY PROFIT FACTOR (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:True               49 trd  WR:  8.2%  Avg: +0.28%  PF: 2.7  DD:  0.8%  WinRR:28.8  $   103,464  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:True               49 trd  WR:  8.2%  Avg: +0.28%  PF: 2.7  DD:  0.8%  WinRR:28.8  $   103,464  Tgt:6% Stp:92% Exp:2%
+  AURA: 60.9    NDX100|PwrTr9 S:0.5 T:4.0 H:15 R:25-50 G:True              30 trd  WR: 10.0%  Avg: +0.70%  PF: 2.7  DD:  2.3%  WinRR:18.3  $   105,215  Tgt:7% Stp:90% Exp:3%
+  AURA: 60.9    NDX100|PwrTr9 S:0.5 T:4.0 H:15 R:30-50 G:True              30 trd  WR: 10.0%  Avg: +0.70%  PF: 2.7  DD:  2.3%  WinRR:18.3  $   105,215  Tgt:7% Stp:90% Exp:3%
+  AURA: 59.4    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:True                 50 trd  WR:  8.0%  Avg: +0.27%  PF: 2.7  DD:  0.9%  WinRR:28.8  $   103,438  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.4    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:True                 50 trd  WR:  8.0%  Avg: +0.27%  PF: 2.7  DD:  0.9%  WinRR:28.8  $   103,438  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:True               49 trd  WR:  8.2%  Avg: +0.27%  PF: 2.6  DD:  0.8%  WinRR:27.9  $   103,263  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:True               49 trd  WR:  8.2%  Avg: +0.27%  PF: 2.6  DD:  0.8%  WinRR:27.9  $   103,263  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.3    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:True                 50 trd  WR:  8.0%  Avg: +0.26%  PF: 2.6  DD:  0.9%  WinRR:27.9  $   103,237  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.3    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:True                 50 trd  WR:  8.0%  Avg: +0.26%  PF: 2.6  DD:  0.9%  WinRR:27.9  $   103,237  Tgt:6% Stp:92% Exp:2%
+  AURA: 58.9    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:False             136 trd  WR:  7.4%  Avg: +0.27%  PF: 2.5  DD:  1.9%  WinRR:55.2  $   109,605  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.9    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:False             136 trd  WR:  7.4%  Avg: +0.27%  PF: 2.5  DD:  1.9%  WinRR:55.2  $   109,605  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.8    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:False               137 trd  WR:  7.3%  Avg: +0.27%  PF: 2.5  DD:  1.9%  WinRR:55.2  $   109,577  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.8    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:False               137 trd  WR:  7.3%  Avg: +0.27%  PF: 2.5  DD:  1.9%  WinRR:55.2  $   109,577  Tgt:3% Stp:93% Exp:4%
+  AURA: 60.8    NDX100|PwrTr9 S:0.5 T:4.0 H:20 R:25-50 G:True              30 trd  WR: 10.0%  Avg: +0.62%  PF: 2.5  DD:  2.3%  WinRR:15.3  $   104,579  Tgt:7% Stp:90% Exp:3%
+  AURA: 60.8    NDX100|PwrTr9 S:0.5 T:4.0 H:20 R:30-50 G:True              30 trd  WR: 10.0%  Avg: +0.62%  PF: 2.5  DD:  2.3%  WinRR:15.3  $   104,579  Tgt:7% Stp:90% Exp:3%
+  AURA: 58.4    SP500|PwrTr9 S:0.3 T:3.0 H:20 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.25%  PF: 2.5  DD:  0.8%  WinRR:36.5  $   103,092  Tgt:6% Stp:94% Exp:0%
+  AURA: 58.4    SP500|PwrTr9 S:0.3 T:3.0 H:20 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.25%  PF: 2.5  DD:  0.8%  WinRR:36.5  $   103,092  Tgt:6% Stp:94% Exp:0%
+  AURA: 60.8    NDX100|PwrTr9 S:0.5 T:4.0 H:10 R:25-50 G:True              30 trd  WR: 10.0%  Avg: +0.61%  PF: 2.5  DD:  2.3%  WinRR:15.2  $   104,564  Tgt:7% Stp:90% Exp:3%
+  AURA: 60.8    NDX100|PwrTr9 S:0.5 T:4.0 H:10 R:30-50 G:True              30 trd  WR: 10.0%  Avg: +0.61%  PF: 2.5  DD:  2.3%  WinRR:15.2  $   104,564  Tgt:7% Stp:90% Exp:3%
+  AURA: 58.3    ALL|PwrTr9 S:0.3 T:3.0 H:20 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.25%  PF: 2.5  DD:  0.9%  WinRR:36.5  $   103,067  Tgt:6% Stp:94% Exp:0%
+  AURA: 58.3    ALL|PwrTr9 S:0.3 T:3.0 H:20 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.25%  PF: 2.5  DD:  0.9%  WinRR:36.5  $   103,067  Tgt:6% Stp:94% Exp:0%
+  AURA: 59.2    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:False             136 trd  WR:  8.1%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:44.4  $   108,990  Tgt:4% Stp:92% Exp:4%
+  AURA: 59.2    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:False             136 trd  WR:  8.1%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:44.4  $   108,990  Tgt:4% Stp:92% Exp:4%
+  AURA: 59.2    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:False               137 trd  WR:  8.0%  Avg: +0.25%  PF: 2.4  DD:  1.7%  WinRR:44.4  $   108,962  Tgt:4% Stp:92% Exp:4%
+  AURA: 59.2    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:False               137 trd  WR:  8.0%  Avg: +0.25%  PF: 2.4  DD:  1.7%  WinRR:44.4  $   108,962  Tgt:4% Stp:92% Exp:4%
+  AURA: 58.5    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:25-50 G:False             136 trd  WR:  6.6%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:60.9  $   108,982  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.5    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:30-50 G:False             136 trd  WR:  6.6%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:60.9  $   108,982  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.5    ALL|PwrTr9 S:0.3 T:4.0 H:15 R:25-50 G:False               137 trd  WR:  6.6%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:60.9  $   108,955  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.5    ALL|PwrTr9 S:0.3 T:4.0 H:15 R:30-50 G:False               137 trd  WR:  6.6%  Avg: +0.26%  PF: 2.4  DD:  1.7%  WinRR:60.9  $   108,955  Tgt:3% Stp:93% Exp:4%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.23%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,754  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.23%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,754  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.22%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,728  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.22%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,728  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.8    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:False             136 trd  WR:  7.4%  Avg: +0.23%  PF: 2.2  DD:  1.7%  WinRR:48.0  $   107,939  Tgt:5% Stp:93% Exp:2%
+  AURA: 58.8    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:False             136 trd  WR:  7.4%  Avg: +0.23%  PF: 2.2  DD:  1.7%  WinRR:48.0  $   107,939  Tgt:5% Stp:93% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.21%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,554  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.21%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,554  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.8    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:False               137 trd  WR:  7.3%  Avg: +0.23%  PF: 2.2  DD:  1.7%  WinRR:48.0  $   107,912  Tgt:5% Stp:93% Exp:2%
+  AURA: 58.8    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:False               137 trd  WR:  7.3%  Avg: +0.23%  PF: 2.2  DD:  1.7%  WinRR:48.0  $   107,912  Tgt:5% Stp:93% Exp:2%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 40 BY AVERAGE P&L (30+ trades)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 75.9    NDX100|EngSupp S:1.0 R:50 H:20 T:5.0 V:False               31 trd  WR: 58.1%  Avg: +2.16%  PF: 2.1  DD:  5.9%  WinRR: 1.6  $   117,751  Tgt:19% Stp:42% Exp:39%
+  AURA: 76.1    NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False               31 trd  WR: 58.1%  Avg: +2.11%  PF: 2.1  DD:  5.9%  WinRR: 1.7  $   117,409  Tgt:32% Stp:42% Exp:26%
+  AURA: 72.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0            43 trd  WR: 51.2%  Avg: +2.07%  PF: 2.1  DD:  3.7%  WinRR: 1.6  $   124,045  Tgt:19% Stp:42% Exp:40%
+  AURA: 75.5    NDX100|EngSupp S:1.0 R:50 H:20 T:3.0 V:False               31 trd  WR: 58.1%  Avg: +2.02%  PF: 2.0  DD:  5.9%  WinRR: 1.6  $   116,630  Tgt:39% Stp:42% Exp:19%
+  AURA: 71.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0           117 trd  WR: 52.1%  Avg: +2.02%  PF: 2.2  DD:  5.3%  WinRR: 1.5  $   176,920  Tgt:15% Stp:42% Exp:43%
+  AURA: 71.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0             120 trd  WR: 51.7%  Avg: +2.00%  PF: 2.1  DD:  5.3%  WinRR: 1.5  $   178,515  Tgt:15% Stp:42% Exp:42%
+  AURA: 72.2    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0            43 trd  WR: 53.5%  Avg: +1.99%  PF: 2.1  DD:  3.1%  WinRR: 1.4  $   122,685  Tgt:26% Stp:42% Exp:33%
+  AURA: 75.8    NDX100|EngSupp S:1.0 R:50 H:15 T:4.0 V:False               31 trd  WR: 61.3%  Avg: +1.98%  PF: 2.2  DD:  5.1%  WinRR: 1.5  $   116,288  Tgt:26% Stp:32% Exp:42%
+  AURA: 66.2    SP500|Squeeze S:1.0 H:20 V:1.5 T:2.5 Tr:True               62 trd  WR: 54.8%  Avg: +1.96%  PF: 1.8  DD:  8.6%  WinRR: 1.0  $   124,952  Tgt:8% Stp:40% Exp:52%
+  AURA: 75.4    NDX100|EngSupp S:1.0 R:50 H:15 T:5.0 V:False               31 trd  WR: 61.3%  Avg: +1.92%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,779  Tgt:13% Stp:32% Exp:55%
+  AURA: 66.8    SP500|Squeeze S:0.5 H:20 V:1.5 T:2.5 Tr:True               62 trd  WR: 51.6%  Avg: +1.91%  PF: 1.9  DD:  7.4%  WinRR: 1.2  $   125,687  Tgt:8% Stp:47% Exp:45%
+  AURA: 64.8    SP500|Squeeze S:1.0 H:20 V:1.5 T:2.5 Tr:False              62 trd  WR: 51.6%  Avg: +1.91%  PF: 1.8  DD:  7.2%  WinRR: 1.1  $   123,887  Tgt:8% Stp:39% Exp:53%
+  AURA: 75.3    NDX100|EngSupp S:1.0 R:50 H:15 T:3.0 V:False               31 trd  WR: 61.3%  Avg: +1.90%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,562  Tgt:32% Stp:32% Exp:36%
+  AURA: 65.8    SP500|Squeeze S:0.5 H:20 V:1.5 T:2.5 Tr:False              62 trd  WR: 48.4%  Avg: +1.89%  PF: 1.8  DD:  6.0%  WinRR: 1.3  $   125,204  Tgt:8% Stp:45% Exp:47%
+  AURA: 72.8    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 43.8%  Avg: +1.88%  PF: 2.1  DD:  5.1%  WinRR: 2.2  $   115,688  Tgt:6% Stp:44% Exp:50%
+  AURA: 68.7    NDX100|VolRev S:1.0 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 46.9%  Avg: +1.88%  PF: 1.8  DD:  4.7%  WinRR: 1.8  $   116,183  Tgt:19% Stp:50% Exp:31%
+  AURA: 71.0    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0              44 trd  WR: 50.0%  Avg: +1.88%  PF: 2.0  DD:  4.6%  WinRR: 1.6  $   122,070  Tgt:18% Stp:43% Exp:39%
+  AURA: 70.7    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0            97 trd  WR: 50.5%  Avg: +1.86%  PF: 2.0  DD:  6.1%  WinRR: 1.6  $   154,518  Tgt:14% Stp:44% Exp:41%
+  AURA: 75.4    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 40.6%  Avg: +1.86%  PF: 2.2  DD:  4.3%  WinRR: 2.7  $   115,497  Tgt:6% Stp:53% Exp:41%
+  AURA: 70.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0           117 trd  WR: 53.0%  Avg: +1.83%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   167,210  Tgt:21% Stp:42% Exp:37%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0             120 trd  WR: 52.5%  Avg: +1.82%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   168,820  Tgt:22% Stp:42% Exp:36%
+  AURA: 69.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0              75 trd  WR: 49.3%  Avg: +1.81%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   138,716  Tgt:17% Stp:45% Exp:37%
+  AURA: 70.0    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:5.0            74 trd  WR: 50.0%  Avg: +1.80%  PF: 2.0  DD:  5.8%  WinRR: 1.5  $   137,646  Tgt:15% Stp:43% Exp:42%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0              44 trd  WR: 52.3%  Avg: +1.80%  PF: 1.9  DD:  4.6%  WinRR: 1.4  $   120,731  Tgt:25% Stp:43% Exp:32%
+  AURA: 69.9    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:5.0            59 trd  WR: 49.2%  Avg: +1.78%  PF: 1.9  DD:  4.0%  WinRR: 1.6  $   128,885  Tgt:17% Stp:46% Exp:37%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0            73 trd  WR: 49.3%  Avg: +1.78%  PF: 1.9  DD:  4.7%  WinRR: 1.6  $   136,769  Tgt:18% Stp:45% Exp:37%
+  AURA: 71.7    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 43.8%  Avg: +1.76%  PF: 2.1  DD:  5.1%  WinRR: 2.1  $   114,631  Tgt:16% Stp:44% Exp:41%
+  AURA: 65.1    SP500|Squeeze S:1.0 H:20 V:1.3 T:2.5 Tr:False              96 trd  WR: 53.1%  Avg: +1.75%  PF: 1.8  DD:  6.0%  WinRR: 1.0  $   137,769  Tgt:7% Stp:33% Exp:59%
+  AURA: 69.6    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:4.0            97 trd  WR: 51.5%  Avg: +1.74%  PF: 2.0  DD:  6.1%  WinRR: 1.4  $   149,864  Tgt:22% Stp:44% Exp:34%
+  AURA: 74.1    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 40.6%  Avg: +1.74%  PF: 2.1  DD:  4.3%  WinRR: 2.5  $   114,442  Tgt:16% Stp:53% Exp:31%
+  AURA: 69.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0              99 trd  WR: 49.5%  Avg: +1.74%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   151,274  Tgt:14% Stp:46% Exp:40%
+  AURA: 64.2    SP500|Squeeze S:0.7 H:20 V:1.5 T:2.5 Tr:True               62 trd  WR: 51.6%  Avg: +1.73%  PF: 1.7  DD:  7.9%  WinRR: 1.1  $   121,602  Tgt:8% Stp:47% Exp:45%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:4.0            74 trd  WR: 51.4%  Avg: +1.71%  PF: 2.0  DD:  4.5%  WinRR: 1.4  $   135,174  Tgt:20% Stp:43% Exp:36%
+  AURA: 66.1    SP500|Squeeze S:1.0 H:20 V:1.5 T:2.0 Tr:True               62 trd  WR: 59.7%  Avg: +1.70%  PF: 1.8  DD:  8.6%  WinRR: 0.8  $   121,046  Tgt:11% Stp:44% Exp:45%
+  AURA: 63.1    SP500|Squeeze S:0.7 H:20 V:1.5 T:2.5 Tr:False              62 trd  WR: 48.4%  Avg: +1.69%  PF: 1.7  DD:  6.5%  WinRR: 1.2  $   120,908  Tgt:8% Stp:45% Exp:47%
+  AURA: 65.5    SP500|Squeeze S:1.0 H:20 V:1.3 T:2.5 Tr:True               96 trd  WR: 55.2%  Avg: +1.69%  PF: 1.8  DD:  5.0%  WinRR: 0.9  $   135,951  Tgt:7% Stp:36% Exp:56%
+  AURA: 68.7    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:4.0            59 trd  WR: 50.8%  Avg: +1.69%  PF: 1.9  DD:  4.0%  WinRR: 1.4  $   126,740  Tgt:25% Stp:46% Exp:29%
+  AURA: 65.5    SP500|Squeeze S:0.5 H:15 V:1.3 T:2.5 Tr:False              96 trd  WR: 49.0%  Avg: +1.68%  PF: 1.9  DD:  4.5%  WinRR: 1.2  $   141,264  Tgt:5% Stp:35% Exp:59%
+  AURA: 65.4    SP500|Squeeze S:0.5 H:20 V:1.3 T:2.5 Tr:False              96 trd  WR: 50.0%  Avg: +1.68%  PF: 1.8  DD:  5.4%  WinRR: 1.2  $   138,615  Tgt:7% Stp:42% Exp:51%
+  AURA: 65.9    SP500|Squeeze S:0.5 H:15 V:1.3 T:2.5 Tr:True               96 trd  WR: 51.0%  Avg: +1.66%  PF: 1.9  DD:  4.5%  WinRR: 1.1  $   140,354  Tgt:5% Stp:38% Exp:56%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 30 LOWEST DRAWDOWN (30+ trades, positive avg P&L)
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:True               49 trd  WR:  8.2%  Avg: +0.28%  PF: 2.7  DD:  0.8%  WinRR:28.8  $   103,464  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:True               49 trd  WR:  8.2%  Avg: +0.28%  PF: 2.7  DD:  0.8%  WinRR:28.8  $   103,464  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:True               49 trd  WR:  8.2%  Avg: +0.27%  PF: 2.6  DD:  0.8%  WinRR:27.9  $   103,263  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.5    SP500|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:True               49 trd  WR:  8.2%  Avg: +0.27%  PF: 2.6  DD:  0.8%  WinRR:27.9  $   103,263  Tgt:6% Stp:92% Exp:2%
+  AURA: 58.4    SP500|PwrTr9 S:0.3 T:3.0 H:20 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.25%  PF: 2.5  DD:  0.8%  WinRR:36.5  $   103,092  Tgt:6% Stp:94% Exp:0%
+  AURA: 58.4    SP500|PwrTr9 S:0.3 T:3.0 H:20 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.25%  PF: 2.5  DD:  0.8%  WinRR:36.5  $   103,092  Tgt:6% Stp:94% Exp:0%
+  AURA: 59.4    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:25-50 G:True                 50 trd  WR:  8.0%  Avg: +0.27%  PF: 2.7  DD:  0.9%  WinRR:28.8  $   103,438  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.4    ALL|PwrTr9 S:0.3 T:3.0 H:10 R:30-50 G:True                 50 trd  WR:  8.0%  Avg: +0.27%  PF: 2.7  DD:  0.9%  WinRR:28.8  $   103,438  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.3    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:25-50 G:True                 50 trd  WR:  8.0%  Avg: +0.26%  PF: 2.6  DD:  0.9%  WinRR:27.9  $   103,237  Tgt:6% Stp:92% Exp:2%
+  AURA: 59.3    ALL|PwrTr9 S:0.3 T:3.0 H:15 R:30-50 G:True                 50 trd  WR:  8.0%  Avg: +0.26%  PF: 2.6  DD:  0.9%  WinRR:27.9  $   103,237  Tgt:6% Stp:92% Exp:2%
+  AURA: 58.3    ALL|PwrTr9 S:0.3 T:3.0 H:20 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.25%  PF: 2.5  DD:  0.9%  WinRR:36.5  $   103,067  Tgt:6% Stp:94% Exp:0%
+  AURA: 58.3    ALL|PwrTr9 S:0.3 T:3.0 H:20 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.25%  PF: 2.5  DD:  0.9%  WinRR:36.5  $   103,067  Tgt:6% Stp:94% Exp:0%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.23%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,754  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.23%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,754  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.21%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,554  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.3    SP500|PwrTr9 S:0.3 T:4.0 H:15 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.21%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,554  Tgt:4% Stp:94% Exp:2%
+  AURA: 57.2    SP500|PwrTr9 S:0.3 T:4.0 H:20 R:25-50 G:True               49 trd  WR:  4.1%  Avg: +0.20%  PF: 2.1  DD:  1.0%  WinRR:49.1  $   102,385  Tgt:4% Stp:96% Exp:0%
+  AURA: 57.2    SP500|PwrTr9 S:0.3 T:4.0 H:20 R:30-50 G:True               49 trd  WR:  4.1%  Avg: +0.20%  PF: 2.1  DD:  1.0%  WinRR:49.1  $   102,385  Tgt:4% Stp:96% Exp:0%
+  AURA: 55.3    SP500|PwrTr9 S:0.3 T:5.0 H:10 R:25-50 G:True               49 trd  WR:  6.1%  Avg: +0.12%  PF: 1.7  DD:  1.0%  WinRR:28.1  $   101,470  Tgt:0% Stp:94% Exp:6%
+  AURA: 55.3    SP500|PwrTr9 S:0.3 T:5.0 H:10 R:30-50 G:True               49 trd  WR:  6.1%  Avg: +0.12%  PF: 1.7  DD:  1.0%  WinRR:28.1  $   101,470  Tgt:0% Stp:94% Exp:6%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.22%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,728  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:10 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.22%  PF: 2.3  DD:  1.0%  WinRR:34.7  $   102,728  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:15 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.20%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,529  Tgt:4% Stp:94% Exp:2%
+  AURA: 58.2    ALL|PwrTr9 S:0.3 T:4.0 H:15 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.20%  PF: 2.2  DD:  1.0%  WinRR:33.5  $   102,529  Tgt:4% Stp:94% Exp:2%
+  AURA: 57.2    ALL|PwrTr9 S:0.3 T:4.0 H:20 R:25-50 G:True                 50 trd  WR:  4.0%  Avg: +0.19%  PF: 2.1  DD:  1.0%  WinRR:49.1  $   102,360  Tgt:4% Stp:96% Exp:0%
+  AURA: 57.2    ALL|PwrTr9 S:0.3 T:4.0 H:20 R:30-50 G:True                 50 trd  WR:  4.0%  Avg: +0.19%  PF: 2.1  DD:  1.0%  WinRR:49.1  $   102,360  Tgt:4% Stp:96% Exp:0%
+  AURA: 55.0    ALL|PwrTr9 S:0.3 T:5.0 H:10 R:25-50 G:True                 50 trd  WR:  6.0%  Avg: +0.12%  PF: 1.7  DD:  1.0%  WinRR:28.1  $   101,445  Tgt:0% Stp:94% Exp:6%
+  AURA: 55.0    ALL|PwrTr9 S:0.3 T:5.0 H:10 R:30-50 G:True                 50 trd  WR:  6.0%  Avg: +0.12%  PF: 1.7  DD:  1.0%  WinRR:28.1  $   101,445  Tgt:0% Stp:94% Exp:6%
+  AURA: 50.4    SP500|PwrTr9 S:0.3 T:5.0 H:15 R:25-50 G:True               49 trd  WR:  4.1%  Avg: +0.06%  PF: 1.3  DD:  1.1%  WinRR:34.8  $   100,702  Tgt:0% Stp:96% Exp:4%
+  AURA: 50.4    SP500|PwrTr9 S:0.3 T:5.0 H:15 R:30-50 G:True               49 trd  WR:  4.1%  Avg: +0.06%  PF: 1.3  DD:  1.1%  WinRR:34.8  $   100,702  Tgt:0% Stp:96% Exp:4%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 20 AURA SCORE — SP500 UNIVERSE
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 72.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0            43 trd  WR: 51.2%  Avg: +2.07%  PF: 2.1  DD:  3.7%  WinRR: 1.6  $   124,045  Tgt:19% Stp:42% Exp:40%
+  AURA: 72.2    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0            43 trd  WR: 53.5%  Avg: +1.99%  PF: 2.1  DD:  3.1%  WinRR: 1.4  $   122,685  Tgt:26% Stp:42% Exp:33%
+  AURA: 71.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0           117 trd  WR: 52.1%  Avg: +2.02%  PF: 2.2  DD:  5.3%  WinRR: 1.5  $   176,920  Tgt:15% Stp:42% Exp:43%
+  AURA: 70.7    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0            97 trd  WR: 50.5%  Avg: +1.86%  PF: 2.0  DD:  6.1%  WinRR: 1.6  $   154,518  Tgt:14% Stp:44% Exp:41%
+  AURA: 70.4    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0           117 trd  WR: 53.0%  Avg: +1.83%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   167,210  Tgt:21% Stp:42% Exp:37%
+  AURA: 70.0    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:5.0            74 trd  WR: 50.0%  Avg: +1.80%  PF: 2.0  DD:  5.8%  WinRR: 1.5  $   137,646  Tgt:15% Stp:43% Exp:42%
+  AURA: 69.9    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:5.0            59 trd  WR: 49.2%  Avg: +1.78%  PF: 1.9  DD:  4.0%  WinRR: 1.6  $   128,885  Tgt:17% Stp:46% Exp:37%
+  AURA: 69.6    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:4.0            97 trd  WR: 51.5%  Avg: +1.74%  PF: 2.0  DD:  6.1%  WinRR: 1.4  $   149,864  Tgt:22% Stp:44% Exp:34%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:4.0            74 trd  WR: 51.4%  Avg: +1.71%  PF: 2.0  DD:  4.5%  WinRR: 1.4  $   135,174  Tgt:20% Stp:43% Exp:36%
+  AURA: 69.5    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0            73 trd  WR: 49.3%  Avg: +1.78%  PF: 1.9  DD:  4.7%  WinRR: 1.6  $   136,769  Tgt:18% Stp:45% Exp:37%
+  AURA: 68.7    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:3.0            43 trd  WR: 53.5%  Avg: +1.58%  PF: 1.9  DD:  3.1%  WinRR: 1.3  $   117,428  Tgt:37% Stp:42% Exp:21%
+  AURA: 68.7    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:4.0            59 trd  WR: 50.8%  Avg: +1.69%  PF: 1.9  DD:  4.0%  WinRR: 1.4  $   126,740  Tgt:25% Stp:46% Exp:29%
+  AURA: 68.5    SP500|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 59.4%  Avg: +1.53%  PF: 1.9  DD:  3.4%  WinRR: 0.9  $   137,097  Tgt:15% Stp:44% Exp:42%
+  AURA: 68.3    SP500|MeanRev S:0.3 R:40 H:10 BB:1.5 E:True T:0.5          30 trd  WR: 36.7%  Avg: +0.60%  PF: 1.6  DD:  2.0%  WinRR: 2.8  $   104,496  Tgt:30% Stp:63% Exp:7%
+  AURA: 68.2    SP500|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 64.5%  Avg: +1.59%  PF: 1.8  DD:  6.7%  WinRR: 0.7  $   121,545  Tgt:21% Stp:47% Exp:32%
+  AURA: 68.0    SP500|DeepOS S:0.5 R:35 H:15 D:3 T:0.07 V:False            31 trd  WR: 41.9%  Avg: +0.92%  PF: 1.7  DD:  3.1%  WinRR: 2.2  $   107,189  Tgt:29% Stp:58% Exp:13%
+  AURA: 67.9    SP500|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 61.5%  Avg: +1.51%  PF: 1.9  DD:  3.6%  WinRR: 0.7  $   134,377  Tgt:15% Stp:38% Exp:48%
+  AURA: 67.7    SP500|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 64.6%  Avg: +1.41%  PF: 1.8  DD:  4.6%  WinRR: 0.7  $   131,688  Tgt:18% Stp:45% Exp:38%
+  AURA: 67.4    SP500|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:4.0            73 trd  WR: 50.7%  Avg: +1.59%  PF: 1.8  DD:  5.2%  WinRR: 1.4  $   131,985  Tgt:25% Stp:45% Exp:30%
+  AURA: 67.3    SP500|Squeeze S:0.5 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 59.7%  Avg: +1.50%  PF: 1.8  DD:  5.4%  WinRR: 0.9  $   120,595  Tgt:21% Stp:50% Exp:29%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 20 AURA SCORE — NDX100 UNIVERSE
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 76.1    NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False               31 trd  WR: 58.1%  Avg: +2.11%  PF: 2.1  DD:  5.9%  WinRR: 1.7  $   117,409  Tgt:32% Stp:42% Exp:26%
+  AURA: 75.9    NDX100|EngSupp S:1.0 R:50 H:20 T:5.0 V:False               31 trd  WR: 58.1%  Avg: +2.16%  PF: 2.1  DD:  5.9%  WinRR: 1.6  $   117,751  Tgt:19% Stp:42% Exp:39%
+  AURA: 75.8    NDX100|EngSupp S:1.0 R:50 H:15 T:4.0 V:False               31 trd  WR: 61.3%  Avg: +1.98%  PF: 2.2  DD:  5.1%  WinRR: 1.5  $   116,288  Tgt:26% Stp:32% Exp:42%
+  AURA: 75.5    NDX100|EngSupp S:1.0 R:50 H:20 T:3.0 V:False               31 trd  WR: 58.1%  Avg: +2.02%  PF: 2.0  DD:  5.9%  WinRR: 1.6  $   116,630  Tgt:39% Stp:42% Exp:19%
+  AURA: 75.4    NDX100|EngSupp S:1.0 R:50 H:15 T:5.0 V:False               31 trd  WR: 61.3%  Avg: +1.92%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,779  Tgt:13% Stp:32% Exp:55%
+  AURA: 75.4    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 40.6%  Avg: +1.86%  PF: 2.2  DD:  4.3%  WinRR: 2.7  $   115,497  Tgt:6% Stp:53% Exp:41%
+  AURA: 75.3    NDX100|EngSupp S:1.0 R:50 H:15 T:3.0 V:False               31 trd  WR: 61.3%  Avg: +1.90%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,562  Tgt:32% Stp:32% Exp:36%
+  AURA: 74.1    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 40.6%  Avg: +1.74%  PF: 2.1  DD:  4.3%  WinRR: 2.5  $   114,442  Tgt:16% Stp:53% Exp:31%
+  AURA: 72.8    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 43.8%  Avg: +1.88%  PF: 2.1  DD:  5.1%  WinRR: 2.2  $   115,688  Tgt:6% Stp:44% Exp:50%
+  AURA: 71.7    NDX100|VolRev S:0.5 R:45 H:10 V:1.5 BB:3.0 T:4.0           32 trd  WR: 43.8%  Avg: +1.76%  PF: 2.1  DD:  5.1%  WinRR: 2.1  $   114,631  Tgt:16% Stp:44% Exp:41%
+  AURA: 70.6    NDX100|VolRev S:0.3 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 31.2%  Avg: +1.55%  PF: 1.8  DD:  4.3%  WinRR: 3.6  $   112,551  Tgt:19% Stp:69% Exp:12%
+  AURA: 70.0    NDX100|EngSupp S:0.7 R:50 H:20 T:4.0 V:False               31 trd  WR: 51.6%  Avg: +1.37%  PF: 1.8  DD:  5.1%  WinRR: 1.8  $   110,872  Tgt:26% Stp:48% Exp:26%
+  AURA: 69.5    NDX100|VolRev S:0.5 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 34.4%  Avg: +1.40%  PF: 1.6  DD:  5.2%  WinRR: 2.9  $   111,212  Tgt:19% Stp:66% Exp:16%
+  AURA: 69.4    NDX100|EngSupp S:0.7 R:50 H:20 T:5.0 V:False               31 trd  WR: 51.6%  Avg: +1.37%  PF: 1.8  DD:  5.1%  WinRR: 1.7  $   110,776  Tgt:16% Stp:48% Exp:36%
+  AURA: 68.8    NDX100|EngSupp S:0.7 R:50 H:20 T:3.0 V:False               31 trd  WR: 51.6%  Avg: +1.28%  PF: 1.7  DD:  5.1%  WinRR: 1.7  $   110,136  Tgt:32% Stp:48% Exp:19%
+  AURA: 68.7    NDX100|VolRev S:1.0 R:45 H:20 V:1.5 BB:3.0 T:5.0           32 trd  WR: 46.9%  Avg: +1.88%  PF: 1.8  DD:  4.7%  WinRR: 1.8  $   116,183  Tgt:19% Stp:50% Exp:31%
+  AURA: 68.1    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:3.0           32 trd  WR: 40.6%  Avg: +1.25%  PF: 1.8  DD:  4.3%  WinRR: 2.2  $   110,182  Tgt:22% Stp:53% Exp:25%
+  AURA: 68.0    NDX100|VolRev S:0.3 R:45 H:20 V:1.5 BB:3.0 T:4.0           32 trd  WR: 31.2%  Avg: +1.16%  PF: 1.6  DD:  4.3%  WinRR: 3.3  $   109,245  Tgt:25% Stp:69% Exp:6%
+  AURA: 67.7    NDX100|3White S:0.3 R:65 H:20 T:4.0                        40 trd  WR: 35.0%  Avg: +1.19%  PF: 1.7  DD:  7.2%  WinRR: 2.6  $   111,778  Tgt:20% Stp:62% Exp:18%
+  AURA: 67.7    NDX100|3White S:0.3 R:65 H:20 T:5.0                        40 trd  WR: 35.0%  Avg: +1.17%  PF: 1.7  DD:  6.9%  WinRR: 2.6  $   111,471  Tgt:12% Stp:62% Exp:25%
+
+────────────────────────────────────────────────────────────────────────────────
+TOP 20 AURA SCORE — ALL UNIVERSE
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 71.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:5.0             120 trd  WR: 51.7%  Avg: +2.00%  PF: 2.1  DD:  5.3%  WinRR: 1.5  $   178,515  Tgt:15% Stp:42% Exp:42%
+  AURA: 71.0    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:5.0              44 trd  WR: 50.0%  Avg: +1.88%  PF: 2.0  DD:  4.6%  WinRR: 1.6  $   122,070  Tgt:18% Stp:43% Exp:39%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:4.0             120 trd  WR: 52.5%  Avg: +1.82%  PF: 2.0  DD:  5.8%  WinRR: 1.4  $   168,820  Tgt:22% Stp:42% Exp:36%
+  AURA: 70.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:4.0              44 trd  WR: 52.3%  Avg: +1.80%  PF: 1.9  DD:  4.6%  WinRR: 1.4  $   120,731  Tgt:25% Stp:43% Exp:32%
+  AURA: 69.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:5.0              99 trd  WR: 49.5%  Avg: +1.74%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   151,274  Tgt:14% Stp:46% Exp:40%
+  AURA: 69.2    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:5.0              75 trd  WR: 49.3%  Avg: +1.81%  PF: 1.9  DD:  6.1%  WinRR: 1.6  $   138,716  Tgt:17% Stp:45% Exp:37%
+  AURA: 68.7    ALL|EngSupp S:1.0 R:50 H:20 T:4.0 V:True                   48 trd  WR: 47.9%  Avg: +1.64%  PF: 1.9  DD:  6.8%  WinRR: 1.7  $   121,021  Tgt:23% Stp:44% Exp:33%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:5.0              76 trd  WR: 48.7%  Avg: +1.64%  PF: 1.9  DD:  5.8%  WinRR: 1.5  $   134,756  Tgt:14% Stp:45% Exp:41%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:2.0 T:4.0              99 trd  WR: 50.5%  Avg: +1.62%  PF: 1.9  DD:  6.1%  WinRR: 1.4  $   146,718  Tgt:21% Stp:46% Exp:33%
+  AURA: 68.0    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:5.0              60 trd  WR: 48.3%  Avg: +1.65%  PF: 1.8  DD:  4.7%  WinRR: 1.6  $   126,833  Tgt:17% Stp:47% Exp:37%
+  AURA: 67.6    ALL|EngSupp S:1.0 R:50 H:20 T:5.0 V:True                   48 trd  WR: 45.8%  Avg: +1.57%  PF: 1.8  DD:  7.4%  WinRR: 1.8  $   120,072  Tgt:17% Stp:44% Exp:40%
+  AURA: 67.4    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:3.0 T:4.0              75 trd  WR: 50.7%  Avg: +1.63%  PF: 1.8  DD:  6.1%  WinRR: 1.4  $   133,945  Tgt:25% Stp:45% Exp:29%
+  AURA: 67.3    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:1.5 T:4.0              76 trd  WR: 50.0%  Avg: +1.56%  PF: 1.8  DD:  4.5%  WinRR: 1.4  $   132,337  Tgt:20% Stp:45% Exp:36%
+  AURA: 66.9    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:2.0 T:4.0              60 trd  WR: 50.0%  Avg: +1.55%  PF: 1.8  DD:  4.7%  WinRR: 1.4  $   124,722  Tgt:25% Stp:47% Exp:28%
+  AURA: 66.8    ALL|VolRev S:1.0 R:40 H:20 V:2.5 BB:3.0 T:4.0              36 trd  WR: 52.8%  Avg: +1.39%  PF: 1.8  DD:  3.4%  WinRR: 1.3  $   112,605  Tgt:19% Stp:39% Exp:42%
+  AURA: 66.6    ALL|MeanRev S:0.3 R:40 H:10 BB:1.5 E:True T:0.5            31 trd  WR: 35.5%  Avg: +0.52%  PF: 1.5  DD:  2.0%  WinRR: 2.8  $   103,997  Tgt:29% Stp:64% Exp:6%
+  AURA: 66.5    ALL|VolRev S:1.0 R:40 H:20 V:2.5 BB:2.0 T:4.0              30 trd  WR: 50.0%  Avg: +1.43%  PF: 1.7  DD:  3.1%  WinRR: 1.4  $   110,689  Tgt:23% Stp:43% Exp:33%
+  AURA: 66.2    ALL|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True                102 trd  WR: 58.8%  Avg: +1.38%  PF: 1.8  DD:  4.8%  WinRR: 0.9  $   134,861  Tgt:15% Stp:45% Exp:40%
+  AURA: 66.1    ALL|VolRev S:1.0 R:45 H:20 V:2.5 BB:1.5 T:3.0              44 trd  WR: 52.3%  Avg: +1.40%  PF: 1.7  DD:  4.6%  WinRR: 1.3  $   115,558  Tgt:36% Stp:43% Exp:20%
+  AURA: 65.7    ALL|VolRev S:1.0 R:45 H:20 V:2.0 BB:3.0 T:3.0             120 trd  WR: 52.5%  Avg: +1.38%  PF: 1.8  DD:  6.3%  WinRR: 1.2  $   148,401  Tgt:33% Stp:42% Exp:24%
+
+────────────────────────────────────────────────────────────────────────────────
+BEST PER STRATEGY FAMILY (by AURA score)
+────────────────────────────────────────────────────────────────────────────────
+  EngSupp         AURA: 76.1    NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False               31 trd  WR: 58.1%  Avg: +2.11%  PF: 2.1  DD:  5.9%  WinRR: 1.7  $   117,409  Tgt:32% Stp:42% Exp:26%
+  VolRev          AURA: 75.4    NDX100|VolRev S:0.3 R:45 H:10 V:1.5 BB:3.0 T:5.0           32 trd  WR: 40.6%  Avg: +1.86%  PF: 2.2  DD:  4.3%  WinRR: 2.7  $   115,497  Tgt:6% Stp:53% Exp:41%
+  Squeeze         AURA: 68.5    SP500|Squeeze S:0.5 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 59.4%  Avg: +1.53%  PF: 1.9  DD:  3.4%  WinRR: 0.9  $   137,097  Tgt:15% Stp:44% Exp:42%
+  MeanRev         AURA: 68.3    SP500|MeanRev S:0.3 R:40 H:10 BB:1.5 E:True T:0.5          30 trd  WR: 36.7%  Avg: +0.60%  PF: 1.6  DD:  2.0%  WinRR: 2.8  $   104,496  Tgt:30% Stp:63% Exp:7%
+  DeepOS          AURA: 68.0    SP500|DeepOS S:0.5 R:35 H:15 D:3 T:0.07 V:False            31 trd  WR: 41.9%  Avg: +0.92%  PF: 1.7  DD:  3.1%  WinRR: 2.2  $   107,189  Tgt:29% Stp:58% Exp:13%
+  3White          AURA: 67.7    NDX100|3White S:0.3 R:65 H:20 T:4.0                        40 trd  WR: 35.0%  Avg: +1.19%  PF: 1.7  DD:  7.2%  WinRR: 2.6  $   111,778  Tgt:20% Stp:62% Exp:18%
+  MornStar        AURA: 64.7    ALL|MornStar S:1.0 R:45 H:20 T:5.0                        116 trd  WR: 45.7%  Avg: +1.34%  PF: 1.6  DD:  8.5%  WinRR: 1.7  $   144,073  Tgt:17% Stp:48% Exp:34%
+  RSIDiv          AURA: 63.3    ALL|RSIDiv S:1.0 R:40 H:20 T:3.0 G:False V:True            58 trd  WR: 53.4%  Avg: +0.74%  PF: 1.5  DD:  5.6%  WinRR: 1.4  $   111,023  Tgt:33% Stp:45% Exp:22%
+  GapRecov        AURA: 62.4    SP500|GapRecov S:0.5 R:40 H:15 G:-1.0 T:3.0                84 trd  WR: 39.3%  Avg: +0.59%  PF: 1.2  DD:  9.4%  WinRR: 2.5  $   114,357  Tgt:16% Stp:56% Exp:29%
+  DblBot          AURA: 61.0    SP500|DblBot S:1.0 R:40 H:20 T:4.0 L:0.01 V:False          60 trd  WR: 38.3%  Avg: +0.56%  PF: 1.4  DD:  9.1%  WinRR: 2.3  $   108,350  Tgt:27% Stp:60% Exp:13%
+  PwrTr9          AURA: 60.9    NDX100|PwrTr9 S:0.5 T:4.0 H:15 R:25-50 G:True              30 trd  WR: 10.0%  Avg: +0.70%  PF: 2.7  DD:  2.3%  WinRR:18.3  $   105,215  Tgt:7% Stp:90% Exp:3%
+  Conf            AURA: 60.3    NDX100|Conf-6f S:0.3 T:5.0 H:10 R:45 ST:candle           3138 trd  WR: 31.2%  Avg: +0.46%  PF: 1.3  DD: 19.6%  WinRR: 3.0  $ 2,831,230  Tgt:4% Stp:66% Exp:30%
+  PwrTr21         AURA: 59.5    SP500|PwrTr21 S:0.5 T:5.0 H:10 R:25-50 G:False            838 trd  WR: 11.1%  Avg: +0.37%  PF: 1.9  DD:  5.2%  WinRR:52.3  $   211,877  Tgt:3% Stp:89% Exp:8%
+  CandConf        AURA: 56.3    NDX100|CandConf-3f S:1.0 T:4.0 H:20 R:35                  484 trd  WR: 43.4%  Avg: +0.74%  PF: 1.3  DD: 13.7%  WinRR: 1.6  $   220,557  Tgt:21% Stp:48% Exp:31%
+  Hammer          AURA: 50.3    ALL|Hammer S:0.3 R:45 H:20 T:5.0                          128 trd  WR: 21.1%  Avg: -0.42%  PF: 0.8  DD: 16.2%  WinRR: 3.1  $    86,555  Tgt:9% Stp:76% Exp:16%
+
+────────────────────────────────────────────────────────────────────────────────
+STRATEGIES WITH >= 60% WIN RATE AND 30+ TRADES
+────────────────────────────────────────────────────────────────────────────────
+  AURA: 75.8    NDX100|EngSupp S:1.0 R:50 H:15 T:4.0 V:False               31 trd  WR: 61.3%  Avg: +1.98%  PF: 2.2  DD:  5.1%  WinRR: 1.5  $   116,288  Tgt:26% Stp:32% Exp:42%
+  AURA: 75.4    NDX100|EngSupp S:1.0 R:50 H:15 T:5.0 V:False               31 trd  WR: 61.3%  Avg: +1.92%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,779  Tgt:13% Stp:32% Exp:55%
+  AURA: 75.3    NDX100|EngSupp S:1.0 R:50 H:15 T:3.0 V:False               31 trd  WR: 61.3%  Avg: +1.90%  PF: 2.2  DD:  5.1%  WinRR: 1.4  $   115,562  Tgt:32% Stp:32% Exp:36%
+  AURA: 68.2    SP500|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True               62 trd  WR: 64.5%  Avg: +1.59%  PF: 1.8  DD:  6.7%  WinRR: 0.7  $   121,545  Tgt:21% Stp:47% Exp:32%
+  AURA: 67.9    SP500|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True               96 trd  WR: 61.5%  Avg: +1.51%  PF: 1.9  DD:  3.6%  WinRR: 0.7  $   134,377  Tgt:15% Stp:38% Exp:48%
+  AURA: 67.7    SP500|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 64.6%  Avg: +1.41%  PF: 1.8  DD:  4.6%  WinRR: 0.7  $   131,688  Tgt:18% Stp:45% Exp:38%
+  AURA: 66.6    SP500|Squeeze S:0.5 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 60.4%  Avg: +1.30%  PF: 1.7  DD:  3.6%  WinRR: 0.8  $   129,779  Tgt:18% Stp:50% Exp:32%
+  AURA: 65.0    ALL|Squeeze S:1.0 H:15 V:1.3 T:1.5 Tr:True                102 trd  WR: 60.8%  Avg: +1.32%  PF: 1.7  DD:  5.5%  WinRR: 0.7  $   131,385  Tgt:15% Stp:39% Exp:46%
+  AURA: 64.8    ALL|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True                102 trd  WR: 63.7%  Avg: +1.21%  PF: 1.6  DD:  7.0%  WinRR: 0.7  $   128,439  Tgt:18% Stp:46% Exp:36%
+  AURA: 64.5    SP500|Squeeze S:0.7 H:20 V:1.3 T:1.5 Tr:True               96 trd  WR: 60.4%  Avg: +1.17%  PF: 1.6  DD:  4.0%  WinRR: 0.8  $   125,056  Tgt:18% Stp:49% Exp:33%
+  AURA: 63.1    ALL|Squeeze S:1.0 H:20 V:1.5 T:1.5 Tr:True                 67 trd  WR: 62.7%  Avg: +1.12%  PF: 1.5  DD:  6.7%  WinRR: 0.7  $   115,200  Tgt:19% Stp:49% Exp:31%
+  Total with >=60% WR: 11
+
+────────────────────────────────────────────────────────────────────────────────
+STRATEGIES WITH >= 70% WIN RATE (any trade count)
+────────────────────────────────────────────────────────────────────────────────
+  Total with >=70% WR (15+ trades): 0
+
+================================================================================
+AURA MEGA TEST SUMMARY
+================================================================================
+  Total combos tested: 18333
+  Results with 15+ trades: 10917
+  Results with 30+ trades: 9342
+  Results with >=60% WR (30+ trd): 11
+  Results with >=70% WR (15+ trd): 0
+  Best AURA score: 76.1 — NDX100|EngSupp S:1.0 R:50 H:20 T:4.0 V:False
+  Best WR: 64.6% — SP500|Squeeze S:1.0 H:20 V:1.3 T:1.5 Tr:True
+  Time: 48.9 minutes
+

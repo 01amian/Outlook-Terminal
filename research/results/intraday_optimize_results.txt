@@ -1,0 +1,44 @@
+Fetching stock lists...
+Downloading data for 100 stocks...
+Processing price data...
+Loaded 100 stocks
+Pre-computing signals at every bar...
+  10/100 stocks scanned, 59 candidates
+  20/100 stocks scanned, 120 candidates
+  30/100 stocks scanned, 188 candidates
+  40/100 stocks scanned, 254 candidates
+  50/100 stocks scanned, 308 candidates
+  60/100 stocks scanned, 367 candidates
+  70/100 stocks scanned, 413 candidates
+  80/100 stocks scanned, 475 candidates
+  90/100 stocks scanned, 515 candidates
+  100/100 stocks scanned, 559 candidates
+
+Total candidates: 559
+
+======================================================================
+FULL OPTIMIZATION SWEEP
+======================================================================
+  EZ=0.10 done. 11340 combos tested, 0 viable
+  EZ=0.15 done. 23004 combos tested, 0 viable
+  EZ=0.20 done. 38124 combos tested, 0 viable
+  EZ=0.25 done. 53244 combos tested, 0 viable
+
+Total combos tested: 53244
+Viable combos (>=5 trades): 0
+
+========================================================================================================================
+TOP 30 BY PROFIT FACTOR (min 10 trades):
+   EZ  Stop   Tgt    RR  Fib   Vol  RSI  Scr   SC  Hold  Trades     WR%      PF   AvgPnL   TotalPnL
+
+========================================================================================================================
+TOP 30 BY PARETO SCORE (PF * sqrt(trades)):
+   EZ  Stop   Tgt    RR  Fib   Vol  RSI  Scr   SC  Hold  Trades     WR%      PF   AvgPnL   Pareto
+
+========================================================================================================================
+TOP 30 BY WIN RATE (min 15 trades):
+   EZ  Stop   Tgt    RR  Fib   Vol  RSI  Scr   SC  Hold  Trades     WR%      PF   AvgPnL   TotalPnL
+
+========================================================================================================================
+TOP 30 BY TOTAL RETURN (min 15 trades):
+   EZ  Stop   Tgt    RR  Fib   Vol  RSI  Scr   SC  Hold  Trades     WR%      PF   AvgPnL   TotalPnL
